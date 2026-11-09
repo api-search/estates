@@ -13,23 +13,23 @@ description: 'Visma is a Nordic business-software group headquartered in Oslo, N
   first-party remote MCP servers — Business NXT at mcp.business.visma.net and Spiris at mcp.spiris.se
   — both OAuth-protected and discoverable via RFC 9728.'
 estate_rating:
-  agent_avg: 16.0
+  agent_avg: 16.9
   agent_band: emerging
   agent_native: 0
   agent_raw: 25.1
   agent_ready: 2
   band: emerging
-  best: 45.7
-  composite_avg: 24.2
-  composite_band: emerging
-  composite_raw: 31.6
-  developing: 2
+  best: 58.6
+  composite_avg: 26.5
+  composite_band: thin
+  composite_raw: 37.1
+  developing: 1
   exemplar: 0
-  rating: 20.9
+  rating: 22.7
   scored: 3
-  spread: 42.3
-  strength: 2
-  strong: 0
+  spread: 55.2
+  strength: 3
+  strong: 1
   worst: 3.4
 estate_root: null
 estate_root_name: null
@@ -37,9 +37,9 @@ image: https://kinlane-productions2.s3.amazonaws.com/apis-json/apis-json-logo.jp
 is_subfamily: false
 layout: estate
 member_bands:
-- band: developing
-  blurb: Usable, with meaningful gaps to close
-  count: 2
+- band: strong
+  blurb: Solid coverage with minor gaps
+  count: 1
   items:
   - &id001
     acquired: null
@@ -50,10 +50,16 @@ member_bands:
     immediate_parent: visma
     name: Bokio
     relationship: product
-    score_band: developing
-    score_composite: 45.7
+    score_band: strong
+    score_composite: 58.6
     slug: bokio
     source: x-parent-company
+  label: Strong
+  open: true
+- band: developing
+  blurb: Usable, with meaningful gaps to close
+  count: 1
+  items:
   - &id002
     acquired: null
     agent_band: agent-ready
@@ -64,7 +70,7 @@ member_bands:
     name: Silverfin
     relationship: product
     score_band: developing
-    score_composite: 45.7
+    score_composite: 49.4
     slug: silverfin
     source: prose
   label: Developing
@@ -97,7 +103,7 @@ members:
 members_unrated: []
 name: Visma
 overview: 'Visma publishes its API surface across 3 provider profiles indexed on the APIs.io network,
-  of which 3 carry a rating. The rated members span 42.3 points, from 45.7 down to 3.4.
+  of which 3 carry a rating. The rated members span 55.2 points, from 58.6 down to 3.4.
 
 
   Its highest-rated surfaces are Bokio, Silverfin, Mamut.'

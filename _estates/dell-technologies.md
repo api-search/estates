@@ -7,21 +7,21 @@ description: Dell Technologies is a global Fortune 500 technology company that d
   servers, PowerStore storage, PowerScale, OpenManage, APEX, and related infrastructure products, enabling
   automation of IT operations and integration into enterprise tooling.
 estate_rating:
-  agent_avg: 11.6
+  agent_avg: 12.2
   agent_band: emerging
   agent_native: 0
   agent_raw: 12.5
   agent_ready: 1
   band: emerging
-  best: 61.5
-  composite_avg: 22.3
+  best: 63.1
+  composite_avg: 22.6
   composite_band: emerging
-  composite_raw: 24.3
+  composite_raw: 24.6
   developing: 1
   exemplar: 0
-  rating: 18.0
+  rating: 18.4
   scored: 6
-  spread: 61.5
+  spread: 63.1
   strength: 3
   strong: 1
   worst: 0.0
@@ -45,7 +45,7 @@ member_bands:
     name: Moogsoft
     relationship: acquisition
     score_band: strong
-    score_composite: 61.5
+    score_composite: 63.1
     slug: moogsoft
     source: prose
   label: Strong
@@ -165,7 +165,7 @@ members:
 members_unrated: []
 name: Dell Technologies
 overview: 'Dell Technologies publishes its API surface across 7 provider profiles indexed on the APIs.io
-  network, of which 7 carry a rating. The rated members span 61.5 points, from 61.5 down to 0.0.
+  network, of which 7 carry a rating. The rated members span 63.1 points, from 63.1 down to 0.0.
 
 
   Its highest-rated surfaces are Moogsoft, DataLoop, EMC, Scaleio, Kashya.'

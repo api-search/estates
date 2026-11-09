@@ -3,21 +3,21 @@ api_total: 16
 category: Estates
 description: ServiceNow provides cloud-based platform services that automate enterprise IT operations.
 estate_rating:
-  agent_avg: 12.4
+  agent_avg: 13.0
   agent_band: emerging
   agent_native: 0
   agent_raw: 13.7
   agent_ready: 2
   band: emerging
-  best: 56.4
-  composite_avg: 19.6
+  best: 59.3
+  composite_avg: 20.4
   composite_band: emerging
-  composite_raw: 19.6
+  composite_raw: 20.5
   developing: 0
   exemplar: 0
-  rating: 16.7
+  rating: 17.4
   scored: 7
-  spread: 53.8
+  spread: 56.7
   strength: 2
   strong: 1
   worst: 2.6
@@ -41,7 +41,7 @@ member_bands:
     name: Moveworks
     relationship: acquisition
     score_band: strong
-    score_composite: 56.4
+    score_composite: 59.3
     slug: moveworks
     source: declared
   label: Strong
@@ -60,7 +60,7 @@ member_bands:
     name: Cuein
     relationship: acquisition
     score_band: thin
-    score_composite: 33.7
+    score_composite: 36.0
     slug: cuein
     source: prose
   - &id003
@@ -73,7 +73,7 @@ member_bands:
     name: Logik.io
     relationship: product
     score_band: thin
-    score_composite: 33.5
+    score_composite: 35.1
     slug: logikio
     source: parent-company-property
   label: Thin
@@ -149,7 +149,7 @@ members:
 members_unrated: []
 name: ServiceNow
 overview: 'ServiceNow publishes its API surface across 7 provider profiles indexed on the APIs.io network,
-  of which 7 carry a rating. The rated members span 53.8 points, from 56.4 down to 2.6.
+  of which 7 carry a rating. The rated members span 56.7 points, from 59.3 down to 2.6.
 
 
   Its highest-rated surfaces are Moveworks, Cuein, Logik.io, ServiceNow Flow Designer, Element AI.'

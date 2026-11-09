@@ -6,21 +6,21 @@ description: Boomi is a leading integration platform that allows organizations t
   and pre-built connectors, businesses can quickly and easily create integrations that streamline processes,
   improve productivity, and enhance the overall customer experience.
 estate_rating:
-  agent_avg: 13.2
+  agent_avg: 14.0
   agent_band: emerging
   agent_native: 0
   agent_raw: 17.5
   agent_ready: 1
   band: emerging
-  best: 53.1
-  composite_avg: 23.0
+  best: 45.9
+  composite_avg: 22.4
   composite_band: emerging
-  composite_raw: 28.4
+  composite_raw: 26.2
   developing: 1
   exemplar: 0
-  rating: 19.1
+  rating: 19.0
   scored: 3
-  spread: 52.3
+  spread: 45.1
   strength: 1
   strong: 0
   worst: 0.8
@@ -44,7 +44,7 @@ member_bands:
     name: Rivery
     relationship: product
     score_band: developing
-    score_composite: 53.1
+    score_composite: 45.9
     slug: rivery
     source: prose
   label: Developing
@@ -63,7 +63,7 @@ member_bands:
     name: APIIDA
     relationship: acquisition
     score_band: thin
-    score_composite: 31.4
+    score_composite: 31.9
     slug: apiida
     source: declared
   label: Thin
@@ -96,7 +96,7 @@ members:
 members_unrated: []
 name: Boomi
 overview: 'Boomi publishes its API surface across 3 provider profiles indexed on the APIs.io network,
-  of which 3 carry a rating. The rated members span 52.3 points, from 53.1 down to 0.8.
+  of which 3 carry a rating. The rated members span 45.1 points, from 45.9 down to 0.8.
 
 
   Its highest-rated surfaces are Rivery, APIIDA, Mashery.'

@@ -8,19 +8,19 @@ description: 'Nasdaq, Inc. operates the Nasdaq stock exchanges and sells market 
   client-credentials, customer-specific base URL), and a Kafka-based Streaming API delivered through first-party
   Java and Python SDKs.'
 estate_rating:
-  agent_avg: 9.9
-  agent_band: minimal
+  agent_avg: 10.8
+  agent_band: emerging
   agent_native: 0
   agent_raw: 8.9
   agent_ready: 0
   band: emerging
   best: 13.9
-  composite_avg: 16.0
+  composite_avg: 16.3
   composite_band: emerging
   composite_raw: 9.7
   developing: 0
   exemplar: 0
-  rating: 13.6
+  rating: 14.1
   scored: 3
   spread: 10.5
   strength: 0

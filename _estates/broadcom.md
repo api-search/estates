@@ -7,23 +7,23 @@ description: Broadcom is a global technology company that specializes in the des
   electronics markets. Broadcom's technology is used in a variety of devices such as smartphones, tablets,
   routers, and smart TVs.
 estate_rating:
-  agent_avg: 6.3
+  agent_avg: 6.5
   agent_band: minimal
   agent_native: 0
   agent_raw: 5.6
   agent_ready: 1
   band: emerging
-  best: 52.2
-  composite_avg: 14.4
+  best: 62.1
+  composite_avg: 14.8
   composite_band: emerging
-  composite_raw: 13.5
-  developing: 4
+  composite_raw: 13.9
+  developing: 3
   exemplar: 0
-  rating: 11.2
+  rating: 11.5
   scored: 29
-  spread: 52.2
-  strength: 4
-  strong: 0
+  spread: 62.1
+  strength: 5
+  strong: 1
   worst: 0.0
 estate_root: null
 estate_root_name: null
@@ -31,9 +31,9 @@ image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/broadcom.p
 is_subfamily: false
 layout: estate
 member_bands:
-- band: developing
-  blurb: Usable, with meaningful gaps to close
-  count: 4
+- band: strong
+  blurb: Solid coverage with minor gaps
+  count: 1
   items:
   - &id001
     acquired: 2018
@@ -44,10 +44,16 @@ member_bands:
     immediate_parent: vmware
     name: CloudHealth
     relationship: acquisition
-    score_band: developing
-    score_composite: 52.2
+    score_band: strong
+    score_composite: 62.1
     slug: cloudhealth
     source: declared
+  label: Strong
+  open: true
+- band: developing
+  blurb: Usable, with meaningful gaps to close
+  count: 3
+  items:
   - &id002
     acquired: 2023
     agent_band: agent-aware
@@ -71,7 +77,7 @@ member_bands:
     name: Brocade
     relationship: acquisition
     score_band: developing
-    score_composite: 42.9
+    score_composite: 44.5
     slug: brocade
     source: declared
   - &id004
@@ -515,7 +521,7 @@ members:
 members_unrated: []
 name: Broadcom
 overview: 'Broadcom publishes its API surface across 32 provider profiles indexed on the APIs.io network,
-  of which 32 carry a rating. The rated members span 52.2 points, from 52.2 down to 0.0.
+  of which 32 carry a rating. The rated members span 62.1 points, from 62.1 down to 0.0.
 
 
   Its highest-rated surfaces are CloudHealth, VMware, Brocade, AppNeta, Symantec.'
@@ -530,8 +536,8 @@ subfamilies:
   member_count: 12
   members:
   - name: CloudHealth
-    score_band: developing
-    score_composite: 52.2
+    score_band: strong
+    score_composite: 62.1
     slug: cloudhealth
   - name: VMware Tanzu
     score_band: thin

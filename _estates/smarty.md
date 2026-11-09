@@ -9,19 +9,19 @@ description: Smarty (formerly SmartyStreets) is an address intelligence company 
   for high-throughput workloads, with US address lookups reaching up to 25,000 per second, making Smarty
   suitable for enterprise address validation pipelines and real-time checkout address autocomplete.
 estate_rating:
-  agent_avg: 5.9
+  agent_avg: 6.6
   agent_band: minimal
   agent_native: 0
   agent_raw: 0.0
   agent_ready: 0
   band: emerging
   best: 5.6
-  composite_avg: 13.5
+  composite_avg: 13.7
   composite_band: emerging
   composite_raw: 5.6
   developing: 0
   exemplar: 0
-  rating: 10.5
+  rating: 10.9
   scored: 4
   spread: 0.0
   strength: 0

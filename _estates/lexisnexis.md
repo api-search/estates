@@ -7,21 +7,21 @@ description: LexisNexis is a global provider of legal, regulatory, and business 
   applications. Most LexisNexis APIs are partner-access only and require contractual agreements before
   credentials and OpenAPI specifications are released.
 estate_rating:
-  agent_avg: 14.4
+  agent_avg: 15.1
   agent_band: emerging
   agent_native: 0
   agent_raw: 18.3
   agent_ready: 2
   band: emerging
-  best: 51.7
-  composite_avg: 23.8
+  best: 53.9
+  composite_avg: 24.5
   composite_band: emerging
-  composite_raw: 27.8
+  composite_raw: 28.8
   developing: 1
   exemplar: 0
-  rating: 20.0
+  rating: 20.7
   scored: 5
-  spread: 48.0
+  spread: 50.2
   strength: 1
   strong: 0
   worst: 3.7
@@ -45,7 +45,7 @@ member_bands:
     name: Human API
     relationship: product
     score_band: developing
-    score_composite: 51.7
+    score_composite: 53.9
     slug: human-api
     source: parent-company-property
   label: Developing
@@ -77,7 +77,7 @@ member_bands:
     name: Lex Machina
     relationship: acquisition
     score_band: thin
-    score_composite: 31.2
+    score_composite: 34.3
     slug: lex-machina
     source: declared
   label: Thin
@@ -131,7 +131,7 @@ members:
 members_unrated: []
 name: LexisNexis
 overview: 'LexisNexis publishes its API surface across 5 provider profiles indexed on the APIs.io network,
-  of which 5 carry a rating. The rated members span 48.0 points, from 51.7 down to 3.7.
+  of which 5 carry a rating. The rated members span 50.2 points, from 53.9 down to 3.7.
 
 
   Its highest-rated surfaces are Human API, LexisNexis Risk Solutions, Lex Machina, Henchman, BehavioSec.'
@@ -147,7 +147,7 @@ subfamilies:
   members:
   - name: Human API
     score_band: developing
-    score_composite: 51.7
+    score_composite: 53.9
     slug: human-api
   - name: BehavioSec
     score_band: minimal

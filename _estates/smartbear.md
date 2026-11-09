@@ -8,21 +8,21 @@ description: SmartBear is a software company that provides AI-powered tools for 
   manage API definitions, automate lifecycle workflows, and integrate SwaggerHub with CI/CD pipelines
   and third-party services.
 estate_rating:
-  agent_avg: 15.3
+  agent_avg: 16.0
   agent_band: emerging
   agent_native: 0
-  agent_raw: 18.3
+  agent_raw: 18.6
   agent_ready: 2
   band: thin
-  best: 76.9
-  composite_avg: 34.1
+  best: 78.5
+  composite_avg: 34.6
   composite_band: thin
-  composite_raw: 43.0
+  composite_raw: 43.5
   developing: 2
   exemplar: 2
-  rating: 26.6
+  rating: 27.2
   scored: 8
-  spread: 64.4
+  spread: 66.0
   strength: 10
   strong: 1
   worst: 12.5
@@ -46,7 +46,7 @@ member_bands:
     name: Bugsnag
     relationship: acquisition
     score_band: exemplar
-    score_composite: 76.9
+    score_composite: 78.5
     slug: bugsnag
     source: declared
   - &id002
@@ -59,7 +59,7 @@ member_bands:
     name: Stoplight
     relationship: acquisition
     score_band: exemplar
-    score_composite: 74.8
+    score_composite: 76.3
     slug: stoplight
     source: declared
   label: Exemplar
@@ -78,7 +78,7 @@ member_bands:
     name: Swagger Codegen
     relationship: product
     score_band: strong
-    score_composite: 55.7
+    score_composite: 56.1
     slug: swagger-codegen
     source: declared
   label: Strong
@@ -90,14 +90,14 @@ member_bands:
   - &id004
     acquired: null
     agent_band: agent-aware
-    agent_score: 19.0
+    agent_score: 21.3
     api_count: 2
     api_count_basis: published
     immediate_parent: smartbear
     name: SwaggerHub
     relationship: acquisition
     score_band: developing
-    score_composite: 48.5
+    score_composite: 46.8
     slug: swaggerhub
     source: declared
   - &id005
@@ -110,7 +110,7 @@ member_bands:
     name: Reflect
     relationship: acquisition
     score_band: developing
-    score_composite: 41.5
+    score_composite: 43.9
     slug: reflect
     source: declared
   label: Developing
@@ -194,7 +194,7 @@ members:
 members_unrated: []
 name: SmartBear
 overview: 'SmartBear publishes its API surface across 9 provider profiles indexed on the APIs.io network,
-  of which 9 carry a rating. The rated members span 64.4 points, from 76.9 down to 12.5.
+  of which 9 carry a rating. The rated members span 66.0 points, from 78.5 down to 12.5.
 
 
   Its highest-rated surfaces are Bugsnag, Stoplight, Swagger Codegen, SwaggerHub, Reflect.'
@@ -225,7 +225,7 @@ subfamilies:
   members:
   - name: Swagger Codegen
     score_band: strong
-    score_composite: 55.7
+    score_composite: 56.1
     slug: swagger-codegen
   name: swagger
   on_network: true

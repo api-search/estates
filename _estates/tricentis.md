@@ -12,21 +12,21 @@ description: Tricentis is an enterprise continuous testing and quality engineeri
   Protocol (MCP) servers plus an open-source, Apache-2.0 catalog of agent skills for driving Tosca and
   qTest from AI coding assistants.
 estate_rating:
-  agent_avg: 9.8
-  agent_band: minimal
+  agent_avg: 10.7
+  agent_band: emerging
   agent_native: 0
   agent_raw: 8.6
   agent_ready: 0
   band: emerging
-  best: 40.3
-  composite_avg: 21.3
+  best: 49.6
+  composite_avg: 22.8
   composite_band: emerging
-  composite_raw: 24.0
+  composite_raw: 27.1
   developing: 1
   exemplar: 0
-  rating: 16.7
+  rating: 18.0
   scored: 3
-  spread: 25.7
+  spread: 35.0
   strength: 1
   strong: 0
   worst: 14.6
@@ -50,7 +50,7 @@ member_bands:
     name: Testim
     relationship: acquisition
     score_band: developing
-    score_composite: 40.3
+    score_composite: 49.6
     slug: testim-io
     source: declared
   label: Developing
@@ -96,7 +96,7 @@ members:
 members_unrated: []
 name: Tricentis
 overview: 'Tricentis publishes its API surface across 3 provider profiles indexed on the APIs.io network,
-  of which 3 carry a rating. The rated members span 25.7 points, from 40.3 down to 14.6.
+  of which 3 carry a rating. The rated members span 35.0 points, from 49.6 down to 14.6.
 
 
   Its highest-rated surfaces are Testim, Waldo, SpecFlow.'

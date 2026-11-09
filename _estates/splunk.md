@@ -7,23 +7,23 @@ description: Splunk is a data platform that enables organizations to search, mon
   performance monitoring, and AI-driven analytics, helping enterprises turn data into actionable insights
   and operational intelligence.
 estate_rating:
-  agent_avg: 10.6
+  agent_avg: 11.3
   agent_band: emerging
   agent_native: 0
   agent_raw: 10.6
   agent_ready: 1
   band: emerging
-  best: 66.3
-  composite_avg: 25.5
+  best: 69.5
+  composite_avg: 27.0
   composite_band: thin
-  composite_raw: 32.6
+  composite_raw: 35.4
   developing: 1
-  exemplar: 0
-  rating: 19.5
+  exemplar: 1
+  rating: 20.7
   scored: 4
-  spread: 64.6
-  strength: 3
-  strong: 1
+  spread: 67.8
+  strength: 4
+  strong: 0
   worst: 1.7
 estate_root: cisco
 estate_root_name: Cisco
@@ -31,8 +31,8 @@ image: https://www.splunk.com/content/dam/splunk2/images/icons/favicons/favicon.
 is_subfamily: true
 layout: estate
 member_bands:
-- band: strong
-  blurb: Solid coverage with minor gaps
+- band: exemplar
+  blurb: Complete, well-documented, and agent-ready
   count: 1
   items:
   - &id001
@@ -44,11 +44,11 @@ member_bands:
     immediate_parent: splunk
     name: Splunk Observability Cloud
     relationship: product
-    score_band: strong
-    score_composite: 66.3
+    score_band: exemplar
+    score_composite: 69.5
     slug: splunk-observability
     source: declared
-  label: Strong
+  label: Exemplar
   open: true
 - band: developing
   blurb: Usable, with meaningful gaps to close
@@ -64,7 +64,7 @@ member_bands:
     name: Splunk SOAR
     relationship: acquisition
     score_band: developing
-    score_composite: 44.7
+    score_composite: 52.6
     slug: splunk-soar
     source: declared
   label: Developing
@@ -137,7 +137,7 @@ members:
 members_unrated: []
 name: Splunk
 overview: 'Splunk publishes its API surface across 5 provider profiles indexed on the APIs.io network,
-  of which 5 carry a rating. The rated members span 64.6 points, from 66.3 down to 1.7.
+  of which 5 carry a rating. The rated members span 67.8 points, from 69.5 down to 1.7.
 
 
   Its highest-rated surfaces are Splunk Observability Cloud, Splunk SOAR, Splunk On-Call (VictorOps),

@@ -8,21 +8,21 @@ description: Abstract API is a platform that offers a wide range of API services
   generation. Abstract API provides a seamless way for developers to access powerful features without
   having to build them from scratch.
 estate_rating:
-  agent_avg: 9.6
-  agent_band: minimal
+  agent_avg: 10.3
+  agent_band: emerging
   agent_native: 0
   agent_raw: 8.3
   agent_ready: 1
   band: emerging
-  best: 26.1
-  composite_avg: 15.6
+  best: 27.7
+  composite_avg: 16.0
   composite_band: emerging
-  composite_raw: 10.4
+  composite_raw: 10.8
   developing: 0
   exemplar: 0
-  rating: 13.2
+  rating: 13.7
   scored: 4
-  spread: 20.9
+  spread: 22.5
   strength: 0
   strong: 0
   worst: 5.2
@@ -32,8 +32,8 @@ image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/abstract-a
 is_subfamily: false
 layout: estate
 member_bands:
-- band: emerging
-  blurb: Early or largely undocumented
+- band: thin
+  blurb: Limited public surface area
   count: 1
   items:
   - &id001
@@ -45,11 +45,11 @@ member_bands:
     immediate_parent: abstract-api
     name: Abstract API Phone Validation
     relationship: product
-    score_band: emerging
-    score_composite: 26.1
+    score_band: thin
+    score_composite: 27.7
     slug: abstractapi-phone
     source: declared
-  label: Emerging
+  label: Thin
   open: false
 - band: minimal
   blurb: Almost no public developer surface
@@ -106,7 +106,7 @@ members:
 members_unrated: []
 name: Abstract API
 overview: 'Abstract API publishes its API surface across 4 provider profiles indexed on the APIs.io network,
-  of which 4 carry a rating. The rated members span 20.9 points, from 26.1 down to 5.2.
+  of which 4 carry a rating. The rated members span 22.5 points, from 27.7 down to 5.2.
 
 
   Its highest-rated surfaces are Abstract API Phone Validation, Email Validation, IP Geolocation, Phone

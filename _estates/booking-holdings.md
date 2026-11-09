@@ -6,19 +6,19 @@ description: Booking Holdings is the world's leading provider of online travel a
   FareHarbor, HotelsCombined, Cheapflights, and Momondo. The company connects travelers with accommodations,
   flights, rental cars, restaurant reservations, and travel experiences worldwide.
 estate_rating:
-  agent_avg: 12.4
+  agent_avg: 13.5
   agent_band: emerging
   agent_native: 0
-  agent_raw: 15.6
+  agent_raw: 16.3
   agent_ready: 1
   band: emerging
   best: 64.8
-  composite_avg: 25.6
+  composite_avg: 25.9
   composite_band: thin
   composite_raw: 35.4
   developing: 0
   exemplar: 0
-  rating: 20.3
+  rating: 20.9
   scored: 3
   spread: 44.3
   strength: 2
@@ -37,7 +37,7 @@ member_bands:
   - &id001
     acquired: null
     agent_band: agent-ready
-    agent_score: 43.6
+    agent_score: 45.8
     api_count: 17
     api_count_basis: published
     immediate_parent: booking-holdings

@@ -13,19 +13,19 @@ description: A Dutch multinational health technology company focused on diagnost
   IntelliSpace) layered on HSDP. The legacy Philips Hue lighting API is no longer a Philips offering -
   Hue has been spun off into Signify and is published at developers.meethue.com.
 estate_rating:
-  agent_avg: 6.6
+  agent_avg: 7.4
   agent_band: minimal
   agent_native: 0
   agent_raw: 0.0
   agent_ready: 0
   band: emerging
   best: 3.7
-  composite_avg: 13.6
+  composite_avg: 13.8
   composite_band: emerging
   composite_raw: 3.2
   developing: 0
   exemplar: 0
-  rating: 10.8
+  rating: 11.2
   scored: 3
   spread: 0.7
   strength: 0

@@ -14,19 +14,19 @@ description: 'Centene Corporation is a Fortune 500 managed care organization del
   with a per-API audience. Beyond the mandated interoperability estate Centene also publishes X12 / CAQH
   CORE EDI transaction, provider-search, product-mapping and care-management APIs.'
 estate_rating:
-  agent_avg: 8.3
+  agent_avg: 8.9
   agent_band: minimal
   agent_native: 0
   agent_raw: 6.0
   agent_ready: 1
   band: emerging
   best: 34.7
-  composite_avg: 15.0
+  composite_avg: 15.2
   composite_band: emerging
   composite_raw: 10.2
   developing: 0
   exemplar: 0
-  rating: 12.3
+  rating: 12.7
   scored: 5
   spread: 31.6
   strength: 0

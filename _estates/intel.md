@@ -4,21 +4,21 @@ category: Estates
 description: Discover Intel® Trust Authority, the independent attestation service for securing your confidential
   computing workloads.
 estate_rating:
-  agent_avg: 6.0
+  agent_avg: 6.5
   agent_band: minimal
   agent_native: 0
   agent_raw: 3.1
   agent_ready: 0
-  band: minimal
-  best: 26.1
-  composite_avg: 12.3
+  band: emerging
+  best: 27.7
+  composite_avg: 12.4
   composite_band: emerging
-  composite_raw: 7.7
+  composite_raw: 7.5
   developing: 0
   exemplar: 0
-  rating: 9.8
+  rating: 10.0
   scored: 8
-  spread: 26.1
+  spread: 27.7
   strength: 0
   strong: 0
   worst: 0.0
@@ -28,9 +28,9 @@ image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/intel.png
 is_subfamily: false
 layout: estate
 member_bands:
-- band: emerging
-  blurb: Early or largely undocumented
-  count: 2
+- band: thin
+  blurb: Limited public surface area
+  count: 1
   items:
   - &id001
     acquired: null
@@ -41,10 +41,16 @@ member_bands:
     immediate_parent: intel
     name: Moovit
     relationship: acquisition
-    score_band: emerging
-    score_composite: 26.1
+    score_band: thin
+    score_composite: 27.7
     slug: moovit
     source: prose
+  label: Thin
+  open: false
+- band: emerging
+  blurb: Early or largely undocumented
+  count: 1
+  items:
   - &id002
     acquired: null
     agent_band: human-only
@@ -74,7 +80,7 @@ member_bands:
     name: Mobileye
     relationship: acquisition
     score_band: minimal
-    score_composite: 10.4
+    score_composite: 7.2
     slug: mobileye
     source: prose
   - &id004
@@ -158,7 +164,7 @@ members:
 members_unrated: []
 name: Intel
 overview: 'Intel publishes its API surface across 8 provider profiles indexed on the APIs.io network,
-  of which 8 carry a rating. The rated members span 26.1 points, from 26.1 down to 0.0.
+  of which 8 carry a rating. The rated members span 27.7 points, from 27.7 down to 0.0.
 
 
   Its highest-rated surfaces are Moovit, Granulate, Mobileye, Habana Labs, Aepona.'

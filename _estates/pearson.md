@@ -12,21 +12,21 @@ description: 'Pearson plc is the world''s largest learning company, operating co
   What remains public is an OIDC discovery document, a live status page, a security disclosure policy,
   LTI 1.3 guidance, and three retired SIS WSDLs.'
 estate_rating:
-  agent_avg: 10.0
+  agent_avg: 10.8
   agent_band: emerging
   agent_native: 0
   agent_raw: 9.0
   agent_ready: 0
   band: emerging
-  best: 28.1
-  composite_avg: 18.3
+  best: 29.7
+  composite_avg: 18.8
   composite_band: emerging
-  composite_raw: 15.9
+  composite_raw: 16.5
   developing: 0
   exemplar: 0
-  rating: 15.0
+  rating: 15.6
   scored: 3
-  spread: 25.2
+  spread: 26.8
   strength: 0
   strong: 0
   worst: 2.9
@@ -50,7 +50,7 @@ member_bands:
     name: Credly
     relationship: acquisition
     score_band: thin
-    score_composite: 28.1
+    score_composite: 29.7
     slug: credly
     source: prose
   label: Thin
@@ -102,7 +102,7 @@ members:
 members_unrated: []
 name: Pearson
 overview: 'Pearson publishes its API surface across 3 provider profiles indexed on the APIs.io network,
-  of which 3 carry a rating. The rated members span 25.2 points, from 28.1 down to 2.9.
+  of which 3 carry a rating. The rated members span 26.8 points, from 29.7 down to 2.9.
 
 
   Its highest-rated surfaces are Credly, Scott Foresman, Clutch Learning.'

@@ -12,19 +12,19 @@ description: OneTrust is an enterprise trust, privacy, and AI-governance platfor
   against a per-tenant environment host, and the portal also serves an RFC 9727 /.well-known/api-catalog,
   an llms.txt, and a public remote MCP server.
 estate_rating:
-  agent_avg: 7.0
+  agent_avg: 7.8
   agent_band: minimal
   agent_native: 0
   agent_raw: 1.0
   agent_ready: 0
   band: emerging
   best: 26.0
-  composite_avg: 17.1
+  composite_avg: 17.5
   composite_band: emerging
-  composite_raw: 12.8
+  composite_raw: 13.1
   developing: 0
   exemplar: 0
-  rating: 13.1
+  rating: 13.6
   scored: 3
   spread: 23.4
   strength: 0
@@ -69,7 +69,7 @@ member_bands:
     name: Tugboat Logic
     relationship: product
     score_band: minimal
-    score_composite: 9.8
+    score_composite: 10.8
     slug: tugboat-logic
     source: declared
   - &id003

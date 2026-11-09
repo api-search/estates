@@ -4,21 +4,21 @@ category: Estates
 description: Collection of Oracle's APIs and developer resources across cloud infrastructure, databases,
   AI services, SaaS applications, and platform services.
 estate_rating:
-  agent_avg: 16.4
+  agent_avg: 16.6
   agent_band: emerging
   agent_native: 1
   agent_raw: 17.4
   agent_ready: 7
   band: emerging
-  best: 75.3
-  composite_avg: 29.2
+  best: 81.7
+  composite_avg: 29.8
   composite_band: thin
-  composite_raw: 30.7
+  composite_raw: 31.3
   developing: 14
   exemplar: 3
-  rating: 24.1
+  rating: 24.5
   scored: 31
-  spread: 75.3
+  spread: 81.7
   strength: 23
   strong: 0
   worst: 0.0
@@ -34,19 +34,6 @@ member_bands:
   items:
   - &id001
     acquired: null
-    agent_band: agent-native
-    agent_score: 52.1
-    api_count: 9
-    api_count_basis: published
-    immediate_parent: oracle
-    name: Oracle Cloud Infrastructure
-    relationship: product
-    score_band: exemplar
-    score_composite: 75.3
-    slug: oracle-cloud
-    source: declared
-  - &id002
-    acquired: null
     agent_band: agent-ready
     agent_score: 31.7
     api_count: 59
@@ -55,8 +42,21 @@ member_bands:
     name: Oracle Hospitality
     relationship: product
     score_band: exemplar
-    score_composite: 74.0
+    score_composite: 81.7
     slug: oracle-hospitality
+    source: declared
+  - &id002
+    acquired: null
+    agent_band: agent-native
+    agent_score: 52.1
+    api_count: 9
+    api_count_basis: published
+    immediate_parent: oracle
+    name: Oracle Cloud Infrastructure
+    relationship: product
+    score_band: exemplar
+    score_composite: 76.9
+    slug: oracle-cloud
     source: declared
   - &id003
     acquired: null
@@ -78,6 +78,32 @@ member_bands:
   count: 14
   items:
   - &id004
+    acquired: 2014
+    agent_band: agent-aware
+    agent_score: 27.6
+    api_count: 2
+    api_count_basis: published
+    immediate_parent: oracle
+    name: Responsys
+    relationship: acquisition
+    score_band: developing
+    score_composite: 51.6
+    slug: responsys
+    source: declared
+  - &id005
+    acquired: null
+    agent_band: agent-ready
+    agent_score: 34.9
+    api_count: 3
+    api_count_basis: published
+    immediate_parent: oracle
+    name: Oracle Eloqua
+    relationship: acquisition
+    score_band: developing
+    score_composite: 50.7
+    slug: eloqua
+    source: declared
+  - &id006
     acquired: null
     agent_band: agent-ready
     agent_score: 34.9
@@ -90,20 +116,7 @@ member_bands:
     score_composite: 49.8
     slug: oracle-database
     source: declared
-  - &id005
-    acquired: null
-    agent_band: agent-ready
-    agent_score: 34.9
-    api_count: 3
-    api_count_basis: published
-    immediate_parent: oracle
-    name: Oracle Eloqua
-    relationship: acquisition
-    score_band: developing
-    score_composite: 49.8
-    slug: eloqua
-    source: declared
-  - &id006
+  - &id007
     acquired: null
     agent_band: agent-aware
     agent_score: 27.8
@@ -115,19 +128,6 @@ member_bands:
     score_band: developing
     score_composite: 49.8
     slug: peoplesoft
-    source: declared
-  - &id007
-    acquired: 2014
-    agent_band: agent-aware
-    agent_score: 27.6
-    api_count: 2
-    api_count_basis: published
-    immediate_parent: oracle
-    name: Responsys
-    relationship: acquisition
-    score_band: developing
-    score_composite: 49.1
-    slug: responsys
     source: declared
   - &id008
     acquired: null
@@ -144,19 +144,6 @@ member_bands:
     source: declared
   - &id009
     acquired: null
-    agent_band: agent-aware
-    agent_score: 28.5
-    api_count: 2
-    api_count_basis: published
-    immediate_parent: oracle
-    name: Oracle Retail
-    relationship: product
-    score_band: developing
-    score_composite: 46.5
-    slug: oracle-retail
-    source: declared
-  - &id010
-    acquired: null
     agent_band: agent-ready
     agent_score: 31.8
     api_count: 1
@@ -165,8 +152,21 @@ member_bands:
     name: Oracle Health Data Intelligence
     relationship: product
     score_band: developing
-    score_composite: 46.4
+    score_composite: 48.0
     slug: oracle-health-data-intelligence
+    source: declared
+  - &id010
+    acquired: null
+    agent_band: agent-aware
+    agent_score: 28.5
+    api_count: 2
+    api_count_basis: published
+    immediate_parent: oracle
+    name: Oracle Retail
+    relationship: product
+    score_band: developing
+    score_composite: 47.0
+    slug: oracle-retail
     source: declared
   - &id011
     acquired: 2022
@@ -178,10 +178,23 @@ member_bands:
     name: Oracle Health (Cerner)
     relationship: acquisition
     score_band: developing
-    score_composite: 44.7
+    score_composite: 45.5
     slug: oracle-health
     source: declared
   - &id012
+    acquired: null
+    agent_band: agent-ready
+    agent_score: 28.7
+    api_count: 1
+    api_count_basis: published
+    immediate_parent: oracle-cloud
+    name: Apiary
+    relationship: product
+    score_band: developing
+    score_composite: 44.0
+    slug: apiary
+    source: prose
+  - &id013
     acquired: null
     agent_band: agent-aware
     agent_score: 20.7
@@ -194,7 +207,7 @@ member_bands:
     score_composite: 43.9
     slug: oracle-fusion
     source: declared
-  - &id013
+  - &id014
     acquired: null
     agent_band: agent-aware
     agent_score: 23.0
@@ -207,7 +220,7 @@ member_bands:
     score_composite: 43.6
     slug: oracle-weblogic
     source: declared
-  - &id014
+  - &id015
     acquired: null
     agent_band: agent-aware
     agent_score: 25.4
@@ -220,19 +233,6 @@ member_bands:
     score_composite: 43.4
     slug: oracle-primavera
     source: declared
-  - &id015
-    acquired: null
-    agent_band: agent-ready
-    agent_score: 28.7
-    api_count: 1
-    api_count_basis: published
-    immediate_parent: oracle-cloud
-    name: Apiary
-    relationship: product
-    score_band: developing
-    score_composite: 42.6
-    slug: apiary
-    source: prose
   - &id016
     acquired: null
     agent_band: agent-aware
@@ -275,7 +275,7 @@ member_bands:
     name: Oracle Container Engine for Kubernetes
     relationship: product
     score_band: thin
-    score_composite: 36.0
+    score_composite: 37.6
     slug: oracle-container-engine
     source: declared
   - &id019
@@ -512,11 +512,11 @@ members:
 members_unrated: []
 name: Oracle
 overview: 'Oracle publishes its API surface across 32 provider profiles indexed on the APIs.io network,
-  of which 32 carry a rating. The rated members span 75.3 points, from 75.3 down to 0.0.
+  of which 32 carry a rating. The rated members span 81.7 points, from 81.7 down to 0.0.
 
 
-  Its highest-rated surfaces are Oracle Cloud Infrastructure, Oracle Hospitality, Oracle Siebel, Oracle
-  Database, Oracle Eloqua.'
+  Its highest-rated surfaces are Oracle Hospitality, Oracle Cloud Infrastructure, Oracle Siebel, Responsys,
+  Oracle Eloqua.'
 parent_provider: oracle
 permalink: /estates/oracle/
 slug: oracle
@@ -540,7 +540,7 @@ subfamilies:
   members:
   - name: Apiary
     score_band: developing
-    score_composite: 42.6
+    score_composite: 44.0
     slug: apiary
   name: Oracle Cloud Infrastructure
   on_network: true

@@ -6,23 +6,23 @@ description: FIS (Fidelity National Information Services) is a global leader in 
   marketplace. APIs connect financial institutions, fintechs, and enterprises to FIS banking and payment
   infrastructure.
 estate_rating:
-  agent_avg: 14.2
+  agent_avg: 15.0
   agent_band: emerging
   agent_native: 0
   agent_raw: 18.8
   agent_ready: 2
   band: emerging
-  best: 62.1
-  composite_avg: 26.0
+  best: 58.5
+  composite_avg: 25.1
   composite_band: thin
-  composite_raw: 33.9
-  developing: 0
+  composite_raw: 31.2
+  developing: 1
   exemplar: 0
-  rating: 21.3
+  rating: 21.1
   scored: 4
-  spread: 54.8
-  strength: 4
-  strong: 2
+  spread: 51.2
+  strength: 3
+  strong: 1
   worst: 7.3
 estate_root: null
 estate_root_name: null
@@ -32,22 +32,9 @@ layout: estate
 member_bands:
 - band: strong
   blurb: Solid coverage with minor gaps
-  count: 2
+  count: 1
   items:
   - &id001
-    acquired: null
-    agent_band: agent-ready
-    agent_score: 36.0
-    api_count: 2
-    api_count_basis: published
-    immediate_parent: fis
-    name: Payrix
-    relationship: acquisition
-    score_band: strong
-    score_composite: 62.1
-    slug: payrix
-    source: prose
-  - &id002
     acquired: null
     agent_band: agent-ready
     agent_score: 36.1
@@ -57,11 +44,30 @@ member_bands:
     name: Bond
     relationship: acquisition
     score_band: strong
-    score_composite: 58.2
+    score_composite: 58.5
     slug: bond
     source: prose
   label: Strong
   open: true
+- band: developing
+  blurb: Usable, with meaningful gaps to close
+  count: 1
+  items:
+  - &id002
+    acquired: null
+    agent_band: agent-ready
+    agent_score: 36.0
+    api_count: 2
+    api_count_basis: published
+    immediate_parent: fis
+    name: Payrix
+    relationship: acquisition
+    score_band: developing
+    score_composite: 51.2
+    slug: payrix
+    source: prose
+  label: Developing
+  open: false
 - band: minimal
   blurb: Almost no public developer surface
   count: 2
@@ -104,10 +110,10 @@ members:
 members_unrated: []
 name: FIS Global
 overview: 'FIS Global publishes its API surface across 4 provider profiles indexed on the APIs.io network,
-  of which 4 carry a rating. The rated members span 54.8 points, from 62.1 down to 7.3.
+  of which 4 carry a rating. The rated members span 51.2 points, from 58.5 down to 7.3.
 
 
-  Its highest-rated surfaces are Payrix, Bond, IntelliMatch, SunGard Data Systems.'
+  Its highest-rated surfaces are Bond, Payrix, IntelliMatch, SunGard Data Systems.'
 parent_provider: fis
 permalink: /estates/fis/
 slug: fis

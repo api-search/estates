@@ -14,19 +14,19 @@ description: 'Everyday Health is a consumer health media brand founded in 2002 a
   and an unusually explicit robots.txt that blocks 107 named AI and agent crawlers site-wide while carving
   out two commercial product-review URLs.'
 estate_rating:
-  agent_avg: 6.6
+  agent_avg: 7.4
   agent_band: minimal
   agent_native: 0
   agent_raw: 0.0
   agent_ready: 0
   band: emerging
   best: 10.9
-  composite_avg: 15.5
+  composite_avg: 15.7
   composite_band: emerging
   composite_raw: 8.3
   developing: 0
   exemplar: 0
-  rating: 11.9
+  rating: 12.4
   scored: 3
   spread: 7.2
   strength: 0

@@ -7,19 +7,19 @@ description: Spring is the leading open-source application framework for Java. T
   rapid application development with embedded servers and auto-configuration. Spring is maintained by
   VMware and hosted under the Spring Projects GitHub organization.
 estate_rating:
-  agent_avg: 13.2
+  agent_avg: 13.8
   agent_band: emerging
   agent_native: 0
   agent_raw: 15.4
   agent_ready: 0
   band: emerging
   best: 38.1
-  composite_avg: 27.1
+  composite_avg: 27.3
   composite_band: thin
   composite_raw: 33.2
   developing: 0
   exemplar: 0
-  rating: 21.5
+  rating: 21.9
   scored: 6
   spread: 8.3
   strength: 0

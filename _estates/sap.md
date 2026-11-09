@@ -3,23 +3,23 @@ api_total: 93
 category: Estates
 description: Collection of SAP's enterprise APIs for business applications and cloud services.
 estate_rating:
-  agent_avg: 19.5
+  agent_avg: 19.6
   agent_band: emerging
   agent_native: 0
-  agent_raw: 21.3
+  agent_raw: 21.1
   agent_ready: 7
   band: thin
-  best: 66.5
-  composite_avg: 32.3
+  best: 68.3
+  composite_avg: 32.1
   composite_band: thin
-  composite_raw: 34.8
-  developing: 9
+  composite_raw: 34.5
+  developing: 10
   exemplar: 1
-  rating: 27.2
+  rating: 27.1
   scored: 25
-  spread: 66.5
-  strength: 14
-  strong: 1
+  spread: 68.3
+  strength: 13
+  strong: 0
   worst: 0.0
 estate_root: null
 estate_root_name: null
@@ -41,35 +41,16 @@ member_bands:
     name: SAP Emarsys
     relationship: product
     score_band: exemplar
-    score_composite: 66.5
+    score_composite: 68.3
     slug: emarsys
     source: parent-company-property
   label: Exemplar
   open: true
-- band: strong
-  blurb: Solid coverage with minor gaps
-  count: 1
-  items:
-  - &id002
-    acquired: null
-    agent_band: agent-aware
-    agent_score: 21.5
-    api_count: 1
-    api_count_basis: split
-    immediate_parent: sap
-    name: Dremiocorporation
-    relationship: product
-    score_band: strong
-    score_composite: 57.2
-    slug: dremiocorporation
-    source: prose
-  label: Strong
-  open: true
 - band: developing
   blurb: Usable, with meaningful gaps to close
-  count: 9
+  count: 10
   items:
-  - &id003
+  - &id002
     acquired: null
     agent_band: agent-ready
     agent_score: 30.5
@@ -82,7 +63,7 @@ member_bands:
     score_composite: 53.4
     slug: sap-brim-billing-and-revenue-innovation-management
     source: declared
-  - &id004
+  - &id003
     acquired: null
     agent_band: agent-aware
     agent_score: 28.4
@@ -95,7 +76,7 @@ member_bands:
     score_composite: 52.6
     slug: sap-bi-tools
     source: declared
-  - &id005
+  - &id004
     acquired: null
     agent_band: agent-ready
     agent_score: 54.8
@@ -105,10 +86,10 @@ member_bands:
     name: Prior Labs
     relationship: product
     score_band: developing
-    score_composite: 51.3
+    score_composite: 51.8
     slug: priorlabs
     source: prose
-  - &id006
+  - &id005
     acquired: null
     agent_band: agent-aware
     agent_score: 25.4
@@ -121,7 +102,7 @@ member_bands:
     score_composite: 48.2
     slug: sap-sales-and-distribution-sd
     source: declared
-  - &id007
+  - &id006
     acquired: null
     agent_band: agent-aware
     agent_score: 22.4
@@ -131,10 +112,10 @@ member_bands:
     name: SAP Integration Suite
     relationship: product
     score_band: developing
-    score_composite: 47.9
+    score_composite: 46.9
     slug: sap-integration-suite
     source: declared
-  - &id008
+  - &id007
     acquired: null
     agent_band: agent-aware
     agent_score: 23.3
@@ -147,7 +128,7 @@ member_bands:
     score_composite: 44.7
     slug: sap-commerce-cloud
     source: declared
-  - &id009
+  - &id008
     acquired: null
     agent_band: agent-ready
     agent_score: 37.8
@@ -157,9 +138,22 @@ member_bands:
     name: Ariba
     relationship: product
     score_band: developing
-    score_composite: 44.0
+    score_composite: 44.5
     slug: ariba
     source: declared
+  - &id009
+    acquired: null
+    agent_band: agent-aware
+    agent_score: 18.3
+    api_count: 1
+    api_count_basis: split
+    immediate_parent: sap
+    name: Dremiocorporation
+    relationship: product
+    score_band: developing
+    score_composite: 42.8
+    slug: dremiocorporation
+    source: prose
   - &id010
     acquired: null
     agent_band: agent-aware
@@ -208,6 +202,19 @@ member_bands:
   - &id013
     acquired: null
     agent_band: agent-aware
+    agent_score: 22.4
+    api_count: 1
+    api_count_basis: published
+    immediate_parent: sap
+    name: SAP Business ByDesign
+    relationship: product
+    score_band: thin
+    score_composite: 36.6
+    slug: sap-bydesign
+    source: declared
+  - &id014
+    acquired: null
+    agent_band: agent-aware
     agent_score: 7.9
     api_count: 4
     api_count_basis: split
@@ -218,7 +225,7 @@ member_bands:
     score_composite: 36.5
     slug: sap-bw
     source: declared
-  - &id014
+  - &id015
     acquired: null
     agent_band: agent-ready
     agent_score: 33.0
@@ -230,19 +237,6 @@ member_bands:
     score_band: thin
     score_composite: 34.9
     slug: ariba-sourcing
-    source: declared
-  - &id015
-    acquired: null
-    agent_band: agent-aware
-    agent_score: 22.4
-    api_count: 1
-    api_count_basis: published
-    immediate_parent: sap
-    name: SAP Business ByDesign
-    relationship: product
-    score_band: thin
-    score_composite: 34.9
-    slug: sap-bydesign
     source: declared
   - &id016
     acquired: null
@@ -267,7 +261,7 @@ member_bands:
     name: SAP Business One
     relationship: product
     score_band: thin
-    score_composite: 31.5
+    score_composite: 33.2
     slug: sap-business-one
     source: declared
   - &id018
@@ -299,7 +293,7 @@ member_bands:
     name: SAP SuccessFactors
     relationship: product
     score_band: emerging
-    score_composite: 24.5
+    score_composite: 26.1
     slug: sap-successfactors
     source: declared
   - &id020
@@ -419,11 +413,11 @@ members:
 members_unrated: []
 name: SAP
 overview: 'SAP publishes its API surface across 25 provider profiles indexed on the APIs.io network, of
-  which 25 carry a rating. The rated members span 66.5 points, from 66.5 down to 0.0.
+  which 25 carry a rating. The rated members span 68.3 points, from 68.3 down to 0.0.
 
 
-  Its highest-rated surfaces are SAP Emarsys, Dremiocorporation, SAP BRIM (Billing and Revenue Innovation
-  Management), SAP BI Tools, Prior Labs.'
+  Its highest-rated surfaces are SAP Emarsys, SAP BRIM (Billing and Revenue Innovation Management), SAP
+  BI Tools, Prior Labs, SAP Sales and Distribution (SD).'
 parent_provider: sap
 permalink: /estates/sap/
 slug: sap

@@ -6,24 +6,24 @@ description: WSO2 API Manager is an open-source API management platform supporti
   agents across on-premises, hybrid, and cloud environments. WSO2 is recognized as a Leader in the Forrester
   Wave API Management Q3 2024 report.
 estate_rating:
-  agent_avg: 19.6
+  agent_avg: 20.4
   agent_band: emerging
   agent_native: 1
   agent_raw: 34.6
   agent_ready: 1
   band: thin
-  best: 61.9
-  composite_avg: 32.8
+  best: 63.3
+  composite_avg: 34.2
   composite_band: thin
-  composite_raw: 54.4
-  developing: 2
+  composite_raw: 57.5
+  developing: 1
   exemplar: 0
-  rating: 27.5
+  rating: 28.7
   scored: 3
-  spread: 11.7
-  strength: 4
-  strong: 1
-  worst: 50.2
+  spread: 10.7
+  strength: 5
+  strong: 2
+  worst: 52.6
 estate_root: null
 estate_root_name: null
 image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/wso2.png
@@ -32,7 +32,7 @@ layout: estate
 member_bands:
 - band: strong
   blurb: Solid coverage with minor gaps
-  count: 1
+  count: 2
   items:
   - &id001
     acquired: 2025
@@ -44,16 +44,29 @@ member_bands:
     name: Moesif
     relationship: acquisition
     score_band: strong
-    score_composite: 61.9
+    score_composite: 63.3
     slug: moesif
+    source: declared
+  - &id002
+    acquired: null
+    agent_band: agent-aware
+    agent_score: 21.0
+    api_count: 3
+    api_count_basis: published
+    immediate_parent: wso2
+    name: Choreo
+    relationship: product
+    score_band: strong
+    score_composite: 56.5
+    slug: choreo
     source: declared
   label: Strong
   open: true
 - band: developing
   blurb: Usable, with meaningful gaps to close
-  count: 2
+  count: 1
   items:
-  - &id002
+  - &id003
     acquired: null
     agent_band: agent-native
     agent_score: 40.5
@@ -63,21 +76,8 @@ member_bands:
     name: Ballerina
     relationship: product
     score_band: developing
-    score_composite: 51.2
+    score_composite: 52.6
     slug: ballerina
-    source: declared
-  - &id003
-    acquired: null
-    agent_band: agent-aware
-    agent_score: 21.0
-    api_count: 3
-    api_count_basis: published
-    immediate_parent: wso2
-    name: Choreo
-    relationship: product
-    score_band: developing
-    score_composite: 50.2
-    slug: choreo
     source: declared
   label: Developing
   open: false
@@ -90,10 +90,10 @@ members:
 members_unrated: []
 name: WSO2
 overview: 'WSO2 publishes its API surface across 3 provider profiles indexed on the APIs.io network, of
-  which 3 carry a rating. The rated members span 11.7 points, from 61.9 down to 50.2.
+  which 3 carry a rating. The rated members span 10.7 points, from 63.3 down to 52.6.
 
 
-  Its highest-rated surfaces are Moesif, Ballerina, Choreo.'
+  Its highest-rated surfaces are Moesif, Choreo, Ballerina.'
 parent_provider: wso2
 permalink: /estates/wso2/
 slug: wso2
@@ -111,5 +111,6 @@ tags:
 - SOAP
 - REST
 - Identity Federation
+- API Gateway
 title: WSO2
 ---

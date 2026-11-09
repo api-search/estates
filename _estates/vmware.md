@@ -4,23 +4,23 @@ category: Estates
 description: Collection of VMware APIs for cloud infrastructure, virtualization, and management solutions
   including vSphere, NSX, vCloud Director, Tanzu, and Aria operations.
 estate_rating:
-  agent_avg: 7.1
+  agent_avg: 7.4
   agent_band: minimal
   agent_native: 0
   agent_raw: 5.6
   agent_ready: 1
   band: emerging
-  best: 52.2
-  composite_avg: 14.4
+  best: 62.1
+  composite_avg: 15.1
   composite_band: emerging
-  composite_raw: 12.2
-  developing: 1
+  composite_raw: 13.0
+  developing: 0
   exemplar: 0
-  rating: 11.5
+  rating: 12.0
   scored: 12
-  spread: 52.2
-  strength: 1
-  strong: 0
+  spread: 62.1
+  strength: 2
+  strong: 1
   worst: 0.0
 estate_root: broadcom
 estate_root_name: Broadcom
@@ -28,8 +28,8 @@ image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/vmware.png
 is_subfamily: true
 layout: estate
 member_bands:
-- band: developing
-  blurb: Usable, with meaningful gaps to close
+- band: strong
+  blurb: Solid coverage with minor gaps
   count: 1
   items:
   - &id001
@@ -41,12 +41,12 @@ member_bands:
     immediate_parent: vmware
     name: CloudHealth
     relationship: acquisition
-    score_band: developing
-    score_composite: 52.2
+    score_band: strong
+    score_composite: 62.1
     slug: cloudhealth
     source: declared
-  label: Developing
-  open: false
+  label: Strong
+  open: true
 - band: thin
   blurb: Limited public surface area
   count: 1
@@ -226,7 +226,7 @@ members:
 members_unrated: []
 name: VMware
 overview: 'VMware publishes its API surface across 12 provider profiles indexed on the APIs.io network,
-  of which 12 carry a rating. The rated members span 52.2 points, from 52.2 down to 0.0.
+  of which 12 carry a rating. The rated members span 62.1 points, from 62.1 down to 0.0.
 
 
   Its highest-rated surfaces are CloudHealth, VMware Tanzu, Lastline, Carbon Black, AVI Networks.'

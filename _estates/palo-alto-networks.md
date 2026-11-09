@@ -7,21 +7,21 @@ description: Palo Alto Networks is a global cybersecurity leader providing advan
   CWPP, code security), Prisma Access and SD-WAN for SASE, Cortex XDR/XSOAR/XSIAM for security operations,
   and cloud-delivered security services including WildFire, Threat Vault, IoT Security, and DLP.
 estate_rating:
-  agent_avg: 13.9
+  agent_avg: 14.3
   agent_band: emerging
   agent_native: 0
   agent_raw: 15.7
   agent_ready: 1
   band: emerging
-  best: 42.7
-  composite_avg: 21.4
+  best: 45.7
+  composite_avg: 22.3
   composite_band: emerging
-  composite_raw: 22.3
+  composite_raw: 23.5
   developing: 1
   exemplar: 0
-  rating: 18.4
+  rating: 19.1
   scored: 9
-  spread: 42.7
+  spread: 45.7
   strength: 1
   strong: 0
   worst: 0.0
@@ -45,7 +45,7 @@ member_bands:
     name: Venafi
     relationship: product
     score_band: developing
-    score_composite: 42.7
+    score_composite: 45.7
     slug: venafi
     source: parent-company-property
   label: Developing
@@ -64,7 +64,7 @@ member_bands:
     name: Demisto
     relationship: product
     score_band: thin
-    score_composite: 36.3
+    score_composite: 37.9
     slug: demisto
     source: parent-company-property
   - &id003
@@ -77,7 +77,7 @@ member_bands:
     name: Koi Security
     relationship: product
     score_band: thin
-    score_composite: 34.8
+    score_composite: 36.3
     slug: koi-security
     source: parent-company-property
   - &id004
@@ -90,7 +90,7 @@ member_bands:
     name: Prisma Cloud
     relationship: product
     score_band: thin
-    score_composite: 29.5
+    score_composite: 31.1
     slug: prisma-cloud
     source: declared
   label: Thin
@@ -109,7 +109,7 @@ member_bands:
     name: Protect AI
     relationship: product
     score_band: emerging
-    score_composite: 22.6
+    score_composite: 24.3
     slug: protectai
     source: parent-company-property
   - &id006
@@ -122,7 +122,7 @@ member_bands:
     name: Panorama
     relationship: product
     score_band: emerging
-    score_composite: 21.4
+    score_composite: 23.0
     slug: panorama
     source: declared
   label: Emerging
@@ -235,7 +235,7 @@ members:
 members_unrated: []
 name: Palo Alto Networks
 overview: 'Palo Alto Networks publishes its API surface across 12 provider profiles indexed on the APIs.io
-  network, of which 12 carry a rating. The rated members span 42.7 points, from 42.7 down to 0.0.
+  network, of which 12 carry a rating. The rated members span 45.7 points, from 45.7 down to 0.0.
 
 
   Its highest-rated surfaces are Venafi, Demisto, Koi Security, Prisma Cloud, Protect AI.'

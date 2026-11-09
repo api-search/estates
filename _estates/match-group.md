@@ -6,19 +6,19 @@ description: Match Group is a leading provider of digital technologies designed 
   Meetic, OkCupid, Pairs, Plenty Of Fish, Azar, Hakuna, and others. Match Group does not publish a unified
   public developer portal at the corporate level; individual brands manage their own integrations.
 estate_rating:
-  agent_avg: 6.6
+  agent_avg: 7.4
   agent_band: minimal
   agent_native: 0
   agent_raw: 0.0
   agent_ready: 0
   band: emerging
   best: 8.9
-  composite_avg: 13.9
+  composite_avg: 14.2
   composite_band: emerging
   composite_raw: 4.3
   developing: 0
   exemplar: 0
-  rating: 11.0
+  rating: 11.5
   scored: 3
   spread: 8.9
   strength: 0

@@ -7,21 +7,21 @@ description: Postman is the world's leading API platform, used by 35+ million de
   Builder, the Postman MCP Server and MCP Generator, API Governance, the Private API Network, Live Collections,
   Insights, and a public Postman API Network with millions of public workspaces.
 estate_rating:
-  agent_avg: 10.8
+  agent_avg: 11.7
   agent_band: emerging
   agent_native: 0
-  agent_raw: 11.0
+  agent_raw: 11.5
   agent_ready: 1
   band: emerging
-  best: 46.1
-  composite_avg: 20.4
+  best: 47.9
+  composite_avg: 20.3
   composite_band: emerging
-  composite_raw: 20.9
+  composite_raw: 20.4
   developing: 1
   exemplar: 0
-  rating: 16.6
+  rating: 16.9
   scored: 6
-  spread: 46.1
+  spread: 47.9
   strength: 1
   strong: 0
   worst: 0.0
@@ -45,7 +45,7 @@ member_bands:
     name: Liblab
     relationship: acquisition
     score_band: developing
-    score_composite: 46.1
+    score_composite: 47.9
     slug: liblab
     source: declared
   label: Developing
@@ -57,14 +57,14 @@ member_bands:
   - &id002
     acquired: 2026
     agent_band: agent-ready
-    agent_score: 36.0
+    agent_score: 38.6
     api_count: 1
     api_count_basis: published
     immediate_parent: postman
     name: Fern
     relationship: acquisition
     score_band: thin
-    score_composite: 34.2
+    score_composite: 29.2
     slug: fern-api
     source: declared
   - &id003
@@ -145,7 +145,7 @@ members:
 members_unrated: []
 name: Postman
 overview: 'Postman publishes its API surface across 6 provider profiles indexed on the APIs.io network,
-  of which 6 carry a rating. The rated members span 46.1 points, from 46.1 down to 0.0.
+  of which 6 carry a rating. The rated members span 47.9 points, from 47.9 down to 0.0.
 
 
   Its highest-rated surfaces are Liblab, Fern, Akita Software, Newman, Postman Echo.'

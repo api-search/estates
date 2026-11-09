@@ -5,23 +5,23 @@ description: Dropbox is a file hosting service operated by the American company 
   in San Francisco, California, U.S. that offers cloud storage, file synchronization, personal cloud,
   and client software.
 estate_rating:
-  agent_avg: 13.3
+  agent_avg: 14.1
   agent_band: emerging
   agent_native: 0
-  agent_raw: 15.5
+  agent_raw: 16.0
   agent_ready: 2
   band: emerging
-  best: 60.5
-  composite_avg: 19.1
+  best: 71.4
+  composite_avg: 20.5
   composite_band: emerging
-  composite_raw: 18.6
+  composite_raw: 20.7
   developing: 1
-  exemplar: 0
-  rating: 16.8
+  exemplar: 1
+  rating: 17.9
   scored: 6
-  spread: 60.5
-  strength: 3
-  strong: 1
+  spread: 71.4
+  strength: 4
+  strong: 0
   worst: 0.0
 estate_root: null
 estate_root_name: null
@@ -29,24 +29,24 @@ image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/dropbox.pn
 is_subfamily: false
 layout: estate
 member_bands:
-- band: strong
-  blurb: Solid coverage with minor gaps
+- band: exemplar
+  blurb: Complete, well-documented, and agent-ready
   count: 1
   items:
   - &id001
     acquired: null
     agent_band: agent-ready
-    agent_score: 46.0
+    agent_score: 48.8
     api_count: 1
     api_count_basis: published
     immediate_parent: dropbox
     name: Dropbox Sign (HelloSign)
     relationship: product
-    score_band: strong
-    score_composite: 60.5
+    score_band: exemplar
+    score_composite: 71.4
     slug: hellosign
     source: parent-company-property
-  label: Strong
+  label: Exemplar
   open: true
 - band: developing
   blurb: Usable, with meaningful gaps to close
@@ -62,7 +62,7 @@ member_bands:
     name: DocSend
     relationship: product
     score_band: developing
-    score_composite: 48.5
+    score_composite: 50.1
     slug: docsend
     source: prose
   label: Developing
@@ -137,7 +137,7 @@ members:
 members_unrated: []
 name: Dropbox
 overview: 'Dropbox publishes its API surface across 6 provider profiles indexed on the APIs.io network,
-  of which 6 carry a rating. The rated members span 60.5 points, from 60.5 down to 0.0.
+  of which 6 carry a rating. The rated members span 71.4 points, from 71.4 down to 0.0.
 
 
   Its highest-rated surfaces are Dropbox Sign (HelloSign), DocSend, Command E, Clementine, Hackpad.'

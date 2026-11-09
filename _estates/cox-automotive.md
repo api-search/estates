@@ -15,23 +15,23 @@ description: 'Cox Automotive is one of the world''s largest providers of product
   Access to every environment is granted after a review by a Cox Automotive account representative, with
   keys issued through the Boomi/Mashery gateway.'
 estate_rating:
-  agent_avg: 11.5
+  agent_avg: 12.3
   agent_band: emerging
   agent_native: 0
   agent_raw: 13.0
   agent_ready: 1
   band: emerging
-  best: 52.0
-  composite_avg: 21.1
+  best: 55.1
+  composite_avg: 21.8
   composite_band: emerging
-  composite_raw: 23.5
-  developing: 1
+  composite_raw: 24.5
+  developing: 0
   exemplar: 0
-  rating: 17.3
+  rating: 18.0
   scored: 3
-  spread: 48.1
-  strength: 1
-  strong: 0
+  spread: 51.2
+  strength: 2
+  strong: 1
   worst: 3.9
 estate_root: null
 estate_root_name: null
@@ -39,8 +39,8 @@ image: https://www.coxautoinc.com/wp-content/uploads/2025/09/CAI-1200x628-1.png
 is_subfamily: false
 layout: estate
 member_bands:
-- band: developing
-  blurb: Usable, with meaningful gaps to close
+- band: strong
+  blurb: Solid coverage with minor gaps
   count: 1
   items:
   - &id001
@@ -52,12 +52,12 @@ member_bands:
     immediate_parent: cox-automotive
     name: AutoLeadStar
     relationship: acquisition
-    score_band: developing
-    score_composite: 52.0
+    score_band: strong
+    score_composite: 55.1
     slug: autoleadstar
     source: prose
-  label: Developing
-  open: false
+  label: Strong
+  open: true
 - band: emerging
   blurb: Early or largely undocumented
   count: 1
@@ -105,7 +105,7 @@ members:
 members_unrated: []
 name: Cox Automotive
 overview: 'Cox Automotive publishes its API surface across 3 provider profiles indexed on the APIs.io
-  network, of which 3 carry a rating. The rated members span 48.1 points, from 52.0 down to 3.9.
+  network, of which 3 carry a rating. The rated members span 51.2 points, from 55.1 down to 3.9.
 
 
   Its highest-rated surfaces are AutoLeadStar, Xtime, AutoTrader.com.'

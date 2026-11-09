@@ -10,19 +10,19 @@ description: Niantic Spatial, Inc. (spun out of Niantic, Inc. in 2025 after the 
   Android, and ROS 2, connecting to Scaniverse and VPS 2.0. Enterprise focus areas include robotics, defense
   and intelligence, and oil and gas.
 estate_rating:
-  agent_avg: 5.9
+  agent_avg: 6.6
   agent_band: minimal
   agent_native: 0
   agent_raw: 0.0
   agent_ready: 0
-  band: minimal
+  band: emerging
   best: 9.8
-  composite_avg: 12.6
+  composite_avg: 12.8
   composite_band: emerging
   composite_raw: 3.6
   developing: 0
   exemplar: 0
-  rating: 9.9
+  rating: 10.3
   scored: 4
   spread: 9.8
   strength: 0

@@ -9,23 +9,23 @@ description: 'ZoomInfo is a B2B go-to-market intelligence platform whose contact
   OAuth-gated Model Context Protocol server at mcp.zoominfo.com and publishes 35 agent skills and a first-party
   CLI that talks to that MCP server rather than to REST.'
 estate_rating:
-  agent_avg: 9.5
-  agent_band: minimal
+  agent_avg: 10.3
+  agent_band: emerging
   agent_native: 0
   agent_raw: 7.7
   agent_ready: 0
   band: emerging
-  best: 53.1
-  composite_avg: 20.3
+  best: 56.1
+  composite_avg: 21.0
   composite_band: emerging
-  composite_raw: 21.2
-  developing: 1
+  composite_raw: 22.2
+  developing: 0
   exemplar: 0
-  rating: 16.0
+  rating: 16.7
   scored: 3
-  spread: 49.3
-  strength: 1
-  strong: 0
+  spread: 52.3
+  strength: 2
+  strong: 1
   worst: 3.8
 estate_root: null
 estate_root_name: null
@@ -33,8 +33,8 @@ image: https://www.zoominfo.com/assets/img/zoominfo-logo.png
 is_subfamily: false
 layout: estate
 member_bands:
-- band: developing
-  blurb: Usable, with meaningful gaps to close
+- band: strong
+  blurb: Solid coverage with minor gaps
   count: 1
   items:
   - &id001
@@ -46,12 +46,12 @@ member_bands:
     immediate_parent: zoominfo
     name: Chorus.ai
     relationship: product
-    score_band: developing
-    score_composite: 53.1
+    score_band: strong
+    score_composite: 56.1
     slug: chorus-ai
     source: parent-company-property
-  label: Developing
-  open: false
+  label: Strong
+  open: true
 - band: minimal
   blurb: Almost no public developer surface
   count: 2
@@ -93,7 +93,7 @@ members:
 members_unrated: []
 name: ZoomInfo
 overview: 'ZoomInfo publishes its API surface across 3 provider profiles indexed on the APIs.io network,
-  of which 3 carry a rating. The rated members span 49.3 points, from 53.1 down to 3.8.
+  of which 3 carry a rating. The rated members span 52.3 points, from 56.1 down to 3.8.
 
 
   Its highest-rated surfaces are Chorus.ai, Everstring, Datanyze *.'

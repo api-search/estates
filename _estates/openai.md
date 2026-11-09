@@ -12,21 +12,21 @@ description: OpenAI publishes a single unversioned REST API at https://api.opena
   Python, JavaScript, Go, Java, .NET and Ruby, alongside the Codex CLI and an anonymous documentation
   MCP server at developers.openai.com/mcp.
 estate_rating:
-  agent_avg: 5.9
+  agent_avg: 6.7
   agent_band: minimal
   agent_native: 0
   agent_raw: 0.1
   agent_ready: 0
   band: emerging
-  best: 14.6
-  composite_avg: 12.9
+  best: 15.5
+  composite_avg: 13.3
   composite_band: emerging
-  composite_raw: 4.4
+  composite_raw: 4.6
   developing: 0
   exemplar: 0
-  rating: 10.1
+  rating: 10.7
   scored: 4
-  spread: 14.6
+  spread: 15.5
   strength: 0
   strong: 0
   worst: 0.0
@@ -50,7 +50,7 @@ member_bands:
     name: Neptune.ai
     relationship: acquisition
     score_band: emerging
-    score_composite: 14.6
+    score_composite: 15.5
     slug: neptune-ai
     source: prose
   label: Emerging
@@ -110,7 +110,7 @@ members:
 members_unrated: []
 name: OpenAI
 overview: 'OpenAI publishes its API surface across 4 provider profiles indexed on the APIs.io network,
-  of which 4 carry a rating. The rated members span 14.6 points, from 14.6 down to 0.0.
+  of which 4 carry a rating. The rated members span 15.5 points, from 15.5 down to 0.0.
 
 
   Its highest-rated surfaces are Neptune.ai, Software Applications Incorporated, Rockset, Vegafund.'

@@ -5,19 +5,19 @@ description: Gilead Sciences is a research-based biopharmaceutical company that 
   commercializes innovative therapeutics in areas of unmet medical need including HIV, viral hepatitis,
   oncology, and inflammatory diseases.
 estate_rating:
-  agent_avg: 7.6
+  agent_avg: 8.5
   agent_band: minimal
   agent_native: 0
   agent_raw: 0.0
   agent_ready: 0
   band: emerging
   best: 4.2
-  composite_avg: 14.7
+  composite_avg: 15.0
   composite_band: emerging
   composite_raw: 2.1
   developing: 0
   exemplar: 0
-  rating: 11.9
+  rating: 12.4
   scored: 2
   spread: 4.2
   strength: 0

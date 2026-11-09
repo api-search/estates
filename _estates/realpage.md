@@ -9,19 +9,19 @@ description: RealPage is a multifamily and rental-housing software company offer
   the RPX integration marketplace and provisioned under contract rather than via a public self-serve developer
   portal.
 estate_rating:
-  agent_avg: 7.6
+  agent_avg: 8.6
   agent_band: minimal
   agent_native: 0
   agent_raw: 0.3
   agent_ready: 0
   band: emerging
   best: 8.0
-  composite_avg: 15.6
+  composite_avg: 15.9
   composite_band: emerging
   composite_raw: 5.3
   developing: 0
   exemplar: 0
-  rating: 12.4
+  rating: 13.0
   scored: 2
   spread: 5.4
   strength: 0

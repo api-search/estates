@@ -9,21 +9,21 @@ description: Berkshire Hathaway is a multinational conglomerate holding company 
   a public API Center providing customer APIs for shipment tracking, pricing, scheduling, and waybill
   management.
 estate_rating:
-  agent_avg: 8.2
+  agent_avg: 8.9
   agent_band: minimal
   agent_native: 0
   agent_raw: 5.9
   agent_ready: 1
   band: emerging
-  best: 47.6
-  composite_avg: 16.7
+  best: 50.1
+  composite_avg: 17.2
   composite_band: emerging
-  composite_raw: 13.6
+  composite_raw: 14.1
   developing: 1
   exemplar: 0
-  rating: 13.3
+  rating: 13.9
   scored: 5
-  spread: 45.0
+  spread: 47.5
   strength: 1
   strong: 0
   worst: 2.6
@@ -47,7 +47,7 @@ member_bands:
     name: BNSF
     relationship: subsidiary
     score_band: developing
-    score_composite: 47.6
+    score_composite: 50.1
     slug: bnsf
     source: declared
   label: Developing
@@ -121,7 +121,7 @@ members:
 members_unrated: []
 name: Berkshire Hathaway
 overview: 'Berkshire Hathaway publishes its API surface across 5 provider profiles indexed on the APIs.io
-  network, of which 5 carry a rating. The rated members span 45.0 points, from 47.6 down to 2.6.
+  network, of which 5 carry a rating. The rated members span 47.5 points, from 50.1 down to 2.6.
 
 
   Its highest-rated surfaces are BNSF, GEICO, Alleghany, Dairyqueen, Precision Castparts.'

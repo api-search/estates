@@ -9,21 +9,21 @@ description: Kong is the AI Connectivity Company. Its platform spans Kong Gatewa
   and Kong Insomnia (API design and testing). Together they unify governance across APIs, real-time event
   streams, LLM calls, MCP tools, and agent-to-agent communication for the agentic era.
 estate_rating:
-  agent_avg: 12.2
+  agent_avg: 13.0
   agent_band: emerging
   agent_native: 0
   agent_raw: 14.9
   agent_ready: 0
   band: emerging
-  best: 52.6
-  composite_avg: 27.5
+  best: 52.3
+  composite_avg: 27.7
   composite_band: thin
-  composite_raw: 40.4
+  composite_raw: 40.3
   developing: 1
   exemplar: 0
-  rating: 21.4
+  rating: 21.8
   scored: 3
-  spread: 20.9
+  spread: 20.6
   strength: 1
   strong: 0
   worst: 31.7
@@ -47,7 +47,7 @@ member_bands:
     name: Insomnia
     relationship: acquisition
     score_band: developing
-    score_composite: 52.6
+    score_composite: 52.3
     slug: insomnia
     source: declared
   label: Developing
@@ -93,7 +93,7 @@ members:
 members_unrated: []
 name: Kong
 overview: 'Kong publishes its API surface across 3 provider profiles indexed on the APIs.io network, of
-  which 3 carry a rating. The rated members span 20.9 points, from 52.6 down to 31.7.
+  which 3 carry a rating. The rated members span 20.6 points, from 52.3 down to 31.7.
 
 
   Its highest-rated surfaces are Insomnia, Kong AI Gateway, OpenMeter.'

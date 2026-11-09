@@ -10,21 +10,21 @@ description: CoStar Group is the dominant commercial and residential real estate
   Group (Australia). Distribution to partners is via enterprise data licensing, syndication feeds, and
   brand-specific marketplace tooling rather than a public self-serve developer portal.
 estate_rating:
-  agent_avg: 10.8
+  agent_avg: 11.5
   agent_band: emerging
   agent_native: 0
   agent_raw: 11.1
   agent_ready: 1
   band: emerging
-  best: 58.7
-  composite_avg: 23.7
+  best: 59.9
+  composite_avg: 24.1
   composite_band: emerging
-  composite_raw: 28.6
+  composite_raw: 28.9
   developing: 0
   exemplar: 0
-  rating: 18.5
+  rating: 19.1
   scored: 4
-  spread: 44.7
+  spread: 45.9
   strength: 2
   strong: 1
   worst: 14.0
@@ -48,7 +48,7 @@ member_bands:
     name: Domain Group
     relationship: subsidiary
     score_band: strong
-    score_composite: 58.7
+    score_composite: 59.9
     slug: domain-group
     source: prose
   label: Strong
@@ -108,7 +108,7 @@ members:
 members_unrated: []
 name: CoStar Group
 overview: 'CoStar Group publishes its API surface across 4 provider profiles indexed on the APIs.io network,
-  of which 4 carry a rating. The rated members span 44.7 points, from 58.7 down to 14.0.
+  of which 4 carry a rating. The rated members span 45.9 points, from 59.9 down to 14.0.
 
 
   Its highest-rated surfaces are Domain Group, Homes.com, Apartments.com, LoopNet.'

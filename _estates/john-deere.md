@@ -6,21 +6,21 @@ description: John Deere is a renowned American corporation that specializes in m
   of innovation and has become a leader in the industry. John Deere's products include tractors, combines,
   excavators, and other equipment designed to support and improve farming and construction operations.
 estate_rating:
-  agent_avg: 9.7
-  agent_band: minimal
+  agent_avg: 10.5
+  agent_band: emerging
   agent_native: 0
   agent_raw: 8.2
   agent_ready: 0
   band: emerging
-  best: 27.1
-  composite_avg: 17.0
+  best: 28.7
+  composite_avg: 17.4
   composite_band: emerging
-  composite_raw: 12.3
+  composite_raw: 12.9
   developing: 0
   exemplar: 0
-  rating: 14.1
+  rating: 14.6
   scored: 3
-  spread: 23.7
+  spread: 25.3
   strength: 0
   strong: 0
   worst: 3.4
@@ -44,7 +44,7 @@ member_bands:
     name: Sentera
     relationship: product
     score_band: thin
-    score_composite: 27.1
+    score_composite: 28.7
     slug: sentera
     source: parent-company-property
   label: Thin
@@ -90,7 +90,7 @@ members:
 members_unrated: []
 name: John Deere
 overview: 'John Deere publishes its API surface across 3 provider profiles indexed on the APIs.io network,
-  of which 3 carry a rating. The rated members span 23.7 points, from 27.1 down to 3.4.
+  of which 3 carry a rating. The rated members span 25.3 points, from 28.7 down to 3.4.
 
 
   Its highest-rated surfaces are Sentera, Blue River Technology, Bear Flag Robotics.'

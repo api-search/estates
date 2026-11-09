@@ -3,19 +3,19 @@ api_total: 1
 category: Estates
 description: Collection of Databricks REST APIs for managing workspaces, clusters, jobs, and data operations.
 estate_rating:
-  agent_avg: 7.9
+  agent_avg: 8.6
   agent_band: minimal
   agent_native: 0
   agent_raw: 5.3
   agent_ready: 0
   band: emerging
   best: 65.0
-  composite_avg: 19.4
+  composite_avg: 19.6
   composite_band: emerging
   composite_raw: 19.0
   developing: 0
   exemplar: 0
-  rating: 14.8
+  rating: 15.2
   scored: 5
   spread: 65.0
   strength: 2

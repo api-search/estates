@@ -13,21 +13,21 @@ description: Life360 is a family safety platform built around a location-sharing
   and Content-Signal directives in robots.txt). This profile is maintained in the API Evangelist network
   for company discovery and monitoring.
 estate_rating:
-  agent_avg: 7.8
+  agent_avg: 8.6
   agent_band: minimal
   agent_native: 0
   agent_raw: 3.1
   agent_ready: 0
   band: emerging
-  best: 43.6
-  composite_avg: 20.7
+  best: 46.4
+  composite_avg: 21.4
   composite_band: emerging
-  composite_raw: 22.4
+  composite_raw: 23.3
   developing: 1
   exemplar: 0
-  rating: 15.5
+  rating: 16.3
   scored: 3
-  spread: 33.3
+  spread: 36.1
   strength: 1
   strong: 0
   worst: 10.3
@@ -51,7 +51,7 @@ member_bands:
     name: Nativo
     relationship: product
     score_band: developing
-    score_composite: 43.6
+    score_composite: 46.4
     slug: nativo
     source: parent-company-property
   label: Developing
@@ -103,7 +103,7 @@ members:
 members_unrated: []
 name: Life360
 overview: 'Life360 publishes its API surface across 3 provider profiles indexed on the APIs.io network,
-  of which 3 carry a rating. The rated members span 33.3 points, from 43.6 down to 10.3.
+  of which 3 carry a rating. The rated members span 36.1 points, from 46.4 down to 10.3.
 
 
   Its highest-rated surfaces are Nativo, Tile (thetileapp), Jiobit.'

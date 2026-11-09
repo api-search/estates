@@ -8,22 +8,22 @@ description: BILL (formerly Bill.com) is a cloud-based financial operations plat
   event notifications via webhooks. The API uses session-based authentication with API keys and developer
   keys against production and sandbox gateways.
 estate_rating:
-  agent_avg: 14.3
+  agent_avg: 14.4
   agent_band: emerging
   agent_native: 1
-  agent_raw: 20.4
+  agent_raw: 18.6
   agent_ready: 0
   band: emerging
-  best: 53.0
-  composite_avg: 21.6
+  best: 66.6
+  composite_avg: 23.5
   composite_band: emerging
-  composite_raw: 24.6
-  developing: 1
-  exemplar: 0
-  rating: 18.7
+  composite_raw: 29.1
+  developing: 0
+  exemplar: 1
+  rating: 19.9
   scored: 3
-  spread: 49.6
-  strength: 1
+  spread: 63.2
+  strength: 3
   strong: 0
   worst: 3.4
 estate_root: null
@@ -32,25 +32,25 @@ image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/bill.png
 is_subfamily: false
 layout: estate
 member_bands:
-- band: developing
-  blurb: Usable, with meaningful gaps to close
+- band: exemplar
+  blurb: Complete, well-documented, and agent-ready
   count: 1
   items:
   - &id001
     acquired: null
     agent_band: agent-native
-    agent_score: 61.2
+    agent_score: 55.7
     api_count: 2
     api_count_basis: published
     immediate_parent: bill
     name: Divvy
     relationship: product
-    score_band: developing
-    score_composite: 53.0
+    score_band: exemplar
+    score_composite: 66.6
     slug: divvy
     source: declared
-  label: Developing
-  open: false
+  label: Exemplar
+  open: true
 - band: emerging
   blurb: Early or largely undocumented
   count: 1
@@ -98,7 +98,7 @@ members:
 members_unrated: []
 name: BILL
 overview: 'BILL publishes its API surface across 3 provider profiles indexed on the APIs.io network, of
-  which 3 carry a rating. The rated members span 49.6 points, from 53.0 down to 3.4.
+  which 3 carry a rating. The rated members span 63.2 points, from 66.6 down to 3.4.
 
 
   Its highest-rated surfaces are Divvy, Invoice2go, Finmark.'

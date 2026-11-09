@@ -1,25 +1,25 @@
 ---
-api_total: 49
+api_total: 27
 category: Estates
 description: Atlassian is a software company that develops collaboration, productivity, and project management
   tools to help teams work more efficiently. Its products are designed to enhance teamwork, streamline
   workflows, and support project tracking across a wide range of industries.
 estate_rating:
-  agent_avg: 22.0
+  agent_avg: 23.5
   agent_band: emerging
   agent_native: 0
-  agent_raw: 27.6
-  agent_ready: 4
+  agent_raw: 29.2
+  agent_ready: 5
   band: thin
-  best: 75.3
-  composite_avg: 35.9
+  best: 82.6
+  composite_avg: 38.0
   composite_band: thin
-  composite_raw: 44.0
+  composite_raw: 46.9
   developing: 2
   exemplar: 4
-  rating: 30.3
+  rating: 32.2
   scored: 10
-  spread: 75.3
+  spread: 82.6
   strength: 14
   strong: 0
   worst: 0.0
@@ -43,21 +43,21 @@ member_bands:
     name: Jira
     relationship: product
     score_band: exemplar
-    score_composite: 75.3
+    score_composite: 82.6
     slug: jira
     source: declared
   - &id002
     acquired: null
-    agent_band: agent-aware
-    agent_score: 20.2
-    api_count: 23
-    api_count_basis: split
+    agent_band: agent-ready
+    agent_score: 56.9
+    api_count: 3
+    api_count_basis: published
     immediate_parent: atlassian
-    name: Bitbucket
-    relationship: acquisition
+    name: Confluence
+    relationship: product
     score_band: exemplar
-    score_composite: 71.4
-    slug: bitbucket
+    score_composite: 78.0
+    slug: confluence
     source: declared
   - &id003
     acquired: null
@@ -69,21 +69,21 @@ member_bands:
     name: Atlassian Compass
     relationship: product
     score_band: exemplar
-    score_composite: 71.3
+    score_composite: 75.8
     slug: atlassian-compass
     source: declared
   - &id004
     acquired: null
     agent_band: agent-ready
-    agent_score: 56.9
-    api_count: 3
+    agent_score: 36.0
+    api_count: 1
     api_count_basis: published
     immediate_parent: atlassian
-    name: Confluence
-    relationship: product
+    name: Bitbucket
+    relationship: acquisition
     score_band: exemplar
-    score_composite: 70.4
-    slug: confluence
+    score_composite: 72.0
+    slug: bitbucket
     source: declared
   label: Exemplar
   open: true
@@ -93,19 +93,6 @@ member_bands:
   items:
   - &id005
     acquired: null
-    agent_band: agent-aware
-    agent_score: 27.1
-    api_count: 12
-    api_count_basis: published
-    immediate_parent: atlassian
-    name: OpsGenie
-    relationship: acquisition
-    score_band: developing
-    score_composite: 48.0
-    slug: opsgenie
-    source: declared
-  - &id006
-    acquired: null
     agent_band: agent-ready
     agent_score: 34.9
     api_count: 1
@@ -114,8 +101,21 @@ member_bands:
     name: Bitbucket Pipelines
     relationship: product
     score_band: developing
-    score_composite: 45.5
+    score_composite: 53.5
     slug: bitbucket-pipelines
+    source: declared
+  - &id006
+    acquired: null
+    agent_band: agent-aware
+    agent_score: 27.1
+    api_count: 12
+    api_count_basis: published
+    immediate_parent: atlassian
+    name: OpsGenie
+    relationship: acquisition
+    score_band: developing
+    score_composite: 48.9
+    slug: opsgenie
     source: declared
   label: Developing
   open: false
@@ -205,10 +205,10 @@ members:
 members_unrated: []
 name: Atlassian
 overview: 'Atlassian publishes its API surface across 10 provider profiles indexed on the APIs.io network,
-  of which 10 carry a rating. The rated members span 75.3 points, from 75.3 down to 0.0.
+  of which 10 carry a rating. The rated members span 82.6 points, from 82.6 down to 0.0.
 
 
-  Its highest-rated surfaces are Jira, Bitbucket, Atlassian Compass, Confluence, OpsGenie.'
+  Its highest-rated surfaces are Jira, Confluence, Atlassian Compass, Bitbucket, Bitbucket Pipelines.'
 parent_provider: atlassian
 permalink: /estates/atlassian/
 slug: atlassian
@@ -221,7 +221,7 @@ subfamilies:
   members:
   - name: Bitbucket Pipelines
     score_band: developing
-    score_composite: 45.5
+    score_composite: 53.5
     slug: bitbucket-pipelines
   name: Bitbucket
   on_network: true

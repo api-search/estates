@@ -7,19 +7,19 @@ description: Eli Lilly and Company is a Fortune 500 global pharmaceutical compan
   company exposes selected machine learning models through its Lilly TuneLab platform to partner biotechs
   but does not offer general purpose, self-serve APIs.
 estate_rating:
-  agent_avg: 8.8
+  agent_avg: 9.9
   agent_band: minimal
   agent_native: 0
   agent_raw: 0.0
   agent_ready: 0
   band: emerging
   best: 3.7
-  composite_avg: 17.1
+  composite_avg: 17.4
   composite_band: emerging
   composite_raw: 3.7
   developing: 0
   exemplar: 0
-  rating: 13.8
+  rating: 14.4
   scored: 1
   spread: null
   strength: 0

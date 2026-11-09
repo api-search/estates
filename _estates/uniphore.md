@@ -16,21 +16,21 @@ description: 'Uniphore is an enterprise AI company — "The Business AI Company"
   which documents fifteen REST API families plus a webhook/SNMP health-alert surface without publishing
   a machine-readable contract.'
 estate_rating:
-  agent_avg: 10.5
+  agent_avg: 11.3
   agent_band: emerging
   agent_native: 0
   agent_raw: 10.4
   agent_ready: 1
   band: emerging
-  best: 39.3
-  composite_avg: 21.2
+  best: 48.5
+  composite_avg: 22.7
   composite_band: emerging
-  composite_raw: 23.7
+  composite_raw: 26.8
   developing: 1
   exemplar: 0
-  rating: 16.9
+  rating: 18.1
   scored: 3
-  spread: 36.4
+  spread: 45.6
   strength: 1
   strong: 0
   worst: 2.9
@@ -54,7 +54,7 @@ member_bands:
     name: Infoworks
     relationship: product
     score_band: developing
-    score_composite: 39.3
+    score_composite: 48.5
     slug: infoworks
     source: declared
   label: Developing
@@ -73,7 +73,7 @@ member_bands:
     name: ActionIQ
     relationship: acquisition
     score_band: thin
-    score_composite: 28.9
+    score_composite: 29.1
     slug: actioniq
     source: prose
   label: Thin
@@ -106,7 +106,7 @@ members:
 members_unrated: []
 name: Uniphore
 overview: 'Uniphore publishes its API surface across 3 provider profiles indexed on the APIs.io network,
-  of which 3 carry a rating. The rated members span 36.4 points, from 39.3 down to 2.9.
+  of which 3 carry a rating. The rated members span 45.6 points, from 48.5 down to 2.9.
 
 
   Its highest-rated surfaces are Infoworks, ActionIQ, Orby AI.'

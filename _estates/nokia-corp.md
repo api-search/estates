@@ -15,21 +15,21 @@ description: Nokia (Nokia Oyj) is a Finnish multinational telecommunications, in
   the Bell Labs research division, and a broad open-source presence (600+ GitHub repos) including TTCN-3
   tooling (ntt), Corteca CLI, Moler test framework, and YANG models.
 estate_rating:
-  agent_avg: 9.8
-  agent_band: minimal
+  agent_avg: 10.4
+  agent_band: emerging
   agent_native: 0
   agent_raw: 9.1
   agent_ready: 1
   band: emerging
-  best: 40.4
-  composite_avg: 17.2
+  best: 41.3
+  composite_avg: 17.5
   composite_band: emerging
-  composite_raw: 15.2
+  composite_raw: 15.3
   developing: 1
   exemplar: 0
-  rating: 14.2
+  rating: 14.7
   scored: 6
-  spread: 40.4
+  spread: 41.3
   strength: 1
   strong: 0
   worst: 0.0
@@ -53,7 +53,7 @@ member_bands:
     name: RapidAPI
     relationship: acquisition
     score_band: developing
-    score_composite: 40.4
+    score_composite: 41.3
     slug: rapidapi
     source: declared
   label: Developing
@@ -173,7 +173,7 @@ members:
 members_unrated: []
 name: Nokia
 overview: 'Nokia publishes its API surface across 7 provider profiles indexed on the APIs.io network,
-  of which 7 carry a rating. The rated members span 40.4 points, from 40.4 down to 0.0.
+  of which 7 carry a rating. The rated members span 41.3 points, from 41.3 down to 0.0.
 
 
   Its highest-rated surfaces are RapidAPI, Nokia NetAct, Infinera, Alcatel-lucent, Network Alchemy.'

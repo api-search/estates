@@ -3,23 +3,23 @@ api_total: 3
 category: Estates
 description: Collection of Apple's public APIs and developer resources.
 estate_rating:
-  agent_avg: 5.8
+  agent_avg: 6.2
   agent_band: minimal
   agent_native: 0
   agent_raw: 3.8
   agent_ready: 0
-  band: minimal
-  best: 61.7
-  composite_avg: 12.7
+  band: emerging
+  best: 69.6
+  composite_avg: 13.3
   composite_band: emerging
-  composite_raw: 9.8
+  composite_raw: 10.5
   developing: 0
-  exemplar: 0
-  rating: 9.9
+  exemplar: 1
+  rating: 10.5
   scored: 12
-  spread: 61.7
-  strength: 2
-  strong: 1
+  spread: 69.6
+  strength: 3
+  strong: 0
   worst: 0.0
 estate_root: null
 estate_root_name: null
@@ -27,8 +27,8 @@ image: https://www.apple.com/ac/structured-data/images/knowledge_graph_logo.png
 is_subfamily: false
 layout: estate
 member_bands:
-- band: strong
-  blurb: Solid coverage with minor gaps
+- band: exemplar
+  blurb: Complete, well-documented, and agent-ready
   count: 1
   items:
   - &id001
@@ -40,11 +40,11 @@ member_bands:
     immediate_parent: apple
     name: Apple CloudKit
     relationship: product
-    score_band: strong
-    score_composite: 61.7
+    score_band: exemplar
+    score_composite: 69.6
     slug: cloudkit
     source: declared
-  label: Strong
+  label: Exemplar
   open: true
 - band: thin
   blurb: Limited public surface area
@@ -245,7 +245,7 @@ members:
 members_unrated: []
 name: Apple
 overview: 'Apple publishes its API surface across 13 provider profiles indexed on the APIs.io network,
-  of which 13 carry a rating. The rated members span 61.7 points, from 61.7 down to 0.0.
+  of which 13 carry a rating. The rated members span 69.6 points, from 69.6 down to 0.0.
 
 
   Its highest-rated surfaces are Apple CloudKit, Shazam, Silk Labs, Drishti, Siri.'

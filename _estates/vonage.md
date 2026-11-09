@@ -7,53 +7,47 @@ description: Vonage (part of Ericsson) provides cloud communications APIs for vo
   video conferencing, and two-factor authentication. SDKs are available for Node.js, Python, Java, PHP,
   Ruby, .NET, Go, and Kotlin.
 estate_rating:
-  agent_avg: 14.5
+  agent_avg: 14.7
   agent_band: emerging
   agent_native: 0
-  agent_raw: 21.1
+  agent_raw: 19.3
   agent_ready: 0
   band: emerging
-  best: 44.2
-  composite_avg: 24.6
+  best: 31.6
+  composite_avg: 23.5
   composite_band: emerging
-  composite_raw: 32.7
-  developing: 1
+  composite_raw: 29.0
+  developing: 0
   exemplar: 0
-  rating: 20.6
+  rating: 20.0
   scored: 3
-  spread: 18.9
-  strength: 1
+  spread: 4.7
+  strength: 0
   strong: 0
-  worst: 25.3
+  worst: 26.9
 estate_root: null
 estate_root_name: null
 image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/vonage.png
 is_subfamily: false
 layout: estate
 member_bands:
-- band: developing
-  blurb: Usable, with meaningful gaps to close
-  count: 1
+- band: thin
+  blurb: Limited public surface area
+  count: 3
   items:
   - &id001
     acquired: null
     agent_band: agent-aware
-    agent_score: 22.8
+    agent_score: 17.3
     api_count: 1
     api_count_basis: split
     immediate_parent: vonage
     name: TokBox
     relationship: product
-    score_band: developing
-    score_composite: 44.2
+    score_band: thin
+    score_composite: 31.6
     slug: tokbox
     source: prose
-  label: Developing
-  open: false
-- band: thin
-  blurb: Limited public surface area
-  count: 1
-  items:
   - &id002
     acquired: null
     agent_band: agent-aware
@@ -67,12 +61,6 @@ member_bands:
     score_composite: 28.6
     slug: newvoicemedia
     source: parent-company-property
-  label: Thin
-  open: false
-- band: emerging
-  blurb: Early or largely undocumented
-  count: 1
-  items:
   - &id003
     acquired: null
     agent_band: agent-aware
@@ -82,11 +70,11 @@ member_bands:
     immediate_parent: vonage
     name: Vonage Video API
     relationship: product
-    score_band: emerging
-    score_composite: 25.3
+    score_band: thin
+    score_composite: 26.9
     slug: vonage-video
     source: declared
-  label: Emerging
+  label: Thin
   open: false
 member_on_network: 3
 member_total: 3
@@ -97,7 +85,7 @@ members:
 members_unrated: []
 name: Vonage
 overview: 'Vonage publishes its API surface across 3 provider profiles indexed on the APIs.io network,
-  of which 3 carry a rating. The rated members span 18.9 points, from 44.2 down to 25.3.
+  of which 3 carry a rating. The rated members span 4.7 points, from 31.6 down to 26.9.
 
 
   Its highest-rated surfaces are TokBox, NewVoiceMedia, Vonage Video API.'

@@ -14,21 +14,21 @@ description: The National Oceanic and Atmospheric Administration (NOAA) is the U
   Data Buoy Center (NDBC), and bulk forecast model output (GFS, GEFS, HRRR, GOES) through the NOAA Open
   Data Dissemination (NODD) program on AWS, GCP, and Azure.
 estate_rating:
-  agent_avg: 12.2
+  agent_avg: 13.0
   agent_band: emerging
   agent_native: 0
   agent_raw: 14.8
   agent_ready: 0
   band: emerging
-  best: 35.6
-  composite_avg: 22.2
+  best: 36.6
+  composite_avg: 22.6
   composite_band: emerging
-  composite_raw: 26.2
+  composite_raw: 26.6
   developing: 0
   exemplar: 0
-  rating: 18.2
+  rating: 18.8
   scored: 3
-  spread: 23.1
+  spread: 24.1
   strength: 0
   strong: 0
   worst: 12.5
@@ -52,7 +52,7 @@ member_bands:
     name: Weather.gov
     relationship: division
     score_band: thin
-    score_composite: 35.6
+    score_composite: 36.6
     slug: weather-gov
     source: declared
   - &id002
@@ -98,8 +98,8 @@ members:
 members_unrated: []
 name: NOAA — National Oceanic and Atmospheric Administration
 overview: 'NOAA — National Oceanic and Atmospheric Administration publishes its API surface across 3 provider
-  profiles indexed on the APIs.io network, of which 3 carry a rating. The rated members span 23.1 points,
-  from 35.6 down to 12.5.
+  profiles indexed on the APIs.io network, of which 3 carry a rating. The rated members span 24.1 points,
+  from 36.6 down to 12.5.
 
 
   Its highest-rated surfaces are Weather.gov, NOAA CO-OPS, NDBC — National Data Buoy Center.'

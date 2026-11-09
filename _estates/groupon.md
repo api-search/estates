@@ -11,19 +11,19 @@ description: 'Groupon is a local-commerce marketplace, founded in Chicago in 200
   API gateway runs at api.groupon.com and requires a client_id on every request. The Groupon Partner Network
   affiliate reporting APIs were permanently closed on 2022-06-15.'
 estate_rating:
-  agent_avg: 7.6
+  agent_avg: 8.5
   agent_band: minimal
   agent_native: 0
   agent_raw: 0.0
   agent_ready: 0
   band: emerging
   best: 8.0
-  composite_avg: 15.3
+  composite_avg: 15.6
   composite_band: emerging
   composite_raw: 4.0
   developing: 0
   exemplar: 0
-  rating: 12.2
+  rating: 12.8
   scored: 2
   spread: 8.0
   strength: 0

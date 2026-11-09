@@ -6,21 +6,21 @@ description: Verizon is a leading telecommunications company providing wireless,
   5G edge computing, TM Forum service management, dynamic network bandwidth, and communications platform
   APIs for contact center and SMS solutions.
 estate_rating:
-  agent_avg: 8.5
+  agent_avg: 9.1
   agent_band: minimal
   agent_native: 0
   agent_raw: 6.8
   agent_ready: 1
   band: emerging
-  best: 44.6
-  composite_avg: 16.7
+  best: 46.2
+  composite_avg: 17.0
   composite_band: emerging
-  composite_raw: 14.1
+  composite_raw: 14.4
   developing: 1
   exemplar: 0
-  rating: 13.4
+  rating: 13.8
   scored: 6
-  spread: 44.6
+  spread: 46.2
   strength: 1
   strong: 0
   worst: 0.0
@@ -44,7 +44,7 @@ member_bands:
     name: AOL
     relationship: acquisition
     score_band: developing
-    score_composite: 44.6
+    score_composite: 46.2
     slug: aol
     source: prose
   label: Developing
@@ -172,7 +172,7 @@ members:
 members_unrated: []
 name: Verizon
 overview: 'Verizon publishes its API surface across 8 provider profiles indexed on the APIs.io network,
-  of which 8 carry a rating. The rated members span 44.6 points, from 44.6 down to 0.0.
+  of which 8 carry a rating. The rated members span 46.2 points, from 46.2 down to 0.0.
 
 
   Its highest-rated surfaces are AOL, TechCrunch, Starry, CloudSwitch, Outside.in.'

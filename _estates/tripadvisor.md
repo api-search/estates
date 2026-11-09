@@ -7,19 +7,19 @@ description: Tripadvisor is the world's largest travel guidance platform, helpin
   and 29 languages. Tripadvisor provides APIs for content integration, hotel connectivity, and restaurant
   reservations.
 estate_rating:
-  agent_avg: 8.0
+  agent_avg: 8.6
   agent_band: minimal
   agent_native: 0
   agent_raw: 5.4
   agent_ready: 0
   band: emerging
   best: 40.5
-  composite_avg: 14.5
+  composite_avg: 14.7
   composite_band: emerging
   composite_raw: 9.2
   developing: 1
   exemplar: 0
-  rating: 11.9
+  rating: 12.3
   scored: 5
   spread: 40.5
   strength: 1

@@ -6,19 +6,19 @@ description: Uber is a global technology platform offering transportation, food 
   delivery, voucher programs, and business travel management into third-party applications. APIs use OAuth
   2.0 authentication with scope-based access controls and support both production and sandbox environments.
 estate_rating:
-  agent_avg: 16.4
+  agent_avg: 17.3
   agent_band: emerging
   agent_native: 0
-  agent_raw: 23.6
+  agent_raw: 24.0
   agent_ready: 2
   band: emerging
   best: 46.9
-  composite_avg: 23.5
+  composite_avg: 23.9
   composite_band: emerging
-  composite_raw: 28.1
+  composite_raw: 28.5
   developing: 1
   exemplar: 0
-  rating: 20.7
+  rating: 21.3
   scored: 4
   spread: 37.2
   strength: 1
@@ -56,7 +56,7 @@ member_bands:
   - &id002
     acquired: null
     agent_band: agent-ready
-    agent_score: 37.6
+    agent_score: 39.1
     api_count: 1
     api_count_basis: published
     immediate_parent: uber
@@ -82,7 +82,7 @@ member_bands:
     name: Uber Direct
     relationship: product
     score_band: emerging
-    score_composite: 23.7
+    score_composite: 25.3
     slug: uber-direct
     source: declared
   label: Emerging

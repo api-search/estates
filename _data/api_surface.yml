@@ -87,10 +87,10 @@ sections:
       cmd: curl "https://apis.io/api/v1/tags/__SLUG__"
     - label: All tags
       cmd: curl "https://apis.io/api/v1/tags?limit=25"
-    - label: As a scored cohort
-      cmd: curl "https://apis.io/api/v1/cohorts/tag/__SLUG__"
+    - label: As a scored cohort (paid plan)
+      paid_path: cohorts/tag/__SLUG__
     - label: The distribution (Pro)
-      cmd: "curl \"https://apis.io/api/v1/cohorts/tag/__SLUG__/stats\" \\\n  -H \"X-API-Key: $APIS_IO_KEY\""
+      paid_path: cohorts/tag/__SLUG__/stats
   industries:
     label: Industries
     noun: industry
@@ -115,10 +115,10 @@ sections:
       cmd: curl "https://apis.io/api/v1/industries/__SLUG__"
     - label: All industries
       cmd: curl "https://apis.io/api/v1/industries?limit=25"
-    - label: As a scored cohort
-      cmd: curl "https://apis.io/api/v1/cohorts/industry/__SLUG__"
+    - label: As a scored cohort (paid plan)
+      paid_path: cohorts/industry/__SLUG__
     - label: The distribution (Pro)
-      cmd: "curl \"https://apis.io/api/v1/cohorts/industry/__SLUG__/stats\" \\\n  -H \"X-API-Key: $APIS_IO_KEY\""
+      paid_path: cohorts/industry/__SLUG__/stats
   regions:
     label: Regions
     noun: region
@@ -141,10 +141,10 @@ sections:
       cmd: curl "https://apis.io/api/v1/regions/__SLUG__"
     - label: All regions
       cmd: curl "https://apis.io/api/v1/regions?limit=25"
-    - label: As a scored cohort
-      cmd: curl "https://apis.io/api/v1/cohorts/region/__SLUG__"
+    - label: As a scored cohort (paid plan)
+      paid_path: cohorts/region/__SLUG__
     - label: The distribution (Pro)
-      cmd: "curl \"https://apis.io/api/v1/cohorts/region/__SLUG__/stats\" \\\n  -H \"X-API-Key: $APIS_IO_KEY\""
+      paid_path: cohorts/region/__SLUG__/stats
   areas:
     label: Areas
     noun: area
@@ -167,10 +167,10 @@ sections:
       cmd: curl "https://apis.io/api/v1/areas/__SLUG__"
     - label: All areas
       cmd: curl "https://apis.io/api/v1/areas?limit=25"
-    - label: As a scored cohort
-      cmd: curl "https://apis.io/api/v1/cohorts/area/__SLUG__"
+    - label: As a scored cohort (paid plan)
+      paid_path: cohorts/area/__SLUG__
     - label: The distribution (Pro)
-      cmd: "curl \"https://apis.io/api/v1/cohorts/area/__SLUG__/stats\" \\\n  -H \"X-API-Key: $APIS_IO_KEY\""
+      paid_path: cohorts/area/__SLUG__/stats
   vcs:
     label: Venture Capital
     noun: firm
@@ -191,10 +191,10 @@ sections:
     - name: find_cohorts
       about: Every scored population of providers in the catalog.
     curl:
-    - label: This firm
-      cmd: curl "https://apis.io/api/v1/vcs/__SLUG__"
-    - label: All venture capital
-      cmd: curl "https://apis.io/api/v1/vcs?limit=25"
+    - label: This firm (paid plan)
+      paid_path: vcs/__SLUG__
+    - label: All venture capital (paid plan)
+      paid_path: vcs?limit=25
   mcp:
     label: MCP Servers
     noun: MCP server
@@ -281,10 +281,10 @@ sections:
     - name: find_cohorts
       about: Every scored population of providers in the catalog.
     curl:
-    - label: This scope set
-      cmd: curl "https://apis.io/api/v1/scopes/__SLUG__"
-    - label: All oauth scopes
-      cmd: curl "https://apis.io/api/v1/scopes?limit=25"
+    - label: This scope set (paid plan)
+      paid_path: scopes/__SLUG__
+    - label: All oauth scopes (paid plan)
+      paid_path: scopes?limit=25
   security:
     label: Security Posture
     noun: security artifact
@@ -299,10 +299,10 @@ sections:
     - name: find_cohorts
       about: Every scored population of providers in the catalog.
     curl:
-    - label: This security artifact
-      cmd: curl "https://apis.io/api/v1/security/__SLUG__"
-    - label: All security posture
-      cmd: curl "https://apis.io/api/v1/security?limit=25"
+    - label: This security artifact (paid plan)
+      paid_path: security/__SLUG__
+    - label: All security posture (paid plan)
+      paid_path: security?limit=25
   plans:
     label: Plans
     noun: plan
@@ -683,10 +683,10 @@ sections:
     - name: find_cohorts
       about: Every scored population of providers in the catalog.
     curl:
-    - label: This capability
-      cmd: curl "https://apis.io/api/v1/capabilities/__SLUG__"
-    - label: All business capabilities
-      cmd: curl "https://apis.io/api/v1/capabilities?limit=25"
+    - label: This capability (paid plan)
+      paid_path: capabilities/__SLUG__
+    - label: All business capabilities (paid plan)
+      paid_path: capabilities?limit=25
   use-cases:
     label: Use Cases
     noun: use case
@@ -723,3 +723,41 @@ sections:
       cmd: curl "https://apis.io/api/v1/tags/__SLUG__"
     no_collection_note: Vocabularies is not yet its own endpoint on the v1 API. Reach it through catalog
       search and the tag graph, or the MCP server.
+  compare-providers:
+    label: Provider comparisons
+    noun: comparison
+    collection: null
+    tools:
+    - name: compare_providers
+      about: 'UNDERSTANDING — two or more providers side by side: facets, artifacts, economics.'
+    - name: compare_cohorts
+      about: UNDERSTANDING — two markets on one rubric, with the coverage check.
+    - name: find_cohorts
+      about: Every scored population of providers in the catalog.
+    - name: find_similar_providers
+      about: Providers that look like a given one — a shortlist to compare.
+    - name: gap_analysis
+      about: INFLUENCE — what each provider is missing that the others publish.
+    curl:
+    - label: Compare two providers
+      paid_path: compare?providers=stripe,adyen
+  compare-cohorts:
+    label: Market comparisons
+    noun: comparison
+    collection: null
+    tools:
+    - name: compare_providers
+      about: 'UNDERSTANDING — two or more providers side by side: facets, artifacts, economics.'
+    - name: compare_cohorts
+      about: UNDERSTANDING — two markets on one rubric, with the coverage check.
+    - name: find_cohorts
+      about: Every scored population of providers in the catalog.
+    - name: find_similar_providers
+      about: Providers that look like a given one — a shortlist to compare.
+    - name: gap_analysis
+      about: INFLUENCE — what each provider is missing that the others publish.
+    curl:
+    - label: Compare two cohorts
+      paid_path: cohorts/compare?a=industry:payments&b=industry:banking
+    - label: Find cohorts to compare
+      paid_path: cohorts?tier=report&limit=25

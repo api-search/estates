@@ -13,21 +13,21 @@ description: 'SS&C Technologies Holdings (NASDAQ: SSNC) is a global provider of 
   amendment, pair and basket orders, allocations and trade reports, real-time and historical market data,
   and intraday balances, positions and activity.'
 estate_rating:
-  agent_avg: 9.3
-  agent_band: minimal
+  agent_avg: 10.0
+  agent_band: emerging
   agent_native: 0
   agent_raw: 7.7
   agent_ready: 1
   band: emerging
-  best: 50.7
-  composite_avg: 19.5
+  best: 52.3
+  composite_avg: 19.9
   composite_band: emerging
-  composite_raw: 19.2
+  composite_raw: 19.6
   developing: 1
   exemplar: 0
-  rating: 15.4
+  rating: 15.9
   scored: 4
-  spread: 48.6
+  spread: 50.2
   strength: 1
   strong: 0
   worst: 2.1
@@ -51,7 +51,7 @@ member_bands:
     name: Blue Prism
     relationship: acquisition
     score_band: developing
-    score_composite: 50.7
+    score_composite: 52.3
     slug: blue-prism
     source: prose
   label: Developing
@@ -117,7 +117,7 @@ members:
 members_unrated: []
 name: SS&C Technologies
 overview: 'SS&C Technologies publishes its API surface across 4 provider profiles indexed on the APIs.io
-  network, of which 4 carry a rating. The rated members span 48.6 points, from 50.7 down to 2.1.
+  network, of which 4 carry a rating. The rated members span 50.2 points, from 52.3 down to 2.1.
 
 
   Its highest-rated surfaces are Blue Prism, SS&C Geneva, Calastone, DST Systems.'

@@ -5,21 +5,21 @@ description: PTC is an industrial technology company providing software platform
   IoT (ThingWorx), Product Lifecycle Management (Windchill, Arena), Augmented Reality (Vuforia), Field
   Service Management (ServiceMax), and industrial connectivity (Kepware) in manufacturing environments.
 estate_rating:
-  agent_avg: 15.3
+  agent_avg: 16.1
   agent_band: emerging
   agent_native: 0
   agent_raw: 23.2
   agent_ready: 1
   band: emerging
-  best: 59.8
-  composite_avg: 26.3
+  best: 63.0
+  composite_avg: 27.0
   composite_band: thin
-  composite_raw: 37.3
+  composite_raw: 38.4
   developing: 0
   exemplar: 0
-  rating: 21.9
+  rating: 22.6
   scored: 3
-  spread: 43.2
+  spread: 46.4
   strength: 2
   strong: 1
   worst: 16.6
@@ -43,7 +43,7 @@ member_bands:
     name: Onshape
     relationship: product
     score_band: strong
-    score_composite: 59.8
+    score_composite: 63.0
     slug: onshape
     source: prose
   label: Strong
@@ -95,7 +95,7 @@ members:
 members_unrated: []
 name: PTC
 overview: 'PTC publishes its API surface across 3 provider profiles indexed on the APIs.io network, of
-  which 3 carry a rating. The rated members span 43.2 points, from 59.8 down to 16.6.
+  which 3 carry a rating. The rated members span 46.4 points, from 63.0 down to 16.6.
 
 
   Its highest-rated surfaces are Onshape, PTC ThingWorx, ServiceMax.'

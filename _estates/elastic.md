@@ -1,5 +1,5 @@
 ---
-api_total: 14
+api_total: 15
 category: Estates
 description: Elastic is a software company that builds search-powered solutions for observability, security,
   and search use cases. The Elastic Stack (Elasticsearch, Kibana, and related tools) lets organizations
@@ -7,21 +7,21 @@ description: Elastic is a software company that builds search-powered solutions 
   delivers managed Elasticsearch and Kibana deployments with REST APIs for both data operations and deployment
   management.
 estate_rating:
-  agent_avg: 18.9
+  agent_avg: 19.5
   agent_band: emerging
   agent_native: 0
   agent_raw: 27.1
   agent_ready: 2
   band: thin
-  best: 76.9
-  composite_avg: 33.0
+  best: 80.2
+  composite_avg: 34.3
   composite_band: thin
-  composite_raw: 46.3
+  composite_raw: 48.4
   developing: 1
   exemplar: 1
-  rating: 27.4
+  rating: 28.4
   scored: 5
-  spread: 55.9
+  spread: 59.2
   strength: 6
   strong: 1
   worst: 21.0
@@ -39,13 +39,13 @@ member_bands:
     acquired: null
     agent_band: agent-ready
     agent_score: 43.9
-    api_count: 10
+    api_count: 11
     api_count_basis: published
     immediate_parent: elastic
     name: Elastic Stack
     relationship: product
     score_band: exemplar
-    score_composite: 76.9
+    score_composite: 80.2
     slug: elk-stack
     source: declared
   label: Exemplar
@@ -64,7 +64,7 @@ member_bands:
     name: Elastic Observability
     relationship: product
     score_band: strong
-    score_composite: 58.0
+    score_composite: 63.3
     slug: elastic-observability
     source: declared
   label: Strong
@@ -83,7 +83,7 @@ member_bands:
     name: Elasticsearch
     relationship: product
     score_band: developing
-    score_composite: 42.5
+    score_composite: 42.6
     slug: elasticsearch
     source: declared
   label: Developing
@@ -102,7 +102,7 @@ member_bands:
     name: Kibana
     relationship: product
     score_band: thin
-    score_composite: 33.1
+    score_composite: 34.7
     slug: kibana
     source: declared
   label: Thin
@@ -157,7 +157,7 @@ members:
 members_unrated: []
 name: Elastic
 overview: 'Elastic publishes its API surface across 6 provider profiles indexed on the APIs.io network,
-  of which 6 carry a rating. The rated members span 55.9 points, from 76.9 down to 21.0.
+  of which 6 carry a rating. The rated members span 59.2 points, from 80.2 down to 21.0.
 
 
   Its highest-rated surfaces are Elastic Stack, Elastic Observability, Elasticsearch, Kibana, Swiftype.'

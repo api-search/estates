@@ -11,24 +11,24 @@ description: 'CrowdStrike is a US cybersecurity company and Fortune 1000 constit
   for building Foundry apps. CrowdStrike does not publish an OpenAPI document, and API access requires
   a Falcon subscription — the API itself is included in every paid bundle.'
 estate_rating:
-  agent_avg: 8.3
+  agent_avg: 9.2
   agent_band: minimal
   agent_native: 0
   agent_raw: 2.5
   agent_ready: 0
   band: emerging
   best: 28.4
-  composite_avg: 20.3
+  composite_avg: 22.4
   composite_band: emerging
-  composite_raw: 21.8
+  composite_raw: 28.0
   developing: 0
   exemplar: 0
-  rating: 15.5
+  rating: 17.1
   scored: 2
-  spread: 13.2
+  spread: 0.7
   strength: 0
   strong: 0
-  worst: 15.2
+  worst: 27.7
 estate_root: null
 estate_root_name: null
 image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/crowdstrike.png
@@ -37,7 +37,7 @@ layout: estate
 member_bands:
 - band: thin
   blurb: Limited public surface area
-  count: 1
+  count: 2
   items:
   - &id001
     acquired: 2024
@@ -52,12 +52,6 @@ member_bands:
     score_composite: 28.4
     slug: adaptive-shield
     source: declared
-  label: Thin
-  open: false
-- band: emerging
-  blurb: Early or largely undocumented
-  count: 1
-  items:
   - &id002
     acquired: null
     agent_band: human-only
@@ -67,11 +61,11 @@ member_bands:
     immediate_parent: crowdstrike
     name: Humio
     relationship: product
-    score_band: emerging
-    score_composite: 15.2
+    score_band: thin
+    score_composite: 27.7
     slug: humio
     source: parent-company-property
-  label: Emerging
+  label: Thin
   open: false
 - band: unrated
   blurb: Not yet scored
@@ -101,7 +95,7 @@ members:
 members_unrated: []
 name: CrowdStrike
 overview: 'CrowdStrike publishes its API surface across 3 provider profiles indexed on the APIs.io network,
-  of which 3 carry a rating. The rated members span 13.2 points, from 28.4 down to 15.2.
+  of which 3 carry a rating. The rated members span 0.7 points, from 28.4 down to 27.7.
 
 
   Its highest-rated surfaces are Adaptive Shield, Humio, Bionic Stork.'

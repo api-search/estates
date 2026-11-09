@@ -11,19 +11,19 @@ description: AOL is a consumer internet media and communications brand — AOL.c
   for that identity stack is hosted by Yahoo Inc., which runs a sibling deployment of the same Oath-era
   OAuth 2.0 / OIDC platform.
 estate_rating:
-  agent_avg: 6.9
+  agent_avg: 7.7
   agent_band: minimal
   agent_native: 0
   agent_raw: 0.8
   agent_ready: 0
   band: emerging
   best: 20.3
-  composite_avg: 14.9
+  composite_avg: 15.2
   composite_band: emerging
   composite_raw: 6.8
   developing: 0
   exemplar: 0
-  rating: 11.7
+  rating: 12.2
   scored: 3
   spread: 20.3
   strength: 0

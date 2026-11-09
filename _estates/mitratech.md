@@ -12,19 +12,19 @@ description: 'Mitratech is an Austin, Texas based enterprise software company su
   2.0 API Explorer, TeamConnect 7.2+ ships a modernized OAuth 2.0 REST API on each customer instance,
   and mitratech.com itself serves an OAuth-protected Model Context Protocol server.'
 estate_rating:
-  agent_avg: 9.5
-  agent_band: minimal
+  agent_avg: 10.3
+  agent_band: emerging
   agent_native: 0
   agent_raw: 7.7
   agent_ready: 0
   band: emerging
   best: 36.7
-  composite_avg: 18.0
+  composite_avg: 18.2
   composite_band: emerging
   composite_raw: 15.0
   developing: 0
   exemplar: 0
-  rating: 14.6
+  rating: 15.0
   scored: 3
   spread: 33.3
   strength: 0

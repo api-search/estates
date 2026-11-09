@@ -7,19 +7,19 @@ description: Symantec (now part of Broadcom) is a leading enterprise cybersecuri
   Detection and Response (EDR), Data Loss Prevention (DLP), and the Integrated Cyber Defense Manager (ICDm)
   platform.
 estate_rating:
-  agent_avg: 6.6
+  agent_avg: 7.4
   agent_band: minimal
   agent_native: 0
   agent_raw: 0.0
   agent_ready: 0
   band: emerging
   best: 14.1
-  composite_avg: 14.1
+  composite_avg: 14.4
   composite_band: emerging
   composite_raw: 4.7
   developing: 0
   exemplar: 0
-  rating: 11.1
+  rating: 11.6
   scored: 3
   spread: 14.1
   strength: 0

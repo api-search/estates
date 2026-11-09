@@ -1,25 +1,25 @@
 ---
-api_total: 99
+api_total: 98
 category: Estates
 description: Bloomberg delivers business and markets news, data, analysis, and video to the world, featuring
   stories from Businessweek and Bloomberg News. Bloomberg provides a suite of developer APIs including
   BLPAPI, Server API, and the Hypermedia API for programmatic access to market data, analytics, and enterprise
   services.
 estate_rating:
-  agent_avg: 6.7
+  agent_avg: 6.5
   agent_band: minimal
   agent_native: 0
-  agent_raw: 6.1
+  agent_raw: 5.7
   agent_ready: 1
   band: emerging
   best: 49.0
-  composite_avg: 22.8
+  composite_avg: 22.6
   composite_band: emerging
-  composite_raw: 23.2
+  composite_raw: 22.9
   developing: 2
   exemplar: 0
-  rating: 16.4
-  scored: 35
+  rating: 16.2
+  scored: 34
   spread: 39.7
   strength: 2
   strong: 0
@@ -64,7 +64,7 @@ member_bands:
   open: false
 - band: thin
   blurb: Limited public surface area
-  count: 8
+  count: 7
   items:
   - &id003
     acquired: null
@@ -107,19 +107,6 @@ member_bands:
     source: declared
   - &id006
     acquired: null
-    agent_band: agent-aware
-    agent_score: 19.6
-    api_count: 1
-    api_count_basis: published
-    immediate_parent: bloomberg
-    name: Bloomberg APIs
-    relationship: product
-    score_band: thin
-    score_composite: 34.6
-    slug: bloomberg-apis
-    source: declared
-  - &id007
-    acquired: null
     agent_band: human-only
     agent_score: 3.1
     api_count: 5
@@ -131,7 +118,7 @@ member_bands:
     score_composite: 33.3
     slug: bloomberg-news
     source: declared
-  - &id008
+  - &id007
     acquired: null
     agent_band: agent-aware
     agent_score: 16.2
@@ -144,7 +131,7 @@ member_bands:
     score_composite: 31.4
     slug: bloomberg-data-workflows
     source: declared
-  - &id009
+  - &id008
     acquired: null
     agent_band: human-only
     agent_score: 1.9
@@ -157,7 +144,7 @@ member_bands:
     score_composite: 29.7
     slug: bloomberg-professional-service
     source: declared
-  - &id010
+  - &id009
     acquired: null
     agent_band: agent-aware
     agent_score: 16.9
@@ -176,7 +163,7 @@ member_bands:
   blurb: Early or largely undocumented
   count: 24
   items:
-  - &id011
+  - &id010
     acquired: null
     agent_band: agent-aware
     agent_score: 13.6
@@ -189,7 +176,7 @@ member_bands:
     score_composite: 23.9
     slug: bloomberg-proprietary-technologies
     source: declared
-  - &id012
+  - &id011
     acquired: null
     agent_band: human-only
     agent_score: 0.6
@@ -202,7 +189,7 @@ member_bands:
     score_composite: 22.8
     slug: bloomberg-intelligence
     source: declared
-  - &id013
+  - &id012
     acquired: null
     agent_band: human-only
     agent_score: 0.6
@@ -215,7 +202,7 @@ member_bands:
     score_composite: 21.7
     slug: bloomberg-terminal
     source: declared
-  - &id014
+  - &id013
     acquired: null
     agent_band: human-only
     agent_score: 0.6
@@ -228,7 +215,7 @@ member_bands:
     score_composite: 20.2
     slug: bloomberg-products-and-platforms
     source: declared
-  - &id015
+  - &id014
     acquired: null
     agent_band: human-only
     agent_score: 0.6
@@ -241,7 +228,7 @@ member_bands:
     score_composite: 19.3
     slug: bloomberg-enterprise
     source: declared
-  - &id016
+  - &id015
     acquired: null
     agent_band: human-only
     agent_score: 0.6
@@ -254,7 +241,7 @@ member_bands:
     score_composite: 18.7
     slug: bloomberg-government-bgov
     source: declared
-  - &id017
+  - &id016
     acquired: null
     agent_band: human-only
     agent_score: 0.6
@@ -267,7 +254,7 @@ member_bands:
     score_composite: 18.0
     slug: bloomberg-television-and-radio
     source: declared
-  - &id018
+  - &id017
     acquired: null
     agent_band: human-only
     agent_score: 0.6
@@ -280,7 +267,7 @@ member_bands:
     score_composite: 18.0
     slug: bloomberg-tv
     source: declared
-  - &id019
+  - &id018
     acquired: null
     agent_band: human-only
     agent_score: 0.6
@@ -293,7 +280,7 @@ member_bands:
     score_composite: 17.9
     slug: bloomberg-excel-plug-ins
     source: declared
-  - &id020
+  - &id019
     acquired: null
     agent_band: human-only
     agent_score: 0.6
@@ -306,7 +293,7 @@ member_bands:
     score_composite: 17.9
     slug: bloomberg-platform
     source: declared
-  - &id021
+  - &id020
     acquired: null
     agent_band: human-only
     agent_score: 0.6
@@ -319,7 +306,7 @@ member_bands:
     score_composite: 17.9
     slug: bloomberg-valuation-service-bval
     source: declared
-  - &id022
+  - &id021
     acquired: null
     agent_band: human-only
     agent_score: 0.6
@@ -332,7 +319,7 @@ member_bands:
     score_composite: 17.8
     slug: bloomberg-financial-solutions
     source: declared
-  - &id023
+  - &id022
     acquired: null
     agent_band: human-only
     agent_score: 0.6
@@ -345,7 +332,7 @@ member_bands:
     score_composite: 17.8
     slug: bloomberg-product-suite
     source: declared
-  - &id024
+  - &id023
     acquired: null
     agent_band: human-only
     agent_score: 0.6
@@ -358,7 +345,7 @@ member_bands:
     score_composite: 17.6
     slug: bloomberg-esg-products
     source: declared
-  - &id025
+  - &id024
     acquired: null
     agent_band: human-only
     agent_score: 0.6
@@ -371,7 +358,7 @@ member_bands:
     score_composite: 17.6
     slug: bloomberg-indices
     source: declared
-  - &id026
+  - &id025
     acquired: null
     agent_band: human-only
     agent_score: 0.6
@@ -384,7 +371,7 @@ member_bands:
     score_composite: 17.6
     slug: bloomberg-sustainable-finance-products
     source: declared
-  - &id027
+  - &id026
     acquired: null
     agent_band: human-only
     agent_score: 0.6
@@ -397,7 +384,7 @@ member_bands:
     score_composite: 17.5
     slug: bloomberg-tradebook
     source: declared
-  - &id028
+  - &id027
     acquired: null
     agent_band: human-only
     agent_score: 0.6
@@ -410,7 +397,7 @@ member_bands:
     score_composite: 17.4
     slug: bloomberg-media-platforms
     source: declared
-  - &id029
+  - &id028
     acquired: null
     agent_band: human-only
     agent_score: 0.6
@@ -423,7 +410,7 @@ member_bands:
     score_composite: 17.3
     slug: bloomberg-tax-btax
     source: declared
-  - &id030
+  - &id029
     acquired: null
     agent_band: human-only
     agent_score: 0.6
@@ -436,7 +423,7 @@ member_bands:
     score_composite: 17.1
     slug: bloomberg-index-solutions-limited-bisl
     source: declared
-  - &id031
+  - &id030
     acquired: null
     agent_band: human-only
     agent_score: 0.6
@@ -449,7 +436,7 @@ member_bands:
     score_composite: 17.1
     slug: bloomberg-instant-messaging
     source: declared
-  - &id032
+  - &id031
     acquired: null
     agent_band: human-only
     agent_score: 0.6
@@ -462,7 +449,7 @@ member_bands:
     score_composite: 17.1
     slug: bloomberg-message
     source: declared
-  - &id033
+  - &id032
     acquired: null
     agent_band: human-only
     agent_score: 0.6
@@ -475,7 +462,7 @@ member_bands:
     score_composite: 17.1
     slug: bloomberg-query-language-bql
     source: declared
-  - &id034
+  - &id033
     acquired: null
     agent_band: human-only
     agent_score: 0.6
@@ -494,7 +481,7 @@ member_bands:
   blurb: Almost no public developer surface
   count: 1
   items:
-  - &id035
+  - &id034
     acquired: 2020
     agent_band: human-only
     agent_score: 0.0
@@ -509,8 +496,8 @@ member_bands:
     source: declared
   label: Minimal
   open: false
-member_on_network: 35
-member_total: 35
+member_on_network: 34
+member_total: 34
 members:
 - *id001
 - *id002
@@ -546,11 +533,10 @@ members:
 - *id032
 - *id033
 - *id034
-- *id035
 members_unrated: []
 name: Bloomberg
-overview: 'Bloomberg publishes its API surface across 35 provider profiles indexed on the APIs.io network,
-  of which 35 carry a rating. The rated members span 39.7 points, from 49.0 down to 9.3.
+overview: 'Bloomberg publishes its API surface across 34 provider profiles indexed on the APIs.io network,
+  of which 34 carry a rating. The rated members span 39.7 points, from 49.0 down to 9.3.
 
 
   Its highest-rated surfaces are Bloomberg Applications, Bloomberg AIM, Bloomberg EMSX, Bloomberg Buyside

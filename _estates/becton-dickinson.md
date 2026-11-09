@@ -8,19 +8,19 @@ description: Becton Dickinson (BD) is a global medical technology company that d
   also produces the Pyxis medication management system and integrates with EMRs via HL7 FHIR standards
   for clinical data exchange.
 estate_rating:
-  agent_avg: 6.9
+  agent_avg: 7.7
   agent_band: minimal
   agent_native: 0
   agent_raw: 0.8
   agent_ready: 0
   band: emerging
   best: 22.6
-  composite_avg: 17.6
+  composite_avg: 17.9
   composite_band: emerging
   composite_raw: 14.0
   developing: 0
   exemplar: 0
-  rating: 13.3
+  rating: 13.8
   scored: 3
   spread: 19.6
   strength: 0

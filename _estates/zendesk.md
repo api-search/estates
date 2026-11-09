@@ -5,23 +5,23 @@ description: Zendesk provides customer service and engagement software that help
   tickets, automate workflows, and offer multi-channel supportincluding email, chat, social media, and
   phonethrough a unified platform.
 estate_rating:
-  agent_avg: 16.1
+  agent_avg: 17.0
   agent_band: emerging
   agent_native: 0
   agent_raw: 25.4
   agent_ready: 1
   band: thin
-  best: 60.6
-  composite_avg: 32.2
+  best: 70.1
+  composite_avg: 34.3
   composite_band: thin
-  composite_raw: 53.1
+  composite_raw: 57.7
   developing: 0
-  exemplar: 0
-  rating: 25.8
+  exemplar: 1
+  rating: 27.4
   scored: 3
-  spread: 22.3
-  strength: 4
-  strong: 2
+  spread: 31.8
+  strength: 5
+  strong: 1
   worst: 38.3
 estate_root: null
 estate_root_name: null
@@ -29,9 +29,9 @@ image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/zendesk.pn
 is_subfamily: false
 layout: estate
 member_bands:
-- band: strong
-  blurb: Solid coverage with minor gaps
-  count: 2
+- band: exemplar
+  blurb: Complete, well-documented, and agent-ready
+  count: 1
   items:
   - &id001
     acquired: null
@@ -42,10 +42,16 @@ member_bands:
     immediate_parent: zendesk
     name: Zendesk Sell
     relationship: product
-    score_band: strong
-    score_composite: 60.6
+    score_band: exemplar
+    score_composite: 70.1
     slug: zendesk-sell
     source: declared
+  label: Exemplar
+  open: true
+- band: strong
+  blurb: Solid coverage with minor gaps
+  count: 1
+  items:
   - &id002
     acquired: null
     agent_band: agent-aware
@@ -56,7 +62,7 @@ member_bands:
     name: Klaus
     relationship: product
     score_band: strong
-    score_composite: 60.3
+    score_composite: 64.7
     slug: klaus
     source: parent-company-property
   label: Strong
@@ -89,7 +95,7 @@ members:
 members_unrated: []
 name: Zendesk
 overview: 'Zendesk publishes its API surface across 3 provider profiles indexed on the APIs.io network,
-  of which 3 carry a rating. The rated members span 22.3 points, from 60.6 down to 38.3.
+  of which 3 carry a rating. The rated members span 31.8 points, from 70.1 down to 38.3.
 
 
   Its highest-rated surfaces are Zendesk Sell, Klaus, Forethought.'

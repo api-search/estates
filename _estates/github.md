@@ -1,26 +1,26 @@
 ---
-api_total: 17
+api_total: 20
 category: Estates
 description: The GitHub REST API allows developers to programmatically interact with GitHub resources
   including repositories, users, organizations, pull requests, issues, and more.
 estate_rating:
-  agent_avg: 16.7
+  agent_avg: 19.5
   agent_band: emerging
   agent_native: 0
-  agent_raw: 19.5
-  agent_ready: 2
-  band: emerging
-  best: 81.3
-  composite_avg: 28.5
+  agent_raw: 23.0
+  agent_ready: 4
+  band: thin
+  best: 82.9
+  composite_avg: 35.7
   composite_band: thin
-  composite_raw: 32.5
+  composite_raw: 42.8
   developing: 2
   exemplar: 2
-  rating: 23.8
+  rating: 29.2
   scored: 11
-  spread: 81.3
-  strength: 8
-  strong: 0
+  spread: 82.9
+  strength: 12
+  strong: 2
   worst: 0.0
 estate_root: microsoft
 estate_root_name: Microsoft
@@ -42,7 +42,7 @@ member_bands:
     name: GitHub Actions
     relationship: product
     score_band: exemplar
-    score_composite: 81.3
+    score_composite: 82.9
     slug: github-actions
     source: declared
   - &id002
@@ -55,40 +55,72 @@ member_bands:
     name: GitHub Copilot
     relationship: product
     score_band: exemplar
-    score_composite: 68.7
+    score_composite: 72.5
     slug: github-copilot
     source: declared
   label: Exemplar
   open: true
-- band: developing
-  blurb: Usable, with meaningful gaps to close
+- band: strong
+  blurb: Solid coverage with minor gaps
   count: 2
   items:
   - &id003
     acquired: null
     agent_band: agent-aware
-    agent_score: 21.9
+    agent_score: 28.3
     api_count: 2
     api_count_basis: published
     immediate_parent: github
     name: NuGet
     relationship: product
-    score_band: developing
-    score_composite: 50.5
+    score_band: strong
+    score_composite: 61.5
     slug: nuget
     source: declared
   - &id004
     acquired: null
-    agent_band: agent-aware
-    agent_score: 27.1
-    api_count: 1
+    agent_band: agent-ready
+    agent_score: 28.7
+    api_count: 3
     api_count_basis: published
     immediate_parent: github
     name: npm
     relationship: product
-    score_band: developing
-    score_composite: 48.3
+    score_band: strong
+    score_composite: 60.8
     slug: npm
+    source: declared
+  label: Strong
+  open: true
+- band: developing
+  blurb: Usable, with meaningful gaps to close
+  count: 2
+  items:
+  - &id005
+    acquired: null
+    agent_band: agent-aware
+    agent_score: 23.2
+    api_count: 1
+    api_count_basis: published
+    immediate_parent: github
+    name: GitHub Container Registry
+    relationship: product
+    score_band: developing
+    score_composite: 54.1
+    slug: github-container-registry
+    source: declared
+  - &id006
+    acquired: null
+    agent_band: agent-ready
+    agent_score: 39.3
+    api_count: 2
+    api_count_basis: published
+    immediate_parent: github
+    name: GitHub Enterprise
+    relationship: product
+    score_band: developing
+    score_composite: 53.3
+    slug: github-enterprise
     source: declared
   label: Developing
   open: false
@@ -96,20 +128,7 @@ member_bands:
   blurb: Limited public surface area
   count: 2
   items:
-  - &id005
-    acquired: null
-    agent_band: agent-aware
-    agent_score: 21.3
-    api_count: 1
-    api_count_basis: published
-    immediate_parent: github
-    name: GitHub Container Registry
-    relationship: product
-    score_band: thin
-    score_composite: 34.6
-    slug: github-container-registry
-    source: declared
-  - &id006
+  - &id007
     acquired: null
     agent_band: agent-aware
     agent_score: 25.7
@@ -119,8 +138,21 @@ member_bands:
     name: Microsoft Package
     relationship: product
     score_band: thin
-    score_composite: 33.3
+    score_composite: 34.9
     slug: microsoft-package
+    source: declared
+  - &id008
+    acquired: null
+    agent_band: agent-aware
+    agent_score: 5.4
+    api_count: 1
+    api_count_basis: split
+    immediate_parent: github
+    name: GitHub CLI
+    relationship: product
+    score_band: thin
+    score_composite: 34.3
+    slug: github-cli
     source: declared
   label: Thin
   open: false
@@ -128,51 +160,25 @@ member_bands:
   blurb: Early or largely undocumented
   count: 1
   items:
-  - &id007
-    acquired: null
-    agent_band: agent-aware
-    agent_score: 20.1
-    api_count: 1
-    api_count_basis: published
-    immediate_parent: github
-    name: GitHub Enterprise
-    relationship: product
-    score_band: emerging
-    score_composite: 26.0
-    slug: github-enterprise
-    source: declared
-  label: Emerging
-  open: false
-- band: minimal
-  blurb: Almost no public developer surface
-  count: 4
-  items:
-  - &id008
-    acquired: null
-    agent_band: human-only
-    agent_score: 0.6
-    api_count: 1
-    api_count_basis: split
-    immediate_parent: github
-    name: GitHub CLI
-    relationship: product
-    score_band: minimal
-    score_composite: 10.8
-    slug: github-cli
-    source: declared
   - &id009
     acquired: null
-    agent_band: human-only
-    agent_score: 0.0
+    agent_band: agent-aware
+    agent_score: 5.4
     api_count: 1
     api_count_basis: split
     immediate_parent: github
     name: GitHub ReadMe Stats
     relationship: product
-    score_band: minimal
-    score_composite: 3.6
+    score_band: emerging
+    score_composite: 16.5
     slug: github-readme-stats
     source: declared
+  label: Emerging
+  open: false
+- band: minimal
+  blurb: Almost no public developer surface
+  count: 2
+  items:
   - &id010
     acquired: null
     agent_band: human-only
@@ -218,7 +224,7 @@ members:
 members_unrated: []
 name: GitHub
 overview: 'GitHub publishes its API surface across 11 provider profiles indexed on the APIs.io network,
-  of which 11 carry a rating. The rated members span 81.3 points, from 81.3 down to 0.0.
+  of which 11 carry a rating. The rated members span 82.9 points, from 82.9 down to 0.0.
 
 
   Its highest-rated surfaces are GitHub Actions, GitHub Copilot, NuGet, npm, GitHub Container Registry.'

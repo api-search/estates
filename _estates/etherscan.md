@@ -7,24 +7,24 @@ description: Etherscan is the leading blockchain explorer, search, API, and anal
   API covers 60+ chains under a single account and API key, with a free tier offering 100,000 daily calls
   and paid tiers up to enterprise.
 estate_rating:
-  agent_avg: 19.5
+  agent_avg: 20.2
   agent_band: emerging
   agent_native: 0
-  agent_raw: 26.9
+  agent_raw: 27.1
   agent_ready: 2
-  band: emerging
-  best: 42.2
-  composite_avg: 28.3
+  band: thin
+  best: 43.9
+  composite_avg: 29.1
   composite_band: thin
-  composite_raw: 35.4
+  composite_raw: 36.5
   developing: 2
   exemplar: 0
-  rating: 24.8
+  rating: 25.5
   scored: 6
-  spread: 15.9
+  spread: 16.0
   strength: 2
   strong: 0
-  worst: 26.3
+  worst: 27.9
 estate_root: null
 estate_root_name: null
 image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/etherscan.png
@@ -45,7 +45,7 @@ member_bands:
     name: Optimism Etherscan
     relationship: product
     score_band: developing
-    score_composite: 42.2
+    score_composite: 43.9
     slug: optimistic-etherscan
     source: declared
   - &id002
@@ -58,7 +58,7 @@ member_bands:
     name: Arbiscan
     relationship: product
     score_band: developing
-    score_composite: 40.2
+    score_composite: 41.8
     slug: arbiscan
     source: declared
   label: Developing
@@ -90,7 +90,7 @@ member_bands:
     name: Basescan
     relationship: product
     score_band: thin
-    score_composite: 34.4
+    score_composite: 36.0
     slug: basescan
     source: declared
   - &id005
@@ -109,14 +109,14 @@ member_bands:
   - &id006
     acquired: 2024
     agent_band: agent-ready
-    agent_score: 30.4
+    agent_score: 31.3
     api_count: 1
     api_count_basis: published
     immediate_parent: etherscan
     name: Solscan
     relationship: acquisition
     score_band: thin
-    score_composite: 26.3
+    score_composite: 27.9
     slug: solscan
     source: declared
   label: Thin
@@ -133,7 +133,7 @@ members:
 members_unrated: []
 name: Etherscan
 overview: 'Etherscan publishes its API surface across 6 provider profiles indexed on the APIs.io network,
-  of which 6 carry a rating. The rated members span 15.9 points, from 42.2 down to 26.3.
+  of which 6 carry a rating. The rated members span 16.0 points, from 43.9 down to 27.9.
 
 
   Its highest-rated surfaces are Optimism Etherscan, Arbiscan, BscScan, Basescan, PolygonScan.'

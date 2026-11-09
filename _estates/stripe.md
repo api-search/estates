@@ -4,19 +4,19 @@ category: Estates
 description: Online payment processing for internet businesses. Stripe is a suite of payment APIs that
   powers commerce for online businesses of all sizes.
 estate_rating:
-  agent_avg: 16.8
+  agent_avg: 17.8
   agent_band: emerging
   agent_native: 0
-  agent_raw: 23.1
+  agent_raw: 23.6
   agent_ready: 2
-  band: emerging
+  band: thin
   best: 59.7
-  composite_avg: 28.2
+  composite_avg: 29.9
   composite_band: thin
-  composite_raw: 36.7
+  composite_raw: 39.6
   developing: 2
   exemplar: 0
-  rating: 23.6
+  rating: 25.1
   scored: 5
   spread: 56.7
   strength: 4
@@ -54,14 +54,14 @@ member_bands:
   - &id002
     acquired: null
     agent_band: agent-ready
-    agent_score: 37.2
+    agent_score: 39.9
     api_count: 1
     api_count_basis: published
     immediate_parent: stripe
     name: Bridge
     relationship: product
     score_band: developing
-    score_composite: 46.8
+    score_composite: 49.8
     slug: bridge
     source: parent-company-property
   - &id003
@@ -74,7 +74,7 @@ member_bands:
     name: TaxJar
     relationship: product
     score_band: developing
-    score_composite: 44.6
+    score_composite: 49.3
     slug: taxjar
     source: declared
   label: Developing
@@ -93,7 +93,7 @@ member_bands:
     name: Aqueduct
     relationship: acquisition
     score_band: thin
-    score_composite: 29.5
+    score_composite: 36.1
     slug: aqueduct
     source: prose
   label: Thin

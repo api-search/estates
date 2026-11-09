@@ -4,23 +4,23 @@ category: Estates
 description: Freshworks is a software company that develops cloud-based business software including customer
   support, IT service management, sales force automation, marketing automation, and HR applications.
 estate_rating:
-  agent_avg: 17.6
+  agent_avg: 18.2
   agent_band: emerging
   agent_native: 0
   agent_raw: 22.6
   agent_ready: 2
   band: emerging
-  best: 64.9
-  composite_avg: 25.5
+  best: 72.5
+  composite_avg: 26.9
   composite_band: thin
-  composite_raw: 29.7
+  composite_raw: 31.7
   developing: 0
-  exemplar: 0
-  rating: 22.3
+  exemplar: 1
+  rating: 23.4
   scored: 7
-  spread: 64.9
-  strength: 2
-  strong: 1
+  spread: 72.5
+  strength: 3
+  strong: 0
   worst: 0.0
 estate_root: null
 estate_root_name: null
@@ -28,8 +28,8 @@ image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/freshworks
 is_subfamily: false
 layout: estate
 member_bands:
-- band: strong
-  blurb: Solid coverage with minor gaps
+- band: exemplar
+  blurb: Complete, well-documented, and agent-ready
   count: 1
   items:
   - &id001
@@ -41,11 +41,11 @@ member_bands:
     immediate_parent: freshworks
     name: FireHydrant
     relationship: product
-    score_band: strong
-    score_composite: 64.9
+    score_band: exemplar
+    score_composite: 72.5
     slug: firehydrant
     source: prose
-  label: Strong
+  label: Exemplar
   open: true
 - band: thin
   blurb: Limited public surface area
@@ -61,7 +61,7 @@ member_bands:
     name: Freshchat
     relationship: product
     score_band: thin
-    score_composite: 35.7
+    score_composite: 37.3
     slug: freshchat
     source: declared
   - &id003
@@ -74,7 +74,7 @@ member_bands:
     name: Freshservice
     relationship: product
     score_band: thin
-    score_composite: 34.6
+    score_composite: 36.2
     slug: freshservice
     source: declared
   - &id004
@@ -87,7 +87,7 @@ member_bands:
     name: Freshsales
     relationship: product
     score_band: thin
-    score_composite: 34.5
+    score_composite: 36.1
     slug: freshsales
     source: declared
   label: Thin
@@ -106,7 +106,7 @@ member_bands:
     name: Freshteam
     relationship: product
     score_band: emerging
-    score_composite: 24.2
+    score_composite: 25.8
     slug: freshteam
     source: declared
   - &id006
@@ -156,7 +156,7 @@ members:
 members_unrated: []
 name: Freshworks
 overview: 'Freshworks publishes its API surface across 7 provider profiles indexed on the APIs.io network,
-  of which 7 carry a rating. The rated members span 64.9 points, from 64.9 down to 0.0.
+  of which 7 carry a rating. The rated members span 72.5 points, from 72.5 down to 0.0.
 
 
   Its highest-rated surfaces are FireHydrant, Freshchat, Freshservice, Freshsales, Freshteam.'

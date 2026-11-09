@@ -9,21 +9,21 @@ description: Instructure is an EdTech company best known for Canvas LMS, a widel
   1.3 integrations. Authentication is handled via OAuth2 with per-token dynamic rate limiting, and all
   API responses are returned in JSON over HTTPS.
 estate_rating:
-  agent_avg: 11.3
+  agent_avg: 12.1
   agent_band: emerging
   agent_native: 0
   agent_raw: 12.5
   agent_ready: 1
   band: emerging
-  best: 68.9
-  composite_avg: 25.9
+  best: 70.3
+  composite_avg: 26.3
   composite_band: thin
-  composite_raw: 36.1
+  composite_raw: 36.6
   developing: 0
   exemplar: 1
-  rating: 20.1
+  rating: 20.6
   scored: 3
-  spread: 61.3
+  spread: 62.7
   strength: 3
   strong: 0
   worst: 7.6
@@ -47,7 +47,7 @@ member_bands:
     name: Canvas
     relationship: product
     score_band: exemplar
-    score_composite: 68.9
+    score_composite: 70.3
     slug: canvas
     source: declared
   label: Exemplar
@@ -99,7 +99,7 @@ members:
 members_unrated: []
 name: Instructure
 overview: 'Instructure publishes its API surface across 3 provider profiles indexed on the APIs.io network,
-  of which 3 carry a rating. The rated members span 61.3 points, from 68.9 down to 7.6.
+  of which 3 carry a rating. The rated members span 62.7 points, from 70.3 down to 7.6.
 
 
   Its highest-rated surfaces are Canvas, LearnPlatform, MasteryConnect.'

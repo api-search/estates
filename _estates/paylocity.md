@@ -7,21 +7,21 @@ description: Paylocity is a cloud-based human capital management (HCM) and payro
   self-service tools. The Paylocity API uses OAuth 2.0 client credentials over api.paylocity.com to expose
   employee, payroll, deduction, earning, and onboarding data for partner integrations and customer automations.
 estate_rating:
-  agent_avg: 10.0
+  agent_avg: 10.8
   agent_band: emerging
   agent_native: 0
   agent_raw: 9.0
   agent_ready: 0
   band: emerging
-  best: 40.1
-  composite_avg: 18.8
+  best: 41.7
+  composite_avg: 19.3
   composite_band: emerging
-  composite_raw: 17.2
+  composite_raw: 17.7
   developing: 1
   exemplar: 0
-  rating: 15.3
+  rating: 15.9
   scored: 3
-  spread: 36.5
+  spread: 38.1
   strength: 1
   strong: 0
   worst: 3.6
@@ -45,7 +45,7 @@ member_bands:
     name: VidGrid
     relationship: product
     score_band: developing
-    score_composite: 40.1
+    score_composite: 41.7
     slug: vidgrid
     source: parent-company-property
   label: Developing
@@ -91,7 +91,7 @@ members:
 members_unrated: []
 name: Paylocity
 overview: 'Paylocity publishes its API surface across 3 provider profiles indexed on the APIs.io network,
-  of which 3 carry a rating. The rated members span 36.5 points, from 40.1 down to 3.6.
+  of which 3 carry a rating. The rated members span 38.1 points, from 41.7 down to 3.6.
 
 
   Its highest-rated surfaces are VidGrid, Airbase, Trace.'

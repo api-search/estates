@@ -9,21 +9,21 @@ description: Snowflake is a cloud-based data platform delivering data warehousin
   Snowflake also serves a SCIM 2.0 identity endpoint, an Apache Iceberg REST Catalog, and an account-hosted
   Model Context Protocol server that exposes Cortex tools to agents under Snowflake RBAC.
 estate_rating:
-  agent_avg: 12.5
+  agent_avg: 13.7
   agent_band: emerging
   agent_native: 1
-  agent_raw: 14.1
+  agent_raw: 15.1
   agent_ready: 1
   band: emerging
-  best: 63.0
-  composite_avg: 21.8
+  best: 62.2
+  composite_avg: 21.7
   composite_band: emerging
-  composite_raw: 23.5
+  composite_raw: 23.0
   developing: 1
   exemplar: 0
-  rating: 18.1
+  rating: 18.5
   scored: 6
-  spread: 63.0
+  spread: 62.2
   strength: 3
   strong: 1
   worst: 0.0
@@ -40,14 +40,14 @@ member_bands:
   - &id001
     acquired: null
     agent_band: agent-ready
-    agent_score: 44.8
+    agent_score: 49.5
     api_count: 1
     api_count_basis: published
     immediate_parent: snowflake
     name: Observe
     relationship: product
     score_band: strong
-    score_composite: 63.0
+    score_composite: 62.2
     slug: observeinc
     source: x-parent-company
   label: Strong
@@ -59,14 +59,14 @@ member_bands:
   - &id002
     acquired: null
     agent_band: agent-native
-    agent_score: 39.0
+    agent_score: 40.8
     api_count: 23
     api_count_basis: split
     immediate_parent: snowflake
     name: Crunchy Data
     relationship: product
     score_band: developing
-    score_composite: 46.2
+    score_composite: 43.8
     slug: crunchy-data
     source: x-parent-company
   label: Developing
@@ -167,7 +167,7 @@ members:
 members_unrated: []
 name: Snowflake
 overview: 'Snowflake publishes its API surface across 7 provider profiles indexed on the APIs.io network,
-  of which 7 carry a rating. The rated members span 63.0 points, from 63.0 down to 0.0.
+  of which 7 carry a rating. The rated members span 62.2 points, from 62.2 down to 0.0.
 
 
   Its highest-rated surfaces are Observe, Crunchy Data, Datavolo, TruEra (Snowflake), Ponder.'

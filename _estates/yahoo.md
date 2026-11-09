@@ -14,19 +14,19 @@ description: Yahoo is a consumer internet and advertising-technology company ope
   client-credentials JWT flow. Yahoo publishes no OpenAPI for any of these surfaces, distributing a public
   Postman collection and an llms.txt documentation index instead.
 estate_rating:
-  agent_avg: 3.8
+  agent_avg: 4.2
   agent_band: minimal
   agent_native: 0
   agent_raw: 0.0
   agent_ready: 0
   band: minimal
   best: 20.6
-  composite_avg: 8.7
+  composite_avg: 8.8
   composite_band: minimal
   composite_raw: 2.5
   developing: 0
   exemplar: 0
-  rating: 6.7
+  rating: 7.0
   scored: 9
   spread: 20.6
   strength: 0
@@ -222,7 +222,7 @@ tags:
 - Sports Data
 - Identity
 - OpenID Connect
-- Authentication
+- OAuth
 - Audience Data
 - Media
 - Reporting

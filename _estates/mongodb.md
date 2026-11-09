@@ -7,24 +7,24 @@ description: MongoDB provides a document‑model database platform that can be d
   is used by developers and enterprises building applications that require scalable, searchable, and AI‑enabled
   data handling.
 estate_rating:
-  agent_avg: 13.0
+  agent_avg: 14.0
   agent_band: emerging
   agent_native: 0
   agent_raw: 19.1
   agent_ready: 0
   band: emerging
-  best: 35.8
-  composite_avg: 22.6
+  best: 37.4
+  composite_avg: 23.5
   composite_band: emerging
-  composite_raw: 29.6
+  composite_raw: 31.6
   developing: 0
   exemplar: 0
-  rating: 18.8
+  rating: 19.7
   scored: 2
-  spread: 12.3
+  spread: 11.5
   strength: 0
   strong: 0
-  worst: 23.5
+  worst: 25.9
 estate_root: null
 estate_root_name: null
 image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/mongodb.png
@@ -45,7 +45,7 @@ member_bands:
     name: MongoDB Atlas
     relationship: product
     score_band: thin
-    score_composite: 35.8
+    score_composite: 37.4
     slug: mongodb-atlas
     source: declared
   label: Thin
@@ -64,7 +64,7 @@ member_bands:
     name: Voyage AI
     relationship: acquisition
     score_band: emerging
-    score_composite: 23.5
+    score_composite: 25.9
     slug: voyage-ai
     source: prose
   label: Emerging
@@ -97,7 +97,7 @@ members:
 members_unrated: []
 name: MongoDB
 overview: 'MongoDB publishes its API surface across 3 provider profiles indexed on the APIs.io network,
-  of which 3 carry a rating. The rated members span 12.3 points, from 35.8 down to 23.5.
+  of which 3 carry a rating. The rated members span 11.5 points, from 37.4 down to 25.9.
 
 
   Its highest-rated surfaces are MongoDB Atlas, Voyage AI, Schema Free.'

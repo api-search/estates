@@ -8,19 +8,19 @@ description: Walmart is a multinational retail corporation that operates a chain
   The Walmart Marketplace APIs enable third-party sellers to list and sell products, manage orders, inventory,
   pricing, fulfillment, and reporting on Walmart.com.
 estate_rating:
-  agent_avg: 8.5
+  agent_avg: 9.1
   agent_band: minimal
   agent_native: 0
   agent_raw: 6.9
   agent_ready: 0
   band: emerging
   best: 35.7
-  composite_avg: 16.0
+  composite_avg: 16.3
   composite_band: emerging
-  composite_raw: 12.8
+  composite_raw: 13.0
   developing: 0
   exemplar: 0
-  rating: 13.0
+  rating: 13.4
   scored: 6
   spread: 35.7
   strength: 0
@@ -34,7 +34,7 @@ layout: estate
 member_bands:
 - band: thin
   blurb: Limited public surface area
-  count: 1
+  count: 2
   items:
   - &id001
     acquired: null
@@ -49,12 +49,6 @@ member_bands:
     score_composite: 35.7
     slug: flipkart
     source: prose
-  label: Thin
-  open: false
-- band: emerging
-  blurb: Early or largely undocumented
-  count: 2
-  items:
   - &id002
     acquired: null
     agent_band: agent-aware
@@ -64,10 +58,16 @@ member_bands:
     immediate_parent: walmart
     name: PhonePe
     relationship: acquisition
-    score_band: emerging
-    score_composite: 26.1
+    score_band: thin
+    score_composite: 27.7
     slug: phonepe
     source: prose
+  label: Thin
+  open: false
+- band: emerging
+  blurb: Early or largely undocumented
+  count: 1
+  items:
   - &id003
     acquired: null
     agent_band: human-only

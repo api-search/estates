@@ -9,19 +9,19 @@ description: A connected fitness company offering stationary bikes, treadmills, 
   surfaces are internal and only reachable through the consumer apps. Reverse-engineered community libraries
   exist on GitHub but are unsupported by Peloton.
 estate_rating:
-  agent_avg: 6.6
+  agent_avg: 7.4
   agent_band: minimal
   agent_native: 0
   agent_raw: 0.0
   agent_ready: 0
   band: emerging
   best: 10.3
-  composite_avg: 14.3
+  composite_avg: 14.6
   composite_band: emerging
   composite_raw: 5.2
   developing: 0
   exemplar: 0
-  rating: 11.2
+  rating: 11.7
   scored: 3
   spread: 10.3
   strength: 0

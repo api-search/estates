@@ -7,21 +7,21 @@ description: Hewlett Packard Enterprise (HPE) is a global edge-to-cloud technolo
   3.0 REST APIs covering compute, storage, networking, data services, identity, and workspace management,
   all authenticated via OAuth 2.0 client credentials and bearer tokens through a unified global API gateway.
 estate_rating:
-  agent_avg: 10.3
+  agent_avg: 11.0
   agent_band: emerging
   agent_native: 0
-  agent_raw: 10.3
+  agent_raw: 10.8
   agent_ready: 3
   band: emerging
-  best: 60.3
-  composite_avg: 19.6
+  best: 62.4
+  composite_avg: 19.9
   composite_band: emerging
-  composite_raw: 19.5
+  composite_raw: 19.9
   developing: 1
   exemplar: 0
-  rating: 15.9
+  rating: 16.3
   scored: 16
-  spread: 60.3
+  spread: 62.4
   strength: 5
   strong: 2
   worst: 0.0
@@ -38,20 +38,20 @@ member_bands:
   - &id001
     acquired: null
     agent_band: agent-ready
-    agent_score: 31.5
+    agent_score: 34.2
     api_count: 1
     api_count_basis: published
     immediate_parent: juniper
     name: Mist
     relationship: product
     score_band: strong
-    score_composite: 60.3
+    score_composite: 62.4
     slug: mist
     source: parent-company-property
   - &id002
     acquired: null
     agent_band: agent-ready
-    agent_score: 35.4
+    agent_score: 38.1
     api_count: 6
     api_count_basis: published
     immediate_parent: hpe
@@ -70,14 +70,14 @@ member_bands:
   - &id003
     acquired: null
     agent_band: agent-ready
-    agent_score: 30.6
+    agent_score: 33.3
     api_count: 1
     api_count_basis: published
     immediate_parent: juniper
     name: Juniper Mist AI
     relationship: acquisition
     score_band: developing
-    score_composite: 45.8
+    score_composite: 47.5
     slug: mist-ai
     source: prose
   label: Developing
@@ -109,7 +109,7 @@ member_bands:
     name: SimpliVity
     relationship: product
     score_band: thin
-    score_composite: 31.2
+    score_composite: 32.7
     slug: simplivity
     source: declared
   - &id006
@@ -311,7 +311,7 @@ members:
 members_unrated: []
 name: Hewlett Packard Enterprise
 overview: 'Hewlett Packard Enterprise publishes its API surface across 17 provider profiles indexed on
-  the APIs.io network, of which 17 carry a rating. The rated members span 60.3 points, from 60.3 down
+  the APIs.io network, of which 17 carry a rating. The rated members span 62.4 points, from 62.4 down
   to 0.0.
 
 
@@ -328,11 +328,11 @@ subfamilies:
   members:
   - name: Mist
     score_band: strong
-    score_composite: 60.3
+    score_composite: 62.4
     slug: mist
   - name: Juniper Mist AI
     score_band: developing
-    score_composite: 45.8
+    score_composite: 47.5
     slug: mist-ai
   - name: 128 Technology
     score_band: thin

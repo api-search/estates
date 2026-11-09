@@ -6,19 +6,19 @@ description: Ivanti is an IT asset management and security platform providing un
   People & Devices, MDM, ITSM, and Zero-Trust Access, alongside Endpoint Manager APIs for patch and software
   distribution.
 estate_rating:
-  agent_avg: 7.6
+  agent_avg: 8.4
   agent_band: minimal
   agent_native: 0
   agent_raw: 2.6
   agent_ready: 0
   band: emerging
   best: 38.5
-  composite_avg: 18.4
+  composite_avg: 18.6
   composite_band: emerging
   composite_raw: 16.1
   developing: 0
   exemplar: 0
-  rating: 14.1
+  rating: 14.5
   scored: 3
   spread: 35.1
   strength: 0

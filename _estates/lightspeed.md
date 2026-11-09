@@ -7,19 +7,19 @@ description: Omnichannel commerce platform with REST APIs for retail and restaur
   payments, and loyalty programs across multiple product lines including Retail X-Series, Retail R-Series,
   Restaurant K-Series, and eCom.
 estate_rating:
-  agent_avg: 11.1
+  agent_avg: 11.9
   agent_band: emerging
   agent_native: 0
   agent_raw: 11.9
   agent_ready: 1
   band: emerging
   best: 25.3
-  composite_avg: 17.5
+  composite_avg: 17.8
   composite_band: emerging
   composite_raw: 13.9
   developing: 0
   exemplar: 0
-  rating: 14.9
+  rating: 15.4
   scored: 3
   spread: 21.3
   strength: 0

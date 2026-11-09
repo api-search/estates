@@ -7,19 +7,19 @@ description: Siemens is a global powerhouse in the fields of electrification, au
   infrastructure, and industry. With a focus on innovation and technology, Siemens is constantly pushing
   the boundaries to create a better future for society and the environment.
 estate_rating:
-  agent_avg: 15.6
+  agent_avg: 15.7
   agent_band: emerging
   agent_native: 0
-  agent_raw: 21.9
+  agent_raw: 20.5
   agent_ready: 2
   band: emerging
   best: 44.7
-  composite_avg: 23.8
+  composite_avg: 23.3
   composite_band: emerging
-  composite_raw: 28.9
+  composite_raw: 27.1
   developing: 2
   exemplar: 0
-  rating: 20.5
+  rating: 20.3
   scored: 4
   spread: 39.9
   strength: 2
@@ -70,14 +70,14 @@ member_bands:
   - &id003
     acquired: null
     agent_band: agent-aware
-    agent_score: 27.3
+    agent_score: 21.6
     api_count: 0
     api_count_basis: split
     immediate_parent: siemens
     name: Mentor Graphics
     relationship: product
     score_band: emerging
-    score_composite: 24.0
+    score_composite: 17.0
     slug: mentor-graphics
     source: declared
   label: Emerging

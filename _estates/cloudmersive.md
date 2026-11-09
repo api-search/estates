@@ -1,25 +1,30 @@
 ---
 api_total: 4
 category: Estates
-description: Cloudmersive provides a portfolio of utility APIs covering virus and malware scanning, document
-  conversion, OCR, image recognition, NLP, validation, security threat detection (spam, phishing, fraud,
-  DLP, CDR), speech, video, barcode, currency, and data integration. Each API is documented with a Swagger
-  2.0 / OpenAPI specification, has SDKs in multiple languages, and is consumable on api.cloudmersive.com
-  behind an API key (`Apikey` header).
+description: Cloudmersive, LLC (Pleasanton, California) sells a portfolio of stateless utility APIs —
+  virus and multi-threat scanning, content disarm and reconstruction (CDR), spam, phishing and fraud detection,
+  data loss prevention (DLP), document and data conversion (320 operations), Document AI, OCR, image recognition,
+  NLP (v1 and v2), speech, video, barcode, validation, currency and security threat detection — all served
+  from https://api.cloudmersive.com behind a single Apikey header, with one API key covering every API.
+  Every API publishes a Swagger 2.0 document through the api-console.cloudmersive.com Swagger UI (21 listed)
+  and stable URLs on api.cloudmersive.com; SDKs are published to npm, PyPI, NuGet, RubyGems, Packagist,
+  JitPack and GitHub (Apex, Go, C++), with Zapier, Power Automate, Logic Apps, Mendix, MuleSoft and Drupal
+  connectors. The free tier is 600 calls a month with no expiration; paid tiers run from $19.99 to $499.99
+  a month plus managed single-tenant instances and a self-hosted Private Cloud.
 estate_rating:
-  agent_avg: 6.6
+  agent_avg: 7.4
   agent_band: minimal
   agent_native: 0
   agent_raw: 0.0
   agent_ready: 0
   band: emerging
   best: 5.2
-  composite_avg: 14.3
+  composite_avg: 14.6
   composite_band: emerging
   composite_raw: 5.2
   developing: 0
   exemplar: 0
-  rating: 11.2
+  rating: 11.7
   scored: 3
   spread: 0.0
   strength: 0

@@ -1,5 +1,5 @@
 ---
-api_total: 207
+api_total: 186
 category: Estates
 description: Microsoft 365 is Microsoft's productivity and collaboration suite, including Word, Excel,
   PowerPoint, Outlook, Teams, OneDrive, SharePoint, and OneNote, along with identity, security, and device
@@ -7,23 +7,23 @@ description: Microsoft 365 is Microsoft's productivity and collaboration suite, 
   Microsoft Graph, a unified REST API that exposes users, mail, calendar, files, Teams messages, sites,
   devices, and more across the Microsoft cloud.
 estate_rating:
-  agent_avg: 20.3
+  agent_avg: 22.1
   agent_band: emerging
   agent_native: 0
-  agent_raw: 22.3
+  agent_raw: 24.1
   agent_ready: 11
   band: thin
-  best: 65.9
-  composite_avg: 39.1
-  composite_band: thin
-  composite_raw: 42.9
-  developing: 5
-  exemplar: 0
-  rating: 31.6
+  best: 70.6
+  composite_avg: 44.5
+  composite_band: developing
+  composite_raw: 49.4
+  developing: 8
+  exemplar: 5
+  rating: 35.5
   scored: 25
-  spread: 47.8
-  strength: 21
-  strong: 8
+  spread: 52.5
+  strength: 33
+  strong: 5
   worst: 18.1
 estate_root: microsoft
 estate_root_name: Microsoft
@@ -31,50 +31,82 @@ image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/microsoft-
 is_subfamily: true
 layout: estate
 member_bands:
-- band: strong
-  blurb: Solid coverage with minor gaps
-  count: 8
+- band: exemplar
+  blurb: Complete, well-documented, and agent-ready
+  count: 5
   items:
   - &id001
     acquired: null
     agent_band: agent-ready
-    agent_score: 48.6
+    agent_score: 49.5
     api_count: 1
     api_count_basis: published
     immediate_parent: microsoft-365
     name: Microsoft Outlook
     relationship: product
-    score_band: strong
-    score_composite: 65.9
+    score_band: exemplar
+    score_composite: 70.6
     slug: microsoft-outlook
     source: declared
   - &id002
     acquired: null
     agent_band: agent-ready
-    agent_score: 29.9
+    agent_score: 37.0
     api_count: 71
     api_count_basis: published
     immediate_parent: microsoft-365
     name: Microsoft Graph
     relationship: product
-    score_band: strong
-    score_composite: 62.6
+    score_band: exemplar
+    score_composite: 70.1
     slug: microsoft-graph
     source: declared
   - &id003
     acquired: null
     agent_band: agent-ready
-    agent_score: 33.8
+    agent_score: 40.9
     api_count: 1
     api_count_basis: published
     immediate_parent: microsoft-365
     name: Microsoft Office 365
     relationship: product
-    score_band: strong
-    score_composite: 61.8
+    score_band: exemplar
+    score_composite: 69.5
     slug: microsoft-office-365
     source: declared
   - &id004
+    acquired: null
+    agent_band: agent-ready
+    agent_score: 31.8
+    api_count: 10
+    api_count_basis: split
+    immediate_parent: microsoft-365
+    name: Microsoft Office
+    relationship: product
+    score_band: exemplar
+    score_composite: 69.3
+    slug: microsoft-office
+    source: declared
+  - &id005
+    acquired: null
+    agent_band: agent-ready
+    agent_score: 35.0
+    api_count: 1
+    api_count_basis: published
+    immediate_parent: microsoft-365
+    name: Microsoft Planner
+    relationship: product
+    score_band: exemplar
+    score_composite: 67.0
+    slug: microsoft-planner
+    source: declared
+  label: Exemplar
+  open: true
+- band: strong
+  blurb: Solid coverage with minor gaps
+  count: 5
+  items:
+  - &id006
     acquired: null
     agent_band: agent-ready
     agent_score: 40.8
@@ -84,107 +116,133 @@ member_bands:
     name: Microsoft Word
     relationship: product
     score_band: strong
-    score_composite: 61.8
+    score_composite: 65.7
     slug: microsoft-word
     source: declared
-  - &id005
+  - &id007
     acquired: null
     agent_band: agent-ready
-    agent_score: 31.3
-    api_count: 1
-    api_count_basis: published
-    immediate_parent: microsoft-365
-    name: Microsoft Planner
-    relationship: product
-    score_band: strong
-    score_composite: 59.3
-    slug: microsoft-planner
-    source: declared
-  - &id006
-    acquired: null
-    agent_band: agent-ready
-    agent_score: 30.5
+    agent_score: 31.4
     api_count: 6
     api_count_basis: published
     immediate_parent: microsoft-365
     name: Microsoft Exchange
     relationship: product
     score_band: strong
-    score_composite: 58.7
+    score_composite: 62.7
     slug: microsoft-exchange
-    source: declared
-  - &id007
-    acquired: null
-    agent_band: agent-ready
-    agent_score: 34.2
-    api_count: 11
-    api_count_basis: split
-    immediate_parent: microsoft-365
-    name: Microsoft Teams
-    relationship: product
-    score_band: strong
-    score_composite: 56.2
-    slug: microsoft-teams
     source: declared
   - &id008
     acquired: null
-    agent_band: agent-ready
-    agent_score: 31.8
-    api_count: 10
-    api_count_basis: split
-    immediate_parent: microsoft-365
-    name: Microsoft Office
-    relationship: product
-    score_band: strong
-    score_composite: 54.7
-    slug: microsoft-office
-    source: declared
-  label: Strong
-  open: true
-- band: developing
-  blurb: Usable, with meaningful gaps to close
-  count: 5
-  items:
-  - &id009
-    acquired: null
-    agent_band: agent-ready
-    agent_score: 30.2
-    api_count: 11
-    api_count_basis: split
-    immediate_parent: microsoft-365
-    name: Microsoft Excel
-    relationship: product
-    score_band: developing
-    score_composite: 51.9
-    slug: microsoft-excel
-    source: declared
-  - &id010
-    acquired: null
-    agent_band: agent-ready
-    agent_score: 34.3
-    api_count: 14
-    api_count_basis: split
-    immediate_parent: microsoft-365
-    name: Microsoft SharePoint
-    relationship: product
-    score_band: developing
-    score_composite: 51.4
-    slug: sharepoint
-    source: declared
-  - &id011
-    acquired: null
     agent_band: agent-aware
-    agent_score: 20.2
+    agent_score: 20.8
     api_count: 1
     api_count_basis: published
     immediate_parent: microsoft-365
     name: Microsoft Visio API
     relationship: product
-    score_band: developing
-    score_composite: 50.5
+    score_band: strong
+    score_composite: 61.8
     slug: visio
     source: declared
+  - &id009
+    acquired: null
+    agent_band: agent-ready
+    agent_score: 34.2
+    api_count: 12
+    api_count_basis: split
+    immediate_parent: microsoft-365
+    name: Microsoft Teams
+    relationship: product
+    score_band: strong
+    score_composite: 59.0
+    slug: microsoft-teams
+    source: declared
+  - &id010
+    acquired: null
+    agent_band: agent-ready
+    agent_score: 35.2
+    api_count: 14
+    api_count_basis: split
+    immediate_parent: microsoft-365
+    name: Microsoft SharePoint
+    relationship: product
+    score_band: strong
+    score_composite: 58.5
+    slug: sharepoint
+    source: declared
+  label: Strong
+  open: true
+- band: developing
+  blurb: Usable, with meaningful gaps to close
+  count: 8
+  items:
+  - &id011
+    acquired: null
+    agent_band: agent-ready
+    agent_score: 29.0
+    api_count: 1
+    api_count_basis: published
+    immediate_parent: microsoft-365
+    name: Microsoft Excel
+    relationship: product
+    score_band: developing
+    score_composite: 54.2
+    slug: microsoft-excel
+    source: declared
   - &id012
+    acquired: null
+    agent_band: agent-aware
+    agent_score: 26.5
+    api_count: 21
+    api_count_basis: split
+    immediate_parent: microsoft-365
+    name: Microsoft Project
+    relationship: product
+    score_band: developing
+    score_composite: 53.7
+    slug: microsoft-project
+    source: declared
+  - &id013
+    acquired: null
+    agent_band: agent-aware
+    agent_score: 26.4
+    api_count: 1
+    api_count_basis: published
+    immediate_parent: microsoft-365
+    name: Microsoft Yammer
+    relationship: product
+    score_band: developing
+    score_composite: 53.5
+    slug: microsoft-yammer
+    source: declared
+  - &id014
+    acquired: null
+    agent_band: agent-aware
+    agent_score: 25.9
+    api_count: 1
+    api_count_basis: published
+    immediate_parent: microsoft-365
+    name: Microsoft To Do
+    relationship: product
+    score_band: developing
+    score_composite: 52.8
+    slug: microsoft-to-do
+    source: declared
+  - &id015
+    acquired: null
+    agent_band: agent-aware
+    agent_score: 24.8
+    api_count: 1
+    api_count_basis: published
+    immediate_parent: microsoft-365
+    name: Microsoft Bookings
+    relationship: product
+    score_band: developing
+    score_composite: 50.6
+    slug: microsoft-bookings
+    source: declared
+  - &id016
     acquired: null
     agent_band: agent-ready
     agent_score: 29.0
@@ -194,29 +252,42 @@ member_bands:
     name: Microsoft 365 Copilot
     relationship: product
     score_band: developing
-    score_composite: 50.3
+    score_composite: 50.4
     slug: microsoft-365-copilot
     source: declared
-  - &id013
+  - &id017
     acquired: null
     agent_band: agent-aware
-    agent_score: 25.8
-    api_count: 21
-    api_count_basis: split
+    agent_score: 27.1
+    api_count: 1
+    api_count_basis: published
     immediate_parent: microsoft-365
-    name: Microsoft Project
+    name: Microsoft OneNote
     relationship: product
     score_band: developing
-    score_composite: 45.5
-    slug: microsoft-project
+    score_composite: 50.3
+    slug: microsoft-onenote
+    source: declared
+  - &id018
+    acquired: null
+    agent_band: agent-aware
+    agent_score: 25.2
+    api_count: 5
+    api_count_basis: split
+    immediate_parent: microsoft-365
+    name: Microsoft OneDrive
+    relationship: product
+    score_band: developing
+    score_composite: 48.3
+    slug: microsoft-onedrive
     source: declared
   label: Developing
   open: false
 - band: thin
   blurb: Limited public surface area
-  count: 6
+  count: 1
   items:
-  - &id014
+  - &id019
     acquired: null
     agent_band: agent-aware
     agent_score: 16.1
@@ -228,71 +299,6 @@ member_bands:
     score_band: thin
     score_composite: 37.3
     slug: microsoft-access
-    source: declared
-  - &id015
-    acquired: null
-    agent_band: agent-aware
-    agent_score: 19.6
-    api_count: 5
-    api_count_basis: split
-    immediate_parent: microsoft-365
-    name: Microsoft OneDrive
-    relationship: product
-    score_band: thin
-    score_composite: 37.1
-    slug: microsoft-onedrive
-    source: declared
-  - &id016
-    acquired: null
-    agent_band: agent-aware
-    agent_score: 19.6
-    api_count: 4
-    api_count_basis: split
-    immediate_parent: microsoft-365
-    name: Microsoft to Do
-    relationship: product
-    score_band: thin
-    score_composite: 37.0
-    slug: microsoft-to-do
-    source: declared
-  - &id017
-    acquired: null
-    agent_band: agent-aware
-    agent_score: 21.5
-    api_count: 4
-    api_count_basis: split
-    immediate_parent: microsoft-365
-    name: Microsoft OneNote
-    relationship: product
-    score_band: thin
-    score_composite: 36.9
-    slug: microsoft-onenote
-    source: declared
-  - &id018
-    acquired: null
-    agent_band: agent-aware
-    agent_score: 24.6
-    api_count: 1
-    api_count_basis: published
-    immediate_parent: microsoft-365
-    name: Microsoft Yammer
-    relationship: product
-    score_band: thin
-    score_composite: 33.4
-    slug: microsoft-yammer
-    source: declared
-  - &id019
-    acquired: null
-    agent_band: agent-aware
-    agent_score: 21.3
-    api_count: 7
-    api_count_basis: split
-    immediate_parent: microsoft-365
-    name: Microsoft Bookings
-    relationship: product
-    score_band: thin
-    score_composite: 33.0
-    slug: microsoft-bookings
     source: declared
   label: Thin
   open: false
@@ -315,6 +321,19 @@ member_bands:
     source: declared
   - &id021
     acquired: null
+    agent_band: agent-aware
+    agent_score: 5.4
+    api_count: 1
+    api_count_basis: split
+    immediate_parent: microsoft-365
+    name: Microsoft Whiteboard
+    relationship: product
+    score_band: emerging
+    score_composite: 23.8
+    slug: microsoft-whiteboard
+    source: declared
+  - &id022
+    acquired: null
     agent_band: human-only
     agent_score: 3.1
     api_count: 1
@@ -325,19 +344,6 @@ member_bands:
     score_band: emerging
     score_composite: 23.7
     slug: microsoft-loop
-    source: declared
-  - &id022
-    acquired: null
-    agent_band: human-only
-    agent_score: 3.1
-    api_count: 1
-    api_count_basis: split
-    immediate_parent: microsoft-365
-    name: Microsoft Whiteboard
-    relationship: product
-    score_band: emerging
-    score_composite: 21.8
-    slug: microsoft-whiteboard
     source: declared
   - &id023
     acquired: null
@@ -411,10 +417,10 @@ members:
 members_unrated: []
 name: Microsoft 365
 overview: 'Microsoft 365 publishes its API surface across 25 provider profiles indexed on the APIs.io
-  network, of which 25 carry a rating. The rated members span 47.8 points, from 65.9 down to 18.1.
+  network, of which 25 carry a rating. The rated members span 52.5 points, from 70.6 down to 18.1.
 
 
-  Its highest-rated surfaces are Microsoft Outlook, Microsoft Graph, Microsoft Office 365, Microsoft Word,
+  Its highest-rated surfaces are Microsoft Outlook, Microsoft Graph, Microsoft Office 365, Microsoft Office,
   Microsoft Planner.'
 parent_provider: microsoft-365
 permalink: /estates/microsoft-365/

@@ -8,19 +8,19 @@ description: 'RTX Corporation is a leading American aerospace and defense compan
   software including SPARQL triple stores, NLP frameworks, and TAK ecosystem plugins for government and
   military situational awareness platforms.'
 estate_rating:
-  agent_avg: 9.3
+  agent_avg: 9.9
   agent_band: minimal
   agent_native: 0
   agent_raw: 8.4
   agent_ready: 2
   band: emerging
   best: 35.7
-  composite_avg: 15.6
+  composite_avg: 15.5
   composite_band: emerging
-  composite_raw: 12.6
+  composite_raw: 12.2
   developing: 0
   exemplar: 0
-  rating: 13.1
+  rating: 13.3
   scored: 7
   spread: 32.7
   strength: 0
@@ -78,7 +78,7 @@ member_bands:
     name: Raytheon
     relationship: product
     score_band: minimal
-    score_composite: 9.9
+    score_composite: 7.1
     slug: raytheon
     source: declared
   - &id004

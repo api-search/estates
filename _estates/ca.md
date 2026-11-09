@@ -8,19 +8,19 @@ description: CA Technologies (originally Computer Associates) was a major enterp
   Rally / Agile Central, Clarity PPM, BlazeMeter, AutoSys workload automation, and mainframe management
   suites. The primary developer portal is developer.broadcom.com.
 estate_rating:
-  agent_avg: 6.9
+  agent_avg: 7.7
   agent_band: minimal
   agent_native: 0
   agent_raw: 0.8
   agent_ready: 0
   band: emerging
   best: 19.3
-  composite_avg: 15.1
+  composite_avg: 15.4
   composite_band: emerging
   composite_raw: 7.3
   developing: 0
   exemplar: 0
-  rating: 11.8
+  rating: 12.3
   scored: 3
   spread: 19.3
   strength: 0

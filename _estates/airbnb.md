@@ -7,19 +7,19 @@ description: Airbnb is the world's leading home-sharing and short-term rental ma
   — with APIs to manage listings, reservations, calendars, messaging, reviews, and webhook-based event
   notifications. Access is restricted to approved partners.
 estate_rating:
-  agent_avg: 6.2
+  agent_avg: 6.9
   agent_band: minimal
   agent_native: 0
   agent_raw: 0.6
   agent_ready: 0
   band: emerging
   best: 31.2
-  composite_avg: 14.4
+  composite_avg: 14.7
   composite_band: emerging
   composite_raw: 7.8
   developing: 0
   exemplar: 0
-  rating: 11.1
+  rating: 11.6
   scored: 4
   spread: 31.2
   strength: 0

@@ -6,21 +6,21 @@ description: Nvidia is a Fortune 500 company that provides developer APIs and in
   and inference, and graphics. The platform includes APIs for CUDA, TensorRT, Omniverse, and cloud GPU
   services.
 estate_rating:
-  agent_avg: 6.0
+  agent_avg: 6.5
   agent_band: minimal
   agent_native: 0
   agent_raw: 3.8
   agent_ready: 0
   band: minimal
-  best: 43.6
-  composite_avg: 11.8
+  best: 45.2
+  composite_avg: 12.1
   composite_band: emerging
-  composite_raw: 7.9
+  composite_raw: 8.1
   developing: 1
   exemplar: 0
-  rating: 9.5
+  rating: 9.9
   scored: 10
-  spread: 43.6
+  spread: 45.2
   strength: 1
   strong: 0
   worst: 0.0
@@ -44,7 +44,7 @@ member_bands:
     name: NVIDIA Run:ai
     relationship: acquisition
     score_band: developing
-    score_composite: 43.6
+    score_composite: 45.2
     slug: runai
     source: declared
   label: Developing
@@ -173,7 +173,7 @@ member_bands:
   label: Minimal
   open: false
 member_on_network: 10
-member_total: 11
+member_total: 10
 members:
 - *id001
 - *id002
@@ -185,16 +185,10 @@ members:
 - *id008
 - *id009
 - *id010
-members_unrated:
-- acquired: null
-  immediate_parent: nvidia
-  name: illumex
-  relationship: acquisition
-  slug: illumex-ai
-  source: prose
+members_unrated: []
 name: Nvidia
-overview: 'Nvidia publishes its API surface across 11 provider profiles indexed on the APIs.io network,
-  of which 10 carry a rating. The rated members span 43.6 points, from 43.6 down to 0.0.
+overview: 'Nvidia publishes its API surface across 10 provider profiles indexed on the APIs.io network,
+  of which 10 carry a rating. The rated members span 45.2 points, from 45.2 down to 0.0.
 
 
   Its highest-rated surfaces are NVIDIA Run:ai, Lepton AI, Cumulus Networks, Excelero Storage, Deci AI.'

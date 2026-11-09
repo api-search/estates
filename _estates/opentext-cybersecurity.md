@@ -14,24 +14,24 @@ description: OpenText Cybersecurity is the security business of OpenText, assemb
   CLI (fcli), a first-party MCP server inside that CLI, and a published set of Agent Skills for Claude
   Code, GitHub Copilot, Codex and Gemini CLI.
 estate_rating:
-  agent_avg: 11.7
+  agent_avg: 12.7
   agent_band: emerging
   agent_native: 0
-  agent_raw: 13.0
-  agent_ready: 0
+  agent_raw: 13.7
+  agent_ready: 1
   band: emerging
-  best: 57.4
-  composite_avg: 24.4
-  composite_band: emerging
-  composite_raw: 30.1
+  best: 56.3
+  composite_avg: 25.2
+  composite_band: thin
+  composite_raw: 31.4
   developing: 0
   exemplar: 0
-  rating: 19.3
+  rating: 20.2
   scored: 4
-  spread: 51.1
+  spread: 49.7
   strength: 2
   strong: 1
-  worst: 6.3
+  worst: 6.6
 estate_root: null
 estate_root_name: null
 image: https://cari01mstrop62eprod.dxcloud.episerver.net/globalassets/smb-media/images/banners/csot-homepage-hero-2.webp
@@ -52,7 +52,7 @@ member_bands:
     name: Fortify
     relationship: product
     score_band: strong
-    score_composite: 57.4
+    score_composite: 56.3
     slug: fortify
     source: declared
   label: Strong
@@ -63,15 +63,15 @@ member_bands:
   items:
   - &id002
     acquired: null
-    agent_band: agent-aware
-    agent_score: 27.4
+    agent_band: agent-ready
+    agent_score: 30.1
     api_count: 1
     api_count_basis: published
     immediate_parent: opentext-cybersecurity
     name: CloudAlly
     relationship: acquisition
     score_band: thin
-    score_composite: 30.7
+    score_composite: 36.8
     slug: cloudally
     source: declared
   label: Thin
@@ -109,7 +109,7 @@ member_bands:
     name: ArcSight
     relationship: acquisition
     score_band: minimal
-    score_composite: 6.3
+    score_composite: 6.6
     slug: arcsight
     source: declared
   label: Minimal
@@ -124,7 +124,7 @@ members:
 members_unrated: []
 name: OpenText Cybersecurity
 overview: 'OpenText Cybersecurity publishes its API surface across 4 provider profiles indexed on the
-  APIs.io network, of which 4 carry a rating. The rated members span 51.1 points, from 57.4 down to 6.3.
+  APIs.io network, of which 4 carry a rating. The rated members span 49.7 points, from 56.3 down to 6.6.
 
 
   Its highest-rated surfaces are Fortify, CloudAlly, Webroot, ArcSight.'

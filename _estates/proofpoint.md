@@ -11,21 +11,21 @@ description: 'Proofpoint is an enterprise cybersecurity company focused on human
   public HTML and every one of them is credential-gated at runtime; Proofpoint publishes no OpenAPI, AsyncAPI,
   GraphQL or MCP contract for any of them.'
 estate_rating:
-  agent_avg: 9.0
+  agent_avg: 9.7
   agent_band: minimal
   agent_native: 0
   agent_raw: 7.0
   agent_ready: 0
   band: emerging
-  best: 31.1
-  composite_avg: 16.4
+  best: 33.9
+  composite_avg: 16.9
   composite_band: emerging
-  composite_raw: 12.2
+  composite_raw: 12.9
   developing: 0
   exemplar: 0
-  rating: 13.4
+  rating: 14.0
   scored: 4
-  spread: 28.5
+  spread: 31.3
   strength: 0
   strong: 0
   worst: 2.6
@@ -49,7 +49,7 @@ member_bands:
     name: Tessian
     relationship: product
     score_band: thin
-    score_composite: 31.1
+    score_composite: 33.9
     slug: tessian
     source: prose
   label: Thin
@@ -115,7 +115,7 @@ members:
 members_unrated: []
 name: Proofpoint
 overview: 'Proofpoint publishes its API surface across 4 provider profiles indexed on the APIs.io network,
-  of which 4 carry a rating. The rated members span 28.5 points, from 31.1 down to 2.6.
+  of which 4 carry a rating. The rated members span 31.3 points, from 33.9 down to 2.6.
 
 
   Its highest-rated surfaces are Tessian, ObserveIT (Proofpoint), Normalyze, Illusive Networks.'

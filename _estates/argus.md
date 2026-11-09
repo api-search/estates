@@ -9,19 +9,19 @@ description: ARGUS is the industry-standard suite of commercial real estate soft
   at 200+ universities worldwide. The ARGUS API provides integration capabilities across cloud-enabled
   ARGUS solutions.
 estate_rating:
-  agent_avg: 11.6
+  agent_avg: 12.4
   agent_band: emerging
   agent_native: 0
   agent_raw: 13.3
   agent_ready: 0
   band: emerging
   best: 39.7
-  composite_avg: 21.6
+  composite_avg: 21.9
   composite_band: emerging
   composite_raw: 24.8
   developing: 1
   exemplar: 0
-  rating: 17.6
+  rating: 18.1
   scored: 3
   spread: 31.5
   strength: 1

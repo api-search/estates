@@ -3,21 +3,21 @@ api_total: 129
 category: Estates
 description: APIs for Qlik's analytics and data integration platform.
 estate_rating:
-  agent_avg: 16.1
+  agent_avg: 16.4
   agent_band: emerging
   agent_native: 0
-  agent_raw: 19.6
+  agent_raw: 19.2
   agent_ready: 3
   band: emerging
-  best: 71.0
-  composite_avg: 28.3
+  best: 74.2
+  composite_avg: 29.7
   composite_band: thin
-  composite_raw: 33.6
+  composite_raw: 35.6
   developing: 1
   exemplar: 1
-  rating: 23.4
+  rating: 24.4
   scored: 8
-  spread: 67.9
+  spread: 71.1
   strength: 6
   strong: 1
   worst: 3.1
@@ -34,14 +34,14 @@ member_bands:
   - &id001
     acquired: null
     agent_band: agent-ready
-    agent_score: 42.9
+    agent_score: 45.6
     api_count: 78
     api_count_basis: published
     immediate_parent: qlik
     name: Qlik Sense
     relationship: product
     score_band: exemplar
-    score_composite: 71.0
+    score_composite: 74.2
     slug: qliksense
     source: declared
   label: Exemplar
@@ -53,14 +53,14 @@ member_bands:
   - &id002
     acquired: null
     agent_band: agent-ready
-    agent_score: 51.1
+    agent_score: 45.7
     api_count: 16
     api_count_basis: published
     immediate_parent: qlik
     name: Talend
     relationship: product
     score_band: strong
-    score_composite: 57.2
+    score_composite: 59.9
     slug: talend
     source: parent-company-property
   label: Strong
@@ -79,7 +79,7 @@ member_bands:
     name: QlikView
     relationship: product
     score_band: developing
-    score_composite: 40.2
+    score_composite: 48.1
     slug: qlikview
     source: declared
   label: Developing
@@ -111,7 +111,7 @@ member_bands:
     name: Qlik Cloud
     relationship: product
     score_band: thin
-    score_composite: 30.3
+    score_composite: 31.9
     slug: qlik-cloud
     source: declared
   label: Thin
@@ -201,7 +201,7 @@ members:
 members_unrated: []
 name: Qlik
 overview: 'Qlik publishes its API surface across 9 provider profiles indexed on the APIs.io network, of
-  which 9 carry a rating. The rated members span 67.9 points, from 71.0 down to 3.1.
+  which 9 carry a rating. The rated members span 71.1 points, from 74.2 down to 3.1.
 
 
   Its highest-rated surfaces are Qlik Sense, Talend, QlikView, Qlik Sense Enterprise, Qlik Cloud.'

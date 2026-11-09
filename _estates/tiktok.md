@@ -6,24 +6,24 @@ description: TikTok is a short-form social video platform offering developers RE
   (advertising and campaign management), TikTok Shop API (seller product and order management), and the
   Data Portability API.
 estate_rating:
-  agent_avg: 14.2
+  agent_avg: 14.7
   agent_band: emerging
   agent_native: 0
-  agent_raw: 20.3
+  agent_raw: 19.3
   agent_ready: 1
   band: emerging
-  best: 55.8
-  composite_avg: 22.7
+  best: 57.4
+  composite_avg: 22.5
   composite_band: emerging
-  composite_raw: 27.5
+  composite_raw: 26.3
   developing: 0
   exemplar: 0
-  rating: 19.3
+  rating: 19.4
   scored: 3
-  spread: 42.7
+  spread: 49.0
   strength: 2
   strong: 1
-  worst: 13.1
+  worst: 8.4
 estate_root: null
 estate_root_name: null
 image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/tiktok.png
@@ -44,29 +44,16 @@ member_bands:
     name: TikTok Marketing API
     relationship: product
     score_band: strong
-    score_composite: 55.8
+    score_composite: 57.4
     slug: tiktok-ads
     source: declared
   label: Strong
   open: true
 - band: emerging
   blurb: Early or largely undocumented
-  count: 2
+  count: 1
   items:
   - &id002
-    acquired: null
-    agent_band: human-only
-    agent_score: 3.1
-    api_count: 0
-    api_count_basis: split
-    immediate_parent: tiktok
-    name: Pangle
-    relationship: acquisition
-    score_band: emerging
-    score_composite: 13.7
-    slug: pangle
-    source: prose
-  - &id003
     acquired: null
     agent_band: human-only
     agent_score: 0.0
@@ -81,6 +68,25 @@ member_bands:
     source: declared
   label: Emerging
   open: false
+- band: minimal
+  blurb: Almost no public developer surface
+  count: 1
+  items:
+  - &id003
+    acquired: null
+    agent_band: human-only
+    agent_score: 0.0
+    api_count: 0
+    api_count_basis: split
+    immediate_parent: tiktok
+    name: Pangle
+    relationship: acquisition
+    score_band: minimal
+    score_composite: 8.4
+    slug: pangle
+    source: prose
+  label: Minimal
+  open: false
 member_on_network: 3
 member_total: 3
 members:
@@ -90,10 +96,10 @@ members:
 members_unrated: []
 name: TikTok
 overview: 'TikTok publishes its API surface across 3 provider profiles indexed on the APIs.io network,
-  of which 3 carry a rating. The rated members span 42.7 points, from 55.8 down to 13.1.
+  of which 3 carry a rating. The rated members span 49.0 points, from 57.4 down to 8.4.
 
 
-  Its highest-rated surfaces are TikTok Marketing API, Pangle, TikTok Shop API.'
+  Its highest-rated surfaces are TikTok Marketing API, TikTok Shop API, Pangle.'
 parent_provider: tiktok
 permalink: /estates/tiktok/
 slug: tiktok

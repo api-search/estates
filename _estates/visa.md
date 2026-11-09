@@ -8,21 +8,21 @@ description: Visa is a global payment technology company that facilitates electr
   The Visa Developer platform provides APIs for money movement (Visa Direct), merchant intelligence, account
   validation, transaction controls, foreign exchange, digital wallets, tokenization, and more.
 estate_rating:
-  agent_avg: 12.4
+  agent_avg: 13.1
   agent_band: emerging
   agent_native: 0
   agent_raw: 14.6
   agent_ready: 1
   band: emerging
-  best: 63.8
-  composite_avg: 22.0
+  best: 62.9
+  composite_avg: 22.4
   composite_band: emerging
-  composite_raw: 24.8
+  composite_raw: 25.1
   developing: 0
   exemplar: 0
-  rating: 18.2
+  rating: 18.7
   scored: 4
-  spread: 61.9
+  spread: 61.0
   strength: 2
   strong: 1
   worst: 1.9
@@ -46,7 +46,7 @@ member_bands:
     name: Currencycloud
     relationship: product
     score_band: strong
-    score_composite: 63.8
+    score_composite: 62.9
     slug: currencycloud
     source: prose
   label: Strong
@@ -65,7 +65,7 @@ member_bands:
     name: Pismo
     relationship: acquisition
     score_band: thin
-    score_composite: 26.5
+    score_composite: 28.9
     slug: pismo
     source: prose
   label: Thin
@@ -112,7 +112,7 @@ members:
 members_unrated: []
 name: Visa
 overview: 'Visa publishes its API surface across 4 provider profiles indexed on the APIs.io network, of
-  which 4 carry a rating. The rated members span 61.9 points, from 63.8 down to 1.9.
+  which 4 carry a rating. The rated members span 61.0 points, from 62.9 down to 1.9.
 
 
   Its highest-rated surfaces are Currencycloud, Pismo, Featurespace, Payworks.'

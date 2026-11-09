@@ -11,23 +11,23 @@ description: 'Progress Software Corporation (NASDAQ: PRGS) is a Burlington, Mass
   a full Swagger 2.0 contract against the customer''s own installation — alongside SaaS surfaces such
   as the ShareFile OData API and Sitefinity''s headless OData services.'
 estate_rating:
-  agent_avg: 11.9
+  agent_avg: 12.7
   agent_band: emerging
   agent_native: 0
   agent_raw: 14.1
   agent_ready: 0
   band: emerging
-  best: 58.7
-  composite_avg: 25.3
+  best: 68.3
+  composite_avg: 26.7
   composite_band: thin
-  composite_raw: 34.5
+  composite_raw: 37.7
   developing: 0
-  exemplar: 0
-  rating: 19.9
+  exemplar: 1
+  rating: 21.1
   scored: 3
-  spread: 51.3
-  strength: 2
-  strong: 1
+  spread: 60.9
+  strength: 3
+  strong: 0
   worst: 7.4
 estate_root: null
 estate_root_name: null
@@ -35,8 +35,8 @@ image: https://www.progress.com/images/default-source/default-album/progress-alb
 is_subfamily: false
 layout: estate
 member_bands:
-- band: strong
-  blurb: Solid coverage with minor gaps
+- band: exemplar
+  blurb: Complete, well-documented, and agent-ready
   count: 1
   items:
   - &id001
@@ -48,11 +48,11 @@ member_bands:
     immediate_parent: progress-software
     name: Chef Software
     relationship: product
-    score_band: strong
-    score_composite: 58.7
+    score_band: exemplar
+    score_composite: 68.3
     slug: chef-software
     source: prose
-  label: Strong
+  label: Exemplar
   open: true
 - band: thin
   blurb: Limited public surface area
@@ -101,7 +101,7 @@ members:
 members_unrated: []
 name: Progress Software
 overview: 'Progress Software publishes its API surface across 3 provider profiles indexed on the APIs.io
-  network, of which 3 carry a rating. The rated members span 51.3 points, from 58.7 down to 7.4.
+  network, of which 3 carry a rating. The rated members span 60.9 points, from 68.3 down to 7.4.
 
 
   Its highest-rated surfaces are Chef Software, Sitefinity CMS, Kinvey.'

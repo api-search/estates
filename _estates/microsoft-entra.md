@@ -1,27 +1,30 @@
 ---
 api_total: 13
 category: Estates
-description: Microsoft Entra (formerly Azure Active Directory) provides identity and access management
-  services including authentication, authorization, and directory services.
+description: Microsoft Entra (formerly Azure Active Directory) is Microsoft's family of identity and network
+  access products, providing authentication, authorization, directory, identity governance, external identities,
+  verifiable credentials and secure access services. Its APIs are exposed mainly through Microsoft Graph,
+  the Microsoft identity platform (OAuth 2.0 / OpenID Connect) and a hosted MCP server for enterprise
+  data.
 estate_rating:
-  agent_avg: 20.2
+  agent_avg: 23.1
   agent_band: emerging
   agent_native: 0
-  agent_raw: 36.2
-  agent_ready: 2
+  agent_raw: 41.8
+  agent_ready: 3
   band: thin
-  best: 81.8
-  composite_avg: 34.4
-  composite_band: thin
-  composite_raw: 58.7
+  best: 89.0
+  composite_avg: 40.9
+  composite_band: developing
+  composite_raw: 75.5
   developing: 0
-  exemplar: 1
-  rating: 28.7
+  exemplar: 3
+  rating: 33.8
   scored: 3
-  spread: 49.2
-  strength: 5
-  strong: 1
-  worst: 32.6
+  spread: 20.8
+  strength: 9
+  strong: 0
+  worst: 68.2
 estate_root: microsoft
 estate_root_name: Microsoft
 image: https://www.microsoft.com/en-us/security/content/dam/microsoft/final/security/includes/microsoft-entra-logo.svg
@@ -30,61 +33,49 @@ layout: estate
 member_bands:
 - band: exemplar
   blurb: Complete, well-documented, and agent-ready
-  count: 1
+  count: 3
   items:
   - &id001
     acquired: null
     agent_band: agent-ready
-    agent_score: 55.1
+    agent_score: 57.9
     api_count: 9
     api_count_basis: published
     immediate_parent: microsoft-entra
     name: Microsoft Entra ID (formerly Azure AD)
     relationship: product
     score_band: exemplar
-    score_composite: 81.8
+    score_composite: 89.0
     slug: azure-ad
     source: declared
-  label: Exemplar
-  open: true
-- band: strong
-  blurb: Solid coverage with minor gaps
-  count: 1
-  items:
   - &id002
     acquired: null
     agent_band: agent-ready
-    agent_score: 28.9
-    api_count: 3
-    api_count_basis: published
-    immediate_parent: microsoft-entra
-    name: Microsoft Active Directory
-    relationship: product
-    score_band: strong
-    score_composite: 61.8
-    slug: active-directory
-    source: declared
-  label: Strong
-  open: true
-- band: thin
-  blurb: Limited public surface area
-  count: 1
-  items:
-  - &id003
-    acquired: null
-    agent_band: agent-aware
-    agent_score: 24.6
+    agent_score: 31.4
     api_count: 1
     api_count_basis: published
     immediate_parent: microsoft-entra
     name: Microsoft Intune
     relationship: product
-    score_band: thin
-    score_composite: 32.6
+    score_band: exemplar
+    score_composite: 69.4
     slug: microsoft-intune
     source: declared
-  label: Thin
-  open: false
+  - &id003
+    acquired: null
+    agent_band: agent-ready
+    agent_score: 36.0
+    api_count: 3
+    api_count_basis: published
+    immediate_parent: microsoft-entra
+    name: Microsoft Active Directory
+    relationship: product
+    score_band: exemplar
+    score_composite: 68.2
+    slug: active-directory
+    source: declared
+  label: Exemplar
+  open: true
 member_on_network: 3
 member_total: 3
 members:
@@ -94,11 +85,11 @@ members:
 members_unrated: []
 name: Microsoft Entra
 overview: 'Microsoft Entra publishes its API surface across 3 provider profiles indexed on the APIs.io
-  network, of which 3 carry a rating. The rated members span 49.2 points, from 81.8 down to 32.6.
+  network, of which 3 carry a rating. The rated members span 20.8 points, from 89.0 down to 68.2.
 
 
-  Its highest-rated surfaces are Microsoft Entra ID (formerly Azure AD), Microsoft Active Directory, Microsoft
-  Intune.'
+  Its highest-rated surfaces are Microsoft Entra ID (formerly Azure AD), Microsoft Intune, Microsoft Active
+  Directory.'
 parent_provider: microsoft-entra
 permalink: /estates/microsoft-entra/
 slug: microsoft-entra

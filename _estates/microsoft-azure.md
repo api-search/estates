@@ -1,26 +1,26 @@
 ---
-api_total: 222
+api_total: 216
 category: Estates
 description: Microsoft Azure is a cloud computing platform and infrastructure for building, deploying,
   and managing applications and services through Microsoft-managed data centers.
 estate_rating:
-  agent_avg: 22.1
+  agent_avg: 24.5
   agent_band: emerging
   agent_native: 0
-  agent_raw: 23.0
-  agent_ready: 11
-  band: thin
-  best: 75.4
-  composite_avg: 47.5
-  composite_band: developing
-  composite_raw: 49.5
-  developing: 33
-  exemplar: 9
-  rating: 37.3
+  agent_raw: 25.4
+  agent_ready: 19
+  band: developing
+  best: 80.3
+  composite_avg: 55.3
+  composite_band: strong
+  composite_raw: 57.8
+  developing: 18
+  exemplar: 20
+  rating: 43.0
   scored: 69
-  spread: 56.9
-  strength: 84
-  strong: 12
+  spread: 61.8
+  strength: 124
+  strong: 23
   worst: 18.5
 estate_root: microsoft
 estate_root_name: Microsoft
@@ -30,74 +30,22 @@ layout: estate
 member_bands:
 - band: exemplar
   blurb: Complete, well-documented, and agent-ready
-  count: 9
+  count: 20
   items:
   - &id001
     acquired: null
     agent_band: agent-ready
-    agent_score: 31.9
-    api_count: 11
-    api_count_basis: published
-    immediate_parent: microsoft-azure
-    name: Azure DevOps
-    relationship: product
-    score_band: exemplar
-    score_composite: 75.4
-    slug: microsoft-azure-devops
-    source: declared
-  - &id002
-    acquired: null
-    agent_band: agent-ready
-    agent_score: 35.9
-    api_count: 3
-    api_count_basis: published
-    immediate_parent: microsoft-azure
-    name: Power Query
-    relationship: product
-    score_band: exemplar
-    score_composite: 74.4
-    slug: power-query
-    source: declared
-  - &id003
-    acquired: null
-    agent_band: agent-ready
-    agent_score: 41.4
-    api_count: 1
-    api_count_basis: published
-    immediate_parent: microsoft-azure
-    name: Microsoft Azure Cache For Redis
-    relationship: product
-    score_band: exemplar
-    score_composite: 73.6
-    slug: microsoft-azure-cache-for-redis
-    source: declared
-  - &id004
-    acquired: null
-    agent_band: agent-aware
-    agent_score: 25.9
+    agent_score: 31.0
     api_count: 1
     api_count_basis: published
     immediate_parent: microsoft-azure
     name: Microsoft Azure API Management
     relationship: product
     score_band: exemplar
-    score_composite: 71.4
+    score_composite: 80.3
     slug: microsoft-azure-api-management
     source: declared
-  - &id005
-    acquired: null
-    agent_band: agent-ready
-    agent_score: 35.9
-    api_count: 1
-    api_count_basis: published
-    immediate_parent: microsoft-azure
-    name: Microsoft Azure Cdn
-    relationship: product
-    score_band: exemplar
-    score_composite: 71.3
-    slug: microsoft-azure-cdn
-    source: declared
-  - &id006
+  - &id002
     acquired: null
     agent_band: agent-ready
     agent_score: 35.5
@@ -107,23 +55,62 @@ member_bands:
     name: Azure Data Factory
     relationship: product
     score_band: exemplar
-    score_composite: 70.5
+    score_composite: 78.9
     slug: microsoft-azure-data-factory
     source: declared
-  - &id007
+  - &id003
     acquired: null
     agent_band: agent-ready
-    agent_score: 28.9
+    agent_score: 38.4
     api_count: 1
     api_count_basis: published
     immediate_parent: microsoft-azure
-    name: Azure Kubernetes Service
+    name: Microsoft Azure Cdn
     relationship: product
     score_band: exemplar
-    score_composite: 68.4
-    slug: microsoft-azure-kubernetes-service
+    score_composite: 76.9
+    slug: microsoft-azure-cdn
     source: declared
-  - &id008
+  - &id004
+    acquired: null
+    agent_band: agent-ready
+    agent_score: 31.9
+    api_count: 11
+    api_count_basis: published
+    immediate_parent: microsoft-azure
+    name: Azure DevOps
+    relationship: product
+    score_band: exemplar
+    score_composite: 76.8
+    slug: microsoft-azure-devops
+    source: declared
+  - &id005
+    acquired: null
+    agent_band: agent-ready
+    agent_score: 37.7
+    api_count: 3
+    api_count_basis: published
+    immediate_parent: microsoft-azure
+    name: Power Query
+    relationship: product
+    score_band: exemplar
+    score_composite: 76.2
+    slug: power-query
+    source: declared
+  - &id006
+    acquired: null
+    agent_band: agent-ready
+    agent_score: 37.1
+    api_count: 2
+    api_count_basis: published
+    immediate_parent: microsoft-azure
+    name: Microsoft Azure Health Data Services
+    relationship: product
+    score_band: exemplar
+    score_composite: 75.2
+    slug: azure-health
+    source: declared
+  - &id007
     acquired: null
     agent_band: agent-ready
     agent_score: 31.4
@@ -133,10 +120,114 @@ member_bands:
     name: Azure Cost Management
     relationship: product
     score_band: exemplar
-    score_composite: 67.5
+    score_composite: 73.7
     slug: microsoft-azure-cost-management
     source: declared
+  - &id008
+    acquired: null
+    agent_band: agent-ready
+    agent_score: 41.4
+    api_count: 1
+    api_count_basis: published
+    immediate_parent: microsoft-azure
+    name: Microsoft Azure Cache For Redis
+    relationship: product
+    score_band: exemplar
+    score_composite: 72.8
+    slug: microsoft-azure-cache-for-redis
+    source: declared
   - &id009
+    acquired: null
+    agent_band: agent-ready
+    agent_score: 28.9
+    api_count: 1
+    api_count_basis: published
+    immediate_parent: microsoft-azure
+    name: Azure Kubernetes Service
+    relationship: product
+    score_band: exemplar
+    score_composite: 72.6
+    slug: microsoft-azure-kubernetes-service
+    source: declared
+  - &id010
+    acquired: null
+    agent_band: agent-ready
+    agent_score: 43.4
+    api_count: 10
+    api_count_basis: published
+    immediate_parent: microsoft-azure
+    name: Microsoft Azure Communication Services
+    relationship: product
+    score_band: exemplar
+    score_composite: 71.2
+    slug: microsoft-azure-communication-services
+    source: declared
+  - &id011
+    acquired: null
+    agent_band: agent-aware
+    agent_score: 23.9
+    api_count: 8
+    api_count_basis: published
+    immediate_parent: microsoft-azure
+    name: Azure Stream Analytics
+    relationship: product
+    score_band: exemplar
+    score_composite: 71.0
+    slug: microsoft-azure-stream-analytics
+    source: declared
+  - &id012
+    acquired: null
+    agent_band: agent-aware
+    agent_score: 27.7
+    api_count: 2
+    api_count_basis: published
+    immediate_parent: microsoft-azure
+    name: Microsoft Azure Private Link
+    relationship: product
+    score_band: exemplar
+    score_composite: 68.8
+    slug: microsoft-azure-private-link
+    source: declared
+  - &id013
+    acquired: null
+    agent_band: agent-ready
+    agent_score: 40.9
+    api_count: 3
+    api_count_basis: published
+    immediate_parent: microsoft-azure
+    name: Azure Blob Storage
+    relationship: product
+    score_band: exemplar
+    score_composite: 68.5
+    slug: microsoft-azure-blob-storage
+    source: declared
+  - &id014
+    acquired: null
+    agent_band: agent-aware
+    agent_score: 28.0
+    api_count: 1
+    api_count_basis: published
+    immediate_parent: microsoft-azure
+    name: Microsoft Azure Functions
+    relationship: product
+    score_band: exemplar
+    score_composite: 68.5
+    slug: microsoft-azure-functions
+    source: declared
+  - &id015
+    acquired: null
+    agent_band: agent-aware
+    agent_score: 27.8
+    api_count: 1
+    api_count_basis: published
+    immediate_parent: microsoft-azure
+    name: Azure Automation
+    relationship: product
+    score_band: exemplar
+    score_composite: 68.1
+    slug: microsoft-azure-automation
+    source: declared
+  - &id016
     acquired: null
     agent_band: agent-aware
     agent_score: 25.6
@@ -146,42 +237,10 @@ member_bands:
     name: Azure Service Bus
     relationship: product
     score_band: exemplar
-    score_composite: 66.6
+    score_composite: 68.0
     slug: azure-service-bus
     source: declared
-  label: Exemplar
-  open: true
-- band: strong
-  blurb: Solid coverage with minor gaps
-  count: 12
-  items:
-  - &id010
-    acquired: null
-    agent_band: agent-aware
-    agent_score: 28.0
-    api_count: 1
-    api_count_basis: published
-    immediate_parent: microsoft-azure
-    name: Microsoft Azure Functions
-    relationship: product
-    score_band: strong
-    score_composite: 64.2
-    slug: microsoft-azure-functions
-    source: declared
-  - &id011
-    acquired: null
-    agent_band: agent-aware
-    agent_score: 27.7
-    api_count: 2
-    api_count_basis: published
-    immediate_parent: microsoft-azure
-    name: Microsoft Azure Private Link
-    relationship: product
-    score_band: strong
-    score_composite: 62.8
-    slug: microsoft-azure-private-link
-    source: declared
-  - &id012
+  - &id017
     acquired: null
     agent_band: agent-ready
     agent_score: 34.9
@@ -190,63 +249,95 @@ member_bands:
     immediate_parent: microsoft-azure
     name: Microsoft Azure Batch
     relationship: product
-    score_band: strong
-    score_composite: 62.2
+    score_band: exemplar
+    score_composite: 67.9
     slug: microsoft-azure-batch
     source: declared
-  - &id013
-    acquired: null
-    agent_band: agent-aware
-    agent_score: 24.6
-    api_count: 1
-    api_count_basis: published
-    immediate_parent: microsoft-azure
-    name: Azure Container Apps
-    relationship: product
-    score_band: strong
-    score_composite: 61.2
-    slug: azure-container-apps
-    source: declared
-  - &id014
-    acquired: null
-    agent_band: agent-aware
-    agent_score: 24.6
-    api_count: 2
-    api_count_basis: published
-    immediate_parent: microsoft-azure
-    name: Azure Networking Services
-    relationship: product
-    score_band: strong
-    score_composite: 61.1
-    slug: azure-networking-services
-    source: declared
-  - &id015
+  - &id018
     acquired: null
     agent_band: agent-ready
-    agent_score: 32.0
+    agent_score: 35.4
     api_count: 5
     api_count_basis: split
     immediate_parent: microsoft-azure
     name: Azure Log Analytics
     relationship: product
-    score_band: strong
-    score_composite: 58.9
+    score_band: exemplar
+    score_composite: 67.6
     slug: azure-log-analytics
     source: declared
-  - &id016
+  - &id019
     acquired: null
-    agent_band: agent-ready
-    agent_score: 30.6
+    agent_band: agent-aware
+    agent_score: 26.2
     api_count: 2
     api_count_basis: published
     immediate_parent: microsoft-azure
-    name: Azure Event Hubs
+    name: Azure SignalR Service
+    relationship: product
+    score_band: exemplar
+    score_composite: 67.6
+    slug: microsoft-azure-signalr
+    source: declared
+  - &id020
+    acquired: null
+    agent_band: agent-aware
+    agent_score: 24.1
+    api_count: 3
+    api_count_basis: published
+    immediate_parent: microsoft-azure
+    name: Azure Web PubSub
+    relationship: product
+    score_band: exemplar
+    score_composite: 66.6
+    slug: microsoft-azure-web-pubsub
+    source: declared
+  label: Exemplar
+  open: true
+- band: strong
+  blurb: Solid coverage with minor gaps
+  count: 23
+  items:
+  - &id021
+    acquired: null
+    agent_band: agent-aware
+    agent_score: 18.6
+    api_count: 4
+    api_count_basis: published
+    immediate_parent: microsoft-azure
+    name: Azure Service Fabric
     relationship: product
     score_band: strong
-    score_composite: 58.4
-    slug: microsoft-azure-event-hubs
+    score_composite: 65.9
+    slug: microsoft-azure-service-fabric
     source: declared
-  - &id017
+  - &id022
+    acquired: null
+    agent_band: agent-aware
+    agent_score: 24.3
+    api_count: 3
+    api_count_basis: published
+    immediate_parent: microsoft-azure
+    name: Azure Files
+    relationship: product
+    score_band: strong
+    score_composite: 65.7
+    slug: azure-file-storage
+    source: declared
+  - &id023
+    acquired: null
+    agent_band: agent-ready
+    agent_score: 29.1
+    api_count: 2
+    api_count_basis: published
+    immediate_parent: microsoft-azure
+    name: Azure Pipelines
+    relationship: product
+    score_band: strong
+    score_composite: 65.6
+    slug: microsoft-azure-pipelines
+    source: declared
+  - &id024
     acquired: null
     agent_band: agent-aware
     agent_score: 27.1
@@ -256,49 +347,49 @@ member_bands:
     name: Azure Monitor
     relationship: product
     score_band: strong
-    score_composite: 58.2
+    score_composite: 64.8
     slug: microsoft-azure-monitor
     source: declared
-  - &id018
+  - &id025
     acquired: null
     agent_band: agent-aware
-    agent_score: 21.3
-    api_count: 30
+    agent_score: 26.2
+    api_count: 1
     api_count_basis: published
     immediate_parent: microsoft-azure
-    name: Azure Synapse Analytics
+    name: Azure Site Recovery
     relationship: product
     score_band: strong
-    score_composite: 58.2
-    slug: microsoft-azure-synapse-analytics
+    score_composite: 64.8
+    slug: microsoft-azure-site-recovery
     source: declared
-  - &id019
+  - &id026
     acquired: null
     agent_band: agent-ready
-    agent_score: 33.5
-    api_count: 1
+    agent_score: 30.6
+    api_count: 2
     api_count_basis: published
     immediate_parent: microsoft-azure
-    name: Azure Databricks
+    name: Azure Event Hubs
     relationship: product
     score_band: strong
-    score_composite: 57.9
-    slug: microsoft-azure-databricks
+    score_composite: 64.7
+    slug: microsoft-azure-event-hubs
     source: declared
-  - &id020
+  - &id027
     acquired: null
-    agent_band: agent-aware
-    agent_score: 26.9
+    agent_band: agent-ready
+    agent_score: 29.9
     api_count: 1
     api_count_basis: published
     immediate_parent: microsoft-azure
-    name: Azure Blob Storage
+    name: Microsoft Azure Advisor
     relationship: product
     score_band: strong
-    score_composite: 56.9
-    slug: microsoft-azure-blob-storage
+    score_composite: 64.7
+    slug: microsoft-azure-advisor
     source: declared
-  - &id021
+  - &id028
     acquired: null
     agent_band: agent-aware
     agent_score: 25.5
@@ -308,42 +399,263 @@ member_bands:
     name: Azure Repos
     relationship: product
     score_band: strong
-    score_composite: 56.6
+    score_composite: 64.5
     slug: microsoft-azure-repo
+    source: declared
+  - &id029
+    acquired: null
+    agent_band: agent-ready
+    agent_score: 29.0
+    api_count: 1
+    api_count_basis: published
+    immediate_parent: microsoft-azure
+    name: Microsoft Azure App Service
+    relationship: product
+    score_band: strong
+    score_composite: 64.3
+    slug: microsoft-azure-app-service
+    source: declared
+  - &id030
+    acquired: null
+    agent_band: agent-aware
+    agent_score: 28.2
+    api_count: 6
+    api_count_basis: published
+    immediate_parent: microsoft-azure
+    name: Azure SQL Database
+    relationship: product
+    score_band: strong
+    score_composite: 63.9
+    slug: microsoft-azure-sql-database
+    source: declared
+  - &id031
+    acquired: null
+    agent_band: agent-ready
+    agent_score: 33.5
+    api_count: 1
+    api_count_basis: published
+    immediate_parent: microsoft-azure
+    name: Azure Databricks
+    relationship: product
+    score_band: strong
+    score_composite: 63.6
+    slug: microsoft-azure-databricks
+    source: declared
+  - &id032
+    acquired: null
+    agent_band: agent-ready
+    agent_score: 30.0
+    api_count: 4
+    api_count_basis: published
+    immediate_parent: microsoft-azure
+    name: Microsoft Azure Integration Services
+    relationship: product
+    score_band: strong
+    score_composite: 63.3
+    slug: microsoft-azure-integration-services
+    source: declared
+  - &id033
+    acquired: null
+    agent_band: agent-aware
+    agent_score: 24.6
+    api_count: 2
+    api_count_basis: published
+    immediate_parent: microsoft-azure
+    name: Azure Networking Services
+    relationship: product
+    score_band: strong
+    score_composite: 61.9
+    slug: azure-networking-services
+    source: declared
+  - &id034
+    acquired: null
+    agent_band: agent-aware
+    agent_score: 24.3
+    api_count: 7
+    api_count_basis: published
+    immediate_parent: microsoft-azure
+    name: Azure Policy
+    relationship: product
+    score_band: strong
+    score_composite: 61.1
+    slug: microsoft-azure-policy
+    source: declared
+  - &id035
+    acquired: null
+    agent_band: agent-aware
+    agent_score: 20.3
+    api_count: 2
+    api_count_basis: split
+    immediate_parent: microsoft-azure
+    name: Azure Bastion
+    relationship: product
+    score_band: strong
+    score_composite: 59.8
+    slug: microsoft-azure-bastion
+    source: declared
+  - &id036
+    acquired: null
+    agent_band: agent-aware
+    agent_score: 24.6
+    api_count: 1
+    api_count_basis: published
+    immediate_parent: microsoft-azure
+    name: Azure Container Apps
+    relationship: product
+    score_band: strong
+    score_composite: 59.8
+    slug: azure-container-apps
+    source: declared
+  - &id037
+    acquired: null
+    agent_band: agent-aware
+    agent_score: 21.3
+    api_count: 30
+    api_count_basis: published
+    immediate_parent: microsoft-azure
+    name: Azure Synapse Analytics
+    relationship: product
+    score_band: strong
+    score_composite: 59.8
+    slug: microsoft-azure-synapse-analytics
+    source: declared
+  - &id038
+    acquired: null
+    agent_band: agent-aware
+    agent_score: 24.3
+    api_count: 1
+    api_count_basis: published
+    immediate_parent: microsoft-azure
+    name: Azure Queue Storage
+    relationship: product
+    score_band: strong
+    score_composite: 58.3
+    slug: microsoft-azure-queue-storage
+    source: declared
+  - &id039
+    acquired: null
+    agent_band: agent-aware
+    agent_score: 19.6
+    api_count: 9
+    api_count_basis: split
+    immediate_parent: microsoft-azure
+    name: Azure Migrate
+    relationship: product
+    score_band: strong
+    score_composite: 58.2
+    slug: microsoft-azure-migrate
+    source: declared
+  - &id040
+    acquired: null
+    agent_band: agent-aware
+    agent_score: 22.7
+    api_count: 1
+    api_count_basis: published
+    immediate_parent: microsoft-azure
+    name: Azure Traffic Manager
+    relationship: product
+    score_band: strong
+    score_composite: 56.6
+    slug: microsoft-azure-traffic-manager
+    source: declared
+  - &id041
+    acquired: null
+    agent_band: agent-aware
+    agent_score: 24.6
+    api_count: 2
+    api_count_basis: published
+    immediate_parent: microsoft-azure
+    name: Azure ExpressRoute
+    relationship: product
+    score_band: strong
+    score_composite: 56.3
+    slug: microsoft-azure-express-route
+    source: declared
+  - &id042
+    acquired: null
+    agent_band: agent-aware
+    agent_score: 19.6
+    api_count: 1
+    api_count_basis: published
+    immediate_parent: microsoft-azure
+    name: Azure Container Registry
+    relationship: product
+    score_band: strong
+    score_composite: 56.1
+    slug: azure-container-registry
+    source: declared
+  - &id043
+    acquired: null
+    agent_band: agent-aware
+    agent_score: 19.6
+    api_count: 2
+    api_count_basis: split
+    immediate_parent: microsoft-azure
+    name: Azure Machine Learning
+    relationship: product
+    score_band: strong
+    score_composite: 54.5
+    slug: microsoft-azure-machine-learning
     source: declared
   label: Strong
   open: true
 - band: developing
   blurb: Usable, with meaningful gaps to close
-  count: 33
+  count: 18
   items:
-  - &id022
+  - &id044
     acquired: null
     agent_band: agent-aware
-    agent_score: 19.6
-    api_count: 6
+    agent_score: 22.7
+    api_count: 11
     api_count_basis: split
+    immediate_parent: microsoft-azure
+    name: Azure Maps
+    relationship: product
+    score_band: developing
+    score_composite: 54.1
+    slug: microsoft-azure-maps
+    source: declared
+  - &id045
+    acquired: null
+    agent_band: agent-aware
+    agent_score: 21.3
+    api_count: 1
+    api_count_basis: published
     immediate_parent: microsoft-azure
     name: Azure Key Vault
     relationship: product
     score_band: developing
-    score_composite: 54.2
+    score_composite: 53.3
     slug: microsoft-azure-key-vault
     source: declared
-  - &id023
+  - &id046
     acquired: null
     agent_band: agent-aware
-    agent_score: 26.3
+    agent_score: 19.6
     api_count: 2
-    api_count_basis: published
+    api_count_basis: split
     immediate_parent: microsoft-azure
-    name: Microsoft Azure Health Data Services
+    name: Azure Load Balancer
     relationship: product
     score_band: developing
-    score_composite: 54.0
-    slug: azure-health
+    score_composite: 53.3
+    slug: microsoft-azure-load-balancer
     source: declared
-  - &id024
+  - &id047
+    acquired: null
+    agent_band: agent-aware
+    agent_score: 19.6
+    api_count: 3
+    api_count_basis: split
+    immediate_parent: microsoft-azure
+    name: Azure AI Search
+    relationship: product
+    score_band: developing
+    score_composite: 52.4
+    slug: microsoft-azure-search
+    source: declared
+  - &id048
     acquired: null
     agent_band: agent-aware
     agent_score: 20.0
@@ -353,23 +665,23 @@ member_bands:
     name: Azure Container Instances
     relationship: product
     score_band: developing
-    score_composite: 53.2
+    score_composite: 52.4
     slug: azure-container-instances
     source: declared
-  - &id025
+  - &id049
     acquired: null
     agent_band: agent-aware
-    agent_score: 21.0
-    api_count: 9
-    api_count_basis: split
+    agent_score: 28.1
+    api_count: 1
+    api_count_basis: published
     immediate_parent: microsoft-azure
-    name: Azure Traffic Manager
+    name: Azure DevTest Labs
     relationship: product
     score_band: developing
-    score_composite: 52.8
-    slug: microsoft-azure-traffic-manager
+    score_composite: 52.0
+    slug: azure-test-labs
     source: declared
-  - &id026
+  - &id050
     acquired: null
     agent_band: agent-aware
     agent_score: 19.6
@@ -382,59 +694,20 @@ member_bands:
     score_composite: 51.9
     slug: microsoft-azure-mysql
     source: declared
-  - &id027
+  - &id051
     acquired: null
     agent_band: agent-aware
-    agent_score: 19.6
-    api_count: 9
-    api_count_basis: split
-    immediate_parent: microsoft-azure
-    name: Azure Migrate
-    relationship: product
-    score_band: developing
-    score_composite: 51.9
-    slug: microsoft-azure-migrate
-    source: declared
-  - &id028
-    acquired: null
-    agent_band: agent-aware
-    agent_score: 19.6
+    agent_score: 21.5
     api_count: 1
     api_count_basis: published
-    immediate_parent: microsoft-azure
-    name: Azure Container Registry
-    relationship: product
-    score_band: developing
-    score_composite: 50.7
-    slug: azure-container-registry
-    source: declared
-  - &id029
-    acquired: null
-    agent_band: agent-aware
-    agent_score: 22.7
-    api_count: 11
-    api_count_basis: split
-    immediate_parent: microsoft-azure
-    name: Azure Maps
-    relationship: product
-    score_band: developing
-    score_composite: 49.9
-    slug: microsoft-azure-maps
-    source: declared
-  - &id030
-    acquired: null
-    agent_band: agent-aware
-    agent_score: 19.8
-    api_count: 10
-    api_count_basis: split
     immediate_parent: microsoft-azure
     name: Azure Virtual Machines
     relationship: product
     score_band: developing
-    score_composite: 49.9
+    score_composite: 51.8
     slug: microsoft-azure-virtual-machines
     source: declared
-  - &id031
+  - &id052
     acquired: null
     agent_band: agent-aware
     agent_score: 26.3
@@ -444,49 +717,10 @@ member_bands:
     name: Azure Logic Apps
     relationship: product
     score_band: developing
-    score_composite: 49.7
+    score_composite: 49.4
     slug: azure-logic-apps
     source: declared
-  - &id032
-    acquired: null
-    agent_band: agent-aware
-    agent_score: 22.5
-    api_count: 1
-    api_count_basis: published
-    immediate_parent: microsoft-azure
-    name: Azure Web PubSub
-    relationship: product
-    score_band: developing
-    score_composite: 49.1
-    slug: microsoft-azure-web-pubsub
-    source: declared
-  - &id033
-    acquired: null
-    agent_band: agent-aware
-    agent_score: 19.6
-    api_count: 2
-    api_count_basis: split
-    immediate_parent: microsoft-azure
-    name: Azure SignalR Service
-    relationship: product
-    score_band: developing
-    score_composite: 48.5
-    slug: microsoft-azure-signalr
-    source: declared
-  - &id034
-    acquired: null
-    agent_band: agent-aware
-    agent_score: 19.6
-    api_count: 2
-    api_count_basis: published
-    immediate_parent: microsoft-azure
-    name: Azure Pipelines
-    relationship: product
-    score_band: developing
-    score_composite: 48.4
-    slug: microsoft-azure-pipelines
-    source: declared
-  - &id035
+  - &id053
     acquired: null
     agent_band: agent-aware
     agent_score: 26.3
@@ -496,62 +730,23 @@ member_bands:
     name: Azure Storage Accounts
     relationship: product
     score_band: developing
-    score_composite: 48.0
+    score_composite: 48.3
     slug: azure-storage-accounts
     source: declared
-  - &id036
+  - &id054
     acquired: null
     agent_band: agent-aware
-    agent_score: 19.6
-    api_count: 6
-    api_count_basis: split
-    immediate_parent: microsoft-azure
-    name: Microsoft Azure Integration Services
-    relationship: product
-    score_band: developing
-    score_composite: 47.8
-    slug: microsoft-azure-integration-services
-    source: declared
-  - &id037
-    acquired: null
-    agent_band: agent-aware
-    agent_score: 24.6
+    agent_score: 19.0
     api_count: 1
     api_count_basis: published
     immediate_parent: microsoft-azure
-    name: Azure DevTest Labs
+    name: Azure Event Grid
     relationship: product
     score_band: developing
-    score_composite: 47.2
-    slug: azure-test-labs
+    score_composite: 47.6
+    slug: azure-event-grid
     source: declared
-  - &id038
-    acquired: null
-    agent_band: agent-aware
-    agent_score: 19.6
-    api_count: 2
-    api_count_basis: split
-    immediate_parent: microsoft-azure
-    name: Azure Load Balancer
-    relationship: product
-    score_band: developing
-    score_composite: 46.9
-    slug: microsoft-azure-load-balancer
-    source: declared
-  - &id039
-    acquired: null
-    agent_band: agent-aware
-    agent_score: 19.6
-    api_count: 2
-    api_count_basis: split
-    immediate_parent: microsoft-azure
-    name: Azure Machine Learning
-    relationship: product
-    score_band: developing
-    score_composite: 46.6
-    slug: microsoft-azure-machine-learning
-    source: declared
-  - &id040
+  - &id055
     acquired: null
     agent_band: agent-aware
     agent_score: 28.2
@@ -564,20 +759,7 @@ member_bands:
     score_composite: 46.1
     slug: azure-function-apps
     source: declared
-  - &id041
-    acquired: null
-    agent_band: agent-aware
-    agent_score: 19.6
-    api_count: 3
-    api_count_basis: split
-    immediate_parent: microsoft-azure
-    name: Azure AI Search
-    relationship: product
-    score_band: developing
-    score_composite: 46.0
-    slug: microsoft-azure-search
-    source: declared
-  - &id042
+  - &id056
     acquired: null
     agent_band: agent-aware
     agent_score: 23.7
@@ -587,49 +769,10 @@ member_bands:
     name: Microsoft Azure AI Foundry
     relationship: product
     score_band: developing
-    score_composite: 44.3
+    score_composite: 45.7
     slug: azure-ai-foundry
     source: declared
-  - &id043
-    acquired: null
-    agent_band: agent-aware
-    agent_score: 19.6
-    api_count: 2
-    api_count_basis: split
-    immediate_parent: microsoft-azure
-    name: Azure Database for PostgreSQL
-    relationship: product
-    score_band: developing
-    score_composite: 44.1
-    slug: microsoft-azure-postgresql
-    source: declared
-  - &id044
-    acquired: null
-    agent_band: agent-aware
-    agent_score: 19.6
-    api_count: 2
-    api_count_basis: split
-    immediate_parent: microsoft-azure
-    name: Microsoft Azure Advisor
-    relationship: product
-    score_band: developing
-    score_composite: 44.0
-    slug: microsoft-azure-advisor
-    source: declared
-  - &id045
-    acquired: null
-    agent_band: agent-aware
-    agent_score: 19.6
-    api_count: 2
-    api_count_basis: split
-    immediate_parent: microsoft-azure
-    name: Microsoft Azure App Service
-    relationship: product
-    score_band: developing
-    score_composite: 44.0
-    slug: microsoft-azure-app-service
-    source: declared
-  - &id046
+  - &id057
     acquired: null
     agent_band: agent-aware
     agent_score: 23.4
@@ -639,157 +782,8 @@ member_bands:
     name: Azure OpenAI Service
     relationship: product
     score_band: developing
-    score_composite: 43.0
+    score_composite: 44.6
     slug: microsoft-azure-openai
-    source: declared
-  - &id047
-    acquired: null
-    agent_band: agent-aware
-    agent_score: 19.6
-    api_count: 1
-    api_count_basis: split
-    immediate_parent: microsoft-azure
-    name: Azure Queue Storage
-    relationship: product
-    score_band: developing
-    score_composite: 42.8
-    slug: microsoft-azure-queue-storage
-    source: declared
-  - &id048
-    acquired: null
-    agent_band: agent-aware
-    agent_score: 19.6
-    api_count: 2
-    api_count_basis: split
-    immediate_parent: microsoft-azure
-    name: Azure Service Fabric
-    relationship: product
-    score_band: developing
-    score_composite: 42.7
-    slug: microsoft-azure-service-fabric
-    source: declared
-  - &id049
-    acquired: null
-    agent_band: agent-aware
-    agent_score: 19.0
-    api_count: 1
-    api_count_basis: published
-    immediate_parent: microsoft-azure
-    name: Azure Event Grid
-    relationship: product
-    score_band: developing
-    score_composite: 41.8
-    slug: azure-event-grid
-    source: declared
-  - &id050
-    acquired: null
-    agent_band: agent-aware
-    agent_score: 19.6
-    api_count: 6
-    api_count_basis: split
-    immediate_parent: microsoft-azure
-    name: Azure Stream Analytics
-    relationship: product
-    score_band: developing
-    score_composite: 41.4
-    slug: microsoft-azure-stream-analytics
-    source: declared
-  - &id051
-    acquired: null
-    agent_band: agent-aware
-    agent_score: 19.6
-    api_count: 5
-    api_count_basis: split
-    immediate_parent: microsoft-azure
-    name: Azure SQL Database
-    relationship: product
-    score_band: developing
-    score_composite: 41.0
-    slug: microsoft-azure-sql-database
-    source: declared
-  - &id052
-    acquired: null
-    agent_band: agent-aware
-    agent_score: 19.6
-    api_count: 2
-    api_count_basis: split
-    immediate_parent: microsoft-azure
-    name: Azure Policy
-    relationship: product
-    score_band: developing
-    score_composite: 40.8
-    slug: microsoft-azure-policy
-    source: declared
-  - &id053
-    acquired: null
-    agent_band: agent-aware
-    agent_score: 19.6
-    api_count: 3
-    api_count_basis: split
-    immediate_parent: microsoft-azure
-    name: Azure Site Recovery
-    relationship: product
-    score_band: developing
-    score_composite: 39.7
-    slug: microsoft-azure-site-recovery
-    source: declared
-  - &id054
-    acquired: null
-    agent_band: agent-aware
-    agent_score: 19.0
-    api_count: 1
-    api_count_basis: published
-    immediate_parent: microsoft-azure
-    name: Azure Files
-    relationship: product
-    score_band: developing
-    score_composite: 39.4
-    slug: azure-file-storage
-    source: declared
-  label: Developing
-  open: false
-- band: thin
-  blurb: Limited public surface area
-  count: 13
-  items:
-  - &id055
-    acquired: null
-    agent_band: agent-aware
-    agent_score: 19.0
-    api_count: 1
-    api_count_basis: published
-    immediate_parent: microsoft-azure
-    name: Azure Cosmos DB
-    relationship: product
-    score_band: thin
-    score_composite: 39.2
-    slug: azure-cosmos-db
-    source: declared
-  - &id056
-    acquired: null
-    agent_band: agent-aware
-    agent_score: 19.6
-    api_count: 3
-    api_count_basis: split
-    immediate_parent: microsoft-azure
-    name: Azure Notification Hubs
-    relationship: product
-    score_band: thin
-    score_composite: 38.3
-    slug: microsoft-azure-notification-hubs
-    source: declared
-  - &id057
-    acquired: null
-    agent_band: agent-aware
-    agent_score: 19.6
-    api_count: 2
-    api_count_basis: split
-    immediate_parent: microsoft-azure
-    name: Azure Arc
-    relationship: product
-    score_band: thin
-    score_composite: 38.0
-    slug: microsoft-azure-arc
     source: declared
   - &id058
     acquired: null
@@ -798,26 +792,58 @@ member_bands:
     api_count: 2
     api_count_basis: split
     immediate_parent: microsoft-azure
-    name: Azure Bastion
+    name: Azure Database for PostgreSQL
     relationship: product
-    score_band: thin
-    score_composite: 38.0
-    slug: microsoft-azure-bastion
+    score_band: developing
+    score_composite: 44.2
+    slug: microsoft-azure-postgresql
     source: declared
   - &id059
+    acquired: null
+    agent_band: agent-aware
+    agent_score: 19.0
+    api_count: 1
+    api_count_basis: published
+    immediate_parent: microsoft-azure
+    name: Azure Cosmos DB
+    relationship: product
+    score_band: developing
+    score_composite: 40.9
+    slug: azure-cosmos-db
+    source: declared
+  - &id060
+    acquired: null
+    agent_band: agent-aware
+    agent_score: 19.6
+    api_count: 3
+    api_count_basis: split
+    immediate_parent: microsoft-azure
+    name: Azure Notification Hubs
+    relationship: product
+    score_band: developing
+    score_composite: 40.0
+    slug: microsoft-azure-notification-hubs
+    source: declared
+  - &id061
     acquired: null
     agent_band: agent-aware
     agent_score: 19.6
     api_count: 2
     api_count_basis: split
     immediate_parent: microsoft-azure
-    name: Azure ExpressRoute
+    name: Azure Arc
     relationship: product
-    score_band: thin
-    score_composite: 37.5
-    slug: microsoft-azure-express-route
+    score_band: developing
+    score_composite: 39.6
+    slug: microsoft-azure-arc
     source: declared
-  - &id060
+  label: Developing
+  open: false
+- band: thin
+  blurb: Limited public surface area
+  count: 6
+  items:
+  - &id062
     acquired: null
     agent_band: agent-aware
     agent_score: 19.6
@@ -827,10 +853,10 @@ member_bands:
     name: Azure Firewall
     relationship: product
     score_band: thin
-    score_composite: 37.5
+    score_composite: 39.2
     slug: microsoft-azure-firewall
     source: declared
-  - &id061
+  - &id063
     acquired: null
     agent_band: agent-aware
     agent_score: 19.6
@@ -840,23 +866,10 @@ member_bands:
     name: Azure Application Gateway
     relationship: product
     score_band: thin
-    score_composite: 37.1
+    score_composite: 38.7
     slug: microsoft-azure-application-gateway
     source: declared
-  - &id062
-    acquired: null
-    agent_band: agent-aware
-    agent_score: 19.6
-    api_count: 2
-    api_count_basis: split
-    immediate_parent: microsoft-azure
-    name: Azure Automation
-    relationship: product
-    score_band: thin
-    score_composite: 37.1
-    slug: microsoft-azure-automation
-    source: declared
-  - &id063
+  - &id064
     acquired: null
     agent_band: agent-aware
     agent_score: 19.6
@@ -866,10 +879,10 @@ member_bands:
     name: Azure Backup
     relationship: product
     score_band: thin
-    score_composite: 37.1
+    score_composite: 38.7
     slug: microsoft-azure-backup
     source: declared
-  - &id064
+  - &id065
     acquired: null
     agent_band: agent-aware
     agent_score: 19.6
@@ -879,36 +892,10 @@ member_bands:
     name: Azure Front Door
     relationship: product
     score_band: thin
-    score_composite: 36.8
+    score_composite: 38.5
     slug: microsoft-azure-front-door
     source: declared
-  - &id065
-    acquired: null
-    agent_band: agent-aware
-    agent_score: 19.6
-    api_count: 1
-    api_count_basis: split
-    immediate_parent: microsoft-azure
-    name: Azure Data Lake Storage
-    relationship: product
-    score_band: thin
-    score_composite: 33.3
-    slug: microsoft-azure-data-lake
-    source: declared
   - &id066
-    acquired: null
-    agent_band: agent-aware
-    agent_score: 19.6
-    api_count: 3
-    api_count_basis: split
-    immediate_parent: microsoft-azure
-    name: Microsoft Azure Communication Services
-    relationship: product
-    score_band: thin
-    score_composite: 33.3
-    slug: microsoft-azure-communication-services
-    source: declared
-  - &id067
     acquired: null
     agent_band: agent-aware
     agent_score: 26.1
@@ -918,8 +905,21 @@ member_bands:
     name: Azure AI Document Intelligence
     relationship: product
     score_band: thin
-    score_composite: 32.9
+    score_composite: 36.1
     slug: azure-document-intelligence
+    source: declared
+  - &id067
+    acquired: null
+    agent_band: agent-aware
+    agent_score: 19.6
+    api_count: 1
+    api_count_basis: split
+    immediate_parent: microsoft-azure
+    name: Azure Data Lake Storage
+    relationship: product
+    score_band: thin
+    score_composite: 34.9
+    slug: microsoft-azure-data-lake
     source: declared
   label: Thin
   open: false
@@ -1030,11 +1030,11 @@ members:
 members_unrated: []
 name: Microsoft Azure
 overview: 'Microsoft Azure publishes its API surface across 69 provider profiles indexed on the APIs.io
-  network, of which 69 carry a rating. The rated members span 56.9 points, from 75.4 down to 18.5.
+  network, of which 69 carry a rating. The rated members span 61.8 points, from 80.3 down to 18.5.
 
 
-  Its highest-rated surfaces are Azure DevOps, Power Query, Microsoft Azure Cache For Redis, Microsoft
-  Azure API Management, Microsoft Azure Cdn.'
+  Its highest-rated surfaces are Microsoft Azure API Management, Azure Data Factory, Microsoft Azure Cdn,
+  Azure DevOps, Power Query.'
 parent_provider: microsoft-azure
 permalink: /estates/microsoft-azure/
 slug: microsoft-azure
@@ -1044,7 +1044,6 @@ source_yaml_url: https://artifacts.apis.io/microsoft-azure/apis.yml
 subfamilies: []
 tags:
 - Microsoft Azure
-- API Management
 - Cloud
 - Cloud Computing
 - Enterprise

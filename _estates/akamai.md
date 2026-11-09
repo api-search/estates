@@ -6,21 +6,21 @@ description: Akamai is a global content delivery network (CDN), cloud services, 
   edge platform spans over 4,000 locations in 130+ countries, enabling customers to accelerate content
   delivery, protect against cyberattacks, and run cloud applications at the edge of the internet.
 estate_rating:
-  agent_avg: 9.3
+  agent_avg: 9.9
   agent_band: minimal
   agent_native: 0
   agent_raw: 8.2
   agent_ready: 0
   band: emerging
-  best: 36.1
-  composite_avg: 16.3
+  best: 38.4
+  composite_avg: 16.9
   composite_band: emerging
-  composite_raw: 13.5
+  composite_raw: 14.1
   developing: 0
   exemplar: 0
-  rating: 13.5
+  rating: 14.1
   scored: 6
-  spread: 36.1
+  spread: 38.4
   strength: 0
   strong: 0
   worst: 0.0
@@ -44,7 +44,7 @@ member_bands:
     name: Akamai API Security
     relationship: product
     score_band: thin
-    score_composite: 36.1
+    score_composite: 38.4
     slug: akamai-api-security
     source: declared
   - &id002
@@ -57,7 +57,7 @@ member_bands:
     name: Styra
     relationship: acquisition
     score_band: thin
-    score_composite: 29.0
+    score_composite: 30.6
     slug: styra
     source: prose
   label: Thin
@@ -152,7 +152,7 @@ members:
 members_unrated: []
 name: Akamai
 overview: 'Akamai publishes its API surface across 7 provider profiles indexed on the APIs.io network,
-  of which 7 carry a rating. The rated members span 36.1 points, from 36.1 down to 0.0.
+  of which 7 carry a rating. The rated members span 38.4 points, from 38.4 down to 0.0.
 
 
   Its highest-rated surfaces are Akamai API Security, Styra, Noname Security, Guardicore, Soha Systems.'
