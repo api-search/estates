@@ -6,19 +6,19 @@ description: Lennar Corporation is a Fortune 500 company and one of the leading 
   where Lennar developers and partners discover and consume Lennar Corporation APIs. Public OpenAPI artifacts
   have not been observed; access generally requires sign-in and partner approval.
 estate_rating:
-  agent_avg: 7.4
+  agent_avg: 8.2
   agent_band: minimal
   agent_native: 0
   agent_raw: 0.0
   agent_ready: 0
   band: emerging
   best: 7.9
-  composite_avg: 14.0
+  composite_avg: 15.1
   composite_band: emerging
-  composite_raw: 3.8
+  composite_raw: 3.5
   developing: 0
   exemplar: 0
-  rating: 11.4
+  rating: 12.3
   scored: 3
   spread: 7.9
   strength: 0
@@ -57,7 +57,7 @@ member_bands:
     name: Modsy *
     relationship: product
     score_band: minimal
-    score_composite: 3.4
+    score_composite: 2.6
     slug: modsy
     source: prose
   - &id003

@@ -6,24 +6,24 @@ description: John Deere is a renowned American corporation that specializes in m
   of innovation and has become a leader in the industry. John Deere's products include tractors, combines,
   excavators, and other equipment designed to support and improve farming and construction operations.
 estate_rating:
-  agent_avg: 10.5
+  agent_avg: 11.3
   agent_band: emerging
   agent_native: 0
-  agent_raw: 8.2
+  agent_raw: 8.0
   agent_ready: 0
   band: emerging
-  best: 28.7
-  composite_avg: 17.4
+  best: 27.4
+  composite_avg: 18.2
   composite_band: emerging
-  composite_raw: 12.9
+  composite_raw: 11.8
   developing: 0
   exemplar: 0
-  rating: 14.6
+  rating: 15.4
   scored: 3
-  spread: 25.3
+  spread: 24.8
   strength: 0
   strong: 0
-  worst: 3.4
+  worst: 2.6
 estate_root: null
 estate_root_name: null
 image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/john-deere.png
@@ -37,14 +37,14 @@ member_bands:
   - &id001
     acquired: null
     agent_band: agent-aware
-    agent_score: 24.6
+    agent_score: 24.1
     api_count: 1
     api_count_basis: published
     immediate_parent: john-deere
     name: Sentera
     relationship: product
     score_band: thin
-    score_composite: 28.7
+    score_composite: 27.4
     slug: sentera
     source: parent-company-property
   label: Thin
@@ -63,7 +63,7 @@ member_bands:
     name: Blue River Technology
     relationship: product
     score_band: minimal
-    score_composite: 6.5
+    score_composite: 5.3
     slug: blue-river-technology
     source: x-parent-company
   - &id003
@@ -76,7 +76,7 @@ member_bands:
     name: Bear Flag Robotics
     relationship: acquisition
     score_band: minimal
-    score_composite: 3.4
+    score_composite: 2.6
     slug: bear-flag-robotics
     source: prose
   label: Minimal
@@ -90,7 +90,7 @@ members:
 members_unrated: []
 name: John Deere
 overview: 'John Deere publishes its API surface across 3 provider profiles indexed on the APIs.io network,
-  of which 3 carry a rating. The rated members span 25.3 points, from 28.7 down to 3.4.
+  of which 3 carry a rating. The rated members span 24.8 points, from 27.4 down to 2.6.
 
 
   Its highest-rated surfaces are Sentera, Blue River Technology, Bear Flag Robotics.'

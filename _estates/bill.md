@@ -8,24 +8,24 @@ description: BILL (formerly Bill.com) is a cloud-based financial operations plat
   event notifications via webhooks. The API uses session-based authentication with API keys and developer
   keys against production and sandbox gateways.
 estate_rating:
-  agent_avg: 14.4
+  agent_avg: 15.4
   agent_band: emerging
   agent_native: 1
-  agent_raw: 18.6
+  agent_raw: 19.0
   agent_ready: 0
   band: emerging
-  best: 66.6
-  composite_avg: 23.5
+  best: 67.4
+  composite_avg: 24.9
   composite_band: emerging
-  composite_raw: 29.1
+  composite_raw: 29.6
   developing: 0
   exemplar: 1
-  rating: 19.9
+  rating: 21.1
   scored: 3
-  spread: 63.2
+  spread: 64.8
   strength: 3
   strong: 0
-  worst: 3.4
+  worst: 2.6
 estate_root: null
 estate_root_name: null
 image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/bill.png
@@ -39,14 +39,14 @@ member_bands:
   - &id001
     acquired: null
     agent_band: agent-native
-    agent_score: 55.7
+    agent_score: 56.9
     api_count: 2
     api_count_basis: published
     immediate_parent: bill
     name: Divvy
     relationship: product
     score_band: exemplar
-    score_composite: 66.6
+    score_composite: 67.4
     slug: divvy
     source: declared
   label: Exemplar
@@ -65,7 +65,7 @@ member_bands:
     name: Invoice2go
     relationship: product
     score_band: emerging
-    score_composite: 17.4
+    score_composite: 18.8
     slug: invoice2go
     source: parent-company-property
   label: Emerging
@@ -84,7 +84,7 @@ member_bands:
     name: Finmark
     relationship: acquisition
     score_band: minimal
-    score_composite: 3.4
+    score_composite: 2.6
     slug: finmark
     source: prose
   label: Minimal
@@ -98,7 +98,7 @@ members:
 members_unrated: []
 name: BILL
 overview: 'BILL publishes its API surface across 3 provider profiles indexed on the APIs.io network, of
-  which 3 carry a rating. The rated members span 63.2 points, from 66.6 down to 3.4.
+  which 3 carry a rating. The rated members span 64.8 points, from 67.4 down to 2.6.
 
 
   Its highest-rated surfaces are Divvy, Invoice2go, Finmark.'

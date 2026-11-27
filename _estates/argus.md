@@ -9,24 +9,24 @@ description: ARGUS is the industry-standard suite of commercial real estate soft
   at 200+ universities worldwide. The ARGUS API provides integration capabilities across cloud-enabled
   ARGUS solutions.
 estate_rating:
-  agent_avg: 12.4
+  agent_avg: 13.1
   agent_band: emerging
   agent_native: 0
-  agent_raw: 13.3
+  agent_raw: 13.1
   agent_ready: 0
   band: emerging
   best: 39.7
-  composite_avg: 21.9
+  composite_avg: 22.8
   composite_band: emerging
-  composite_raw: 24.8
+  composite_raw: 24.1
   developing: 1
   exemplar: 0
-  rating: 18.1
+  rating: 18.9
   scored: 3
-  spread: 31.5
+  spread: 32.4
   strength: 1
   strong: 0
-  worst: 8.2
+  worst: 7.3
 estate_root: null
 estate_root_name: null
 image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/argus.png
@@ -40,7 +40,7 @@ member_bands:
   - &id001
     acquired: null
     agent_band: agent-aware
-    agent_score: 22.4
+    agent_score: 21.9
     api_count: 2
     api_count_basis: published
     immediate_parent: argus
@@ -52,24 +52,24 @@ member_bands:
     source: declared
   label: Developing
   open: false
-- band: thin
-  blurb: Limited public surface area
+- band: emerging
+  blurb: Early or largely undocumented
   count: 1
   items:
   - &id002
     acquired: null
     agent_band: agent-aware
-    agent_score: 17.6
+    agent_score: 17.3
     api_count: 1
     api_count_basis: split
     immediate_parent: argus
     name: ARGUS Developer
     relationship: product
-    score_band: thin
-    score_composite: 26.5
+    score_band: emerging
+    score_composite: 25.4
     slug: argus-developer
     source: declared
-  label: Thin
+  label: Emerging
   open: false
 - band: minimal
   blurb: Almost no public developer surface
@@ -85,7 +85,7 @@ member_bands:
     name: Argus Software
     relationship: rebrand-predecessor
     score_band: minimal
-    score_composite: 8.2
+    score_composite: 7.3
     slug: argus-software
     source: declared
   label: Minimal
@@ -99,7 +99,7 @@ members:
 members_unrated: []
 name: ARGUS
 overview: 'ARGUS publishes its API surface across 3 provider profiles indexed on the APIs.io network,
-  of which 3 carry a rating. The rated members span 31.5 points, from 39.7 down to 8.2.
+  of which 3 carry a rating. The rated members span 32.4 points, from 39.7 down to 7.3.
 
 
   Its highest-rated surfaces are ARGUS Enterprise, ARGUS Developer, Argus Software.'

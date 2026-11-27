@@ -7,24 +7,24 @@ description: LexisNexis is a global provider of legal, regulatory, and business 
   applications. Most LexisNexis APIs are partner-access only and require contractual agreements before
   credentials and OpenAPI specifications are released.
 estate_rating:
-  agent_avg: 15.1
+  agent_avg: 16.0
   agent_band: emerging
   agent_native: 0
-  agent_raw: 18.3
+  agent_raw: 18.9
   agent_ready: 2
   band: emerging
-  best: 53.9
-  composite_avg: 24.5
-  composite_band: emerging
-  composite_raw: 28.8
+  best: 53.4
+  composite_avg: 25.8
+  composite_band: thin
+  composite_raw: 29.5
   developing: 1
   exemplar: 0
-  rating: 20.7
+  rating: 21.9
   scored: 5
-  spread: 50.2
+  spread: 50.5
   strength: 1
   strong: 0
-  worst: 3.7
+  worst: 2.9
 estate_root: null
 estate_root_name: null
 image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/lexisnexis.png
@@ -38,14 +38,14 @@ member_bands:
   - &id001
     acquired: null
     agent_band: agent-ready
-    agent_score: 28.7
+    agent_score: 32.8
     api_count: 15
     api_count_basis: published
     immediate_parent: lexisnexis-risk-solutions
     name: Human API
     relationship: product
     score_band: developing
-    score_composite: 53.9
+    score_composite: 53.4
     slug: human-api
     source: parent-company-property
   label: Developing
@@ -56,6 +56,19 @@ member_bands:
   items:
   - &id002
     acquired: null
+    agent_band: agent-ready
+    agent_score: 45.7
+    api_count: 1
+    api_count_basis: published
+    immediate_parent: lexisnexis
+    name: Lex Machina
+    relationship: acquisition
+    score_band: thin
+    score_composite: 37.6
+    slug: lex-machina
+    source: declared
+  - &id003
+    acquired: null
     agent_band: human-only
     agent_score: 2.5
     api_count: 7
@@ -64,21 +77,8 @@ member_bands:
     name: LexisNexis Risk Solutions
     relationship: product
     score_band: thin
-    score_composite: 35.0
+    score_composite: 37.4
     slug: lexisnexis-risk-solutions
-    source: declared
-  - &id003
-    acquired: null
-    agent_band: agent-ready
-    agent_score: 46.6
-    api_count: 1
-    api_count_basis: published
-    immediate_parent: lexisnexis
-    name: Lex Machina
-    relationship: acquisition
-    score_band: thin
-    score_composite: 34.3
-    slug: lex-machina
     source: declared
   label: Thin
   open: false
@@ -89,14 +89,14 @@ member_bands:
   - &id004
     acquired: null
     agent_band: agent-aware
-    agent_score: 13.6
+    agent_score: 13.3
     api_count: 1
     api_count_basis: published
     immediate_parent: lexisnexis
     name: Henchman
     relationship: product
     score_band: emerging
-    score_composite: 17.3
+    score_composite: 16.1
     slug: henchman
     source: parent-company-property
   label: Emerging
@@ -115,7 +115,7 @@ member_bands:
     name: BehavioSec
     relationship: product
     score_band: minimal
-    score_composite: 3.7
+    score_composite: 2.9
     slug: behaviosec
     source: parent-company-property
   label: Minimal
@@ -131,10 +131,10 @@ members:
 members_unrated: []
 name: LexisNexis
 overview: 'LexisNexis publishes its API surface across 5 provider profiles indexed on the APIs.io network,
-  of which 5 carry a rating. The rated members span 50.2 points, from 53.9 down to 3.7.
+  of which 5 carry a rating. The rated members span 50.5 points, from 53.4 down to 2.9.
 
 
-  Its highest-rated surfaces are Human API, LexisNexis Risk Solutions, Lex Machina, Henchman, BehavioSec.'
+  Its highest-rated surfaces are Human API, Lex Machina, LexisNexis Risk Solutions, Henchman, BehavioSec.'
 parent_provider: lexisnexis
 permalink: /estates/lexisnexis/
 slug: lexisnexis
@@ -147,11 +147,11 @@ subfamilies:
   members:
   - name: Human API
     score_band: developing
-    score_composite: 53.9
+    score_composite: 53.4
     slug: human-api
   - name: BehavioSec
     score_band: minimal
-    score_composite: 3.7
+    score_composite: 2.9
     slug: behaviosec
   name: LexisNexis Risk Solutions
   on_network: true

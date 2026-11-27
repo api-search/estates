@@ -7,24 +7,24 @@ description: UKG (Ultimate Kronos Group) is an enterprise human capital manageme
   scheduling, accruals, and attendance. The UKG Developer Hub provides REST APIs, webhook subscriptions,
   and People Fabric APIs for building HR integrations, payroll connectors, and workforce analytics applications.
 estate_rating:
-  agent_avg: 14.7
+  agent_avg: 16.8
   agent_band: emerging
   agent_native: 0
-  agent_raw: 19.5
+  agent_raw: 22.8
   agent_ready: 0
   band: emerging
-  best: 25.7
-  composite_avg: 20.5
+  best: 25.1
+  composite_avg: 21.8
   composite_band: emerging
-  composite_raw: 21.1
+  composite_raw: 21.5
   developing: 0
   exemplar: 0
-  rating: 18.2
+  rating: 19.8
   scored: 3
-  spread: 13.0
+  spread: 9.6
   strength: 0
   strong: 0
-  worst: 12.7
+  worst: 15.5
 estate_root: null
 estate_root_name: null
 image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/ukg.png
@@ -38,40 +38,40 @@ member_bands:
   - &id001
     acquired: null
     agent_band: agent-aware
-    agent_score: 21.1
+    agent_score: 27.9
     api_count: 1
     api_count_basis: published
     immediate_parent: ukg
     name: UKG Pro
     relationship: product
     score_band: emerging
-    score_composite: 25.7
+    score_composite: 25.1
     slug: ukg-pro
     source: declared
   - &id002
     acquired: null
     agent_band: agent-aware
-    agent_score: 20.1
+    agent_score: 26.2
     api_count: 1
     api_count_basis: published
     immediate_parent: ukg
     name: UKG Ready
     relationship: product
     score_band: emerging
-    score_composite: 24.9
+    score_composite: 23.8
     slug: ukg-ready
     source: declared
   - &id003
     acquired: null
     agent_band: agent-aware
-    agent_score: 17.3
+    agent_score: 14.4
     api_count: 0
     api_count_basis: split
     immediate_parent: ukg
     name: Shiftboard
     relationship: product
     score_band: emerging
-    score_composite: 12.7
+    score_composite: 15.5
     slug: shiftboard
     source: prose
   label: Emerging
@@ -85,7 +85,7 @@ members:
 members_unrated: []
 name: UKG
 overview: 'UKG publishes its API surface across 3 provider profiles indexed on the APIs.io network, of
-  which 3 carry a rating. The rated members span 13.0 points, from 25.7 down to 12.7.
+  which 3 carry a rating. The rated members span 9.6 points, from 25.1 down to 15.5.
 
 
   Its highest-rated surfaces are UKG Pro, UKG Ready, Shiftboard.'

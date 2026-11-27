@@ -13,21 +13,21 @@ description: A Dutch multinational health technology company focused on diagnost
   IntelliSpace) layered on HSDP. The legacy Philips Hue lighting API is no longer a Philips offering -
   Hue has been spun off into Signify and is published at developers.meethue.com.
 estate_rating:
-  agent_avg: 7.4
+  agent_avg: 8.2
   agent_band: minimal
   agent_native: 0
   agent_raw: 0.0
   agent_ready: 0
   band: emerging
-  best: 3.7
-  composite_avg: 13.8
+  best: 3.0
+  composite_avg: 14.9
   composite_band: emerging
-  composite_raw: 3.2
+  composite_raw: 3.0
   developing: 0
   exemplar: 0
-  rating: 11.2
+  rating: 12.2
   scored: 3
-  spread: 0.7
+  spread: 0.0
   strength: 0
   strong: 0
   worst: 3.0
@@ -51,7 +51,7 @@ member_bands:
     name: Cardiologs
     relationship: product
     score_band: minimal
-    score_composite: 3.7
+    score_composite: 3.0
     slug: cardiologs
     source: parent-company-property
   - &id002
@@ -91,7 +91,7 @@ members:
 members_unrated: []
 name: Philips
 overview: 'Philips publishes its API surface across 3 provider profiles indexed on the APIs.io network,
-  of which 3 carry a rating. The rated members span 0.7 points, from 3.7 down to 3.0.
+  of which 3 carry a rating. The rated members span 0.0 points, from 3.0 down to 3.0.
 
 
   Its highest-rated surfaces are Cardiologs, Heartstream, Telcare.'

@@ -10,21 +10,21 @@ description: Niantic Spatial, Inc. (spun out of Niantic, Inc. in 2025 after the 
   Android, and ROS 2, connecting to Scaniverse and VPS 2.0. Enterprise focus areas include robotics, defense
   and intelligence, and oil and gas.
 estate_rating:
-  agent_avg: 6.6
+  agent_avg: 7.3
   agent_band: minimal
   agent_native: 0
   agent_raw: 0.0
   agent_ready: 0
   band: emerging
-  best: 9.8
-  composite_avg: 12.8
+  best: 8.9
+  composite_avg: 13.7
   composite_band: emerging
-  composite_raw: 3.6
+  composite_raw: 3.2
   developing: 0
   exemplar: 0
-  rating: 10.3
+  rating: 11.1
   scored: 4
-  spread: 9.8
+  spread: 8.9
   strength: 0
   strong: 0
   worst: 0.0
@@ -48,7 +48,7 @@ member_bands:
     name: 8th Wall
     relationship: acquisition
     score_band: minimal
-    score_composite: 9.8
+    score_composite: 8.9
     slug: niantic-8thwall
     source: prose
   - &id002
@@ -61,7 +61,7 @@ member_bands:
     name: Fantasmo
     relationship: product
     score_band: minimal
-    score_composite: 4.6
+    score_composite: 3.8
     slug: fantasmo
     source: parent-company-property
   - &id003
@@ -102,7 +102,7 @@ members:
 members_unrated: []
 name: Niantic
 overview: 'Niantic publishes its API surface across 4 provider profiles indexed on the APIs.io network,
-  of which 4 carry a rating. The rated members span 9.8 points, from 9.8 down to 0.0.
+  of which 4 carry a rating. The rated members span 8.9 points, from 8.9 down to 0.0.
 
 
   Its highest-rated surfaces are 8th Wall, Fantasmo, Escher Reality, Lowkey.'

@@ -9,22 +9,22 @@ description: Snowflake is a cloud-based data platform delivering data warehousin
   Snowflake also serves a SCIM 2.0 identity endpoint, an Apache Iceberg REST Catalog, and an account-hosted
   Model Context Protocol server that exposes Cortex tools to agents under Snowflake RBAC.
 estate_rating:
-  agent_avg: 13.7
+  agent_avg: 14.8
   agent_band: emerging
   agent_native: 1
-  agent_raw: 15.1
+  agent_raw: 16.2
   agent_ready: 1
   band: emerging
-  best: 62.2
-  composite_avg: 21.7
+  best: 67.7
+  composite_avg: 24.2
   composite_band: emerging
-  composite_raw: 23.0
-  developing: 1
-  exemplar: 0
-  rating: 18.5
+  composite_raw: 26.0
+  developing: 0
+  exemplar: 1
+  rating: 20.4
   scored: 6
-  spread: 62.2
-  strength: 3
+  spread: 67.7
+  strength: 5
   strong: 1
   worst: 0.0
 estate_root: null
@@ -33,44 +33,44 @@ image: https://www.snowflake.com/wp-content/themes/snowflake/assets/img/brand-gu
 is_subfamily: false
 layout: estate
 member_bands:
-- band: strong
-  blurb: Solid coverage with minor gaps
+- band: exemplar
+  blurb: Complete, well-documented, and agent-ready
   count: 1
   items:
   - &id001
     acquired: null
     agent_band: agent-ready
-    agent_score: 49.5
+    agent_score: 52.4
     api_count: 1
     api_count_basis: published
     immediate_parent: snowflake
     name: Observe
     relationship: product
-    score_band: strong
-    score_composite: 62.2
+    score_band: exemplar
+    score_composite: 67.7
     slug: observeinc
     source: x-parent-company
-  label: Strong
+  label: Exemplar
   open: true
-- band: developing
-  blurb: Usable, with meaningful gaps to close
+- band: strong
+  blurb: Solid coverage with minor gaps
   count: 1
   items:
   - &id002
     acquired: null
     agent_band: agent-native
-    agent_score: 40.8
+    agent_score: 44.1
     api_count: 23
     api_count_basis: split
     immediate_parent: snowflake
     name: Crunchy Data
     relationship: product
-    score_band: developing
-    score_composite: 43.8
+    score_band: strong
+    score_composite: 55.1
     slug: crunchy-data
     source: x-parent-company
-  label: Developing
-  open: false
+  label: Strong
+  open: true
 - band: emerging
   blurb: Early or largely undocumented
   count: 1
@@ -85,7 +85,7 @@ member_bands:
     name: Datavolo
     relationship: acquisition
     score_band: emerging
-    score_composite: 19.2
+    score_composite: 21.9
     slug: datavolo
     source: prose
   label: Emerging
@@ -104,7 +104,7 @@ member_bands:
     name: TruEra (Snowflake)
     relationship: acquisition
     score_band: minimal
-    score_composite: 9.1
+    score_composite: 7.9
     slug: truera
     source: prose
   - &id005
@@ -117,7 +117,7 @@ member_bands:
     name: Ponder
     relationship: acquisition
     score_band: minimal
-    score_composite: 3.7
+    score_composite: 3.2
     slug: ponder
     source: prose
   - &id006
@@ -167,7 +167,7 @@ members:
 members_unrated: []
 name: Snowflake
 overview: 'Snowflake publishes its API surface across 7 provider profiles indexed on the APIs.io network,
-  of which 7 carry a rating. The rated members span 62.2 points, from 62.2 down to 0.0.
+  of which 7 carry a rating. The rated members span 67.7 points, from 67.7 down to 0.0.
 
 
   Its highest-rated surfaces are Observe, Crunchy Data, Datavolo, TruEra (Snowflake), Ponder.'

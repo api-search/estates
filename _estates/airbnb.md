@@ -7,21 +7,21 @@ description: Airbnb is the world's leading home-sharing and short-term rental ma
   — with APIs to manage listings, reservations, calendars, messaging, reviews, and webhook-based event
   notifications. Access is restricted to approved partners.
 estate_rating:
-  agent_avg: 6.9
+  agent_avg: 7.6
   agent_band: minimal
   agent_native: 0
   agent_raw: 0.6
   agent_ready: 0
   band: emerging
-  best: 31.2
-  composite_avg: 14.7
+  best: 33.6
+  composite_avg: 16.0
   composite_band: emerging
-  composite_raw: 7.8
+  composite_raw: 8.4
   developing: 0
   exemplar: 0
-  rating: 11.6
+  rating: 12.6
   scored: 4
-  spread: 31.2
+  spread: 33.6
   strength: 0
   strong: 0
   worst: 0.0
@@ -45,7 +45,7 @@ member_bands:
     name: Hotel Tonight
     relationship: acquisition
     score_band: thin
-    score_composite: 31.2
+    score_composite: 33.6
     slug: hotel-tonight
     source: prose
   label: Thin
@@ -105,7 +105,7 @@ members:
 members_unrated: []
 name: Airbnb
 overview: 'Airbnb publishes its API surface across 4 provider profiles indexed on the APIs.io network,
-  of which 4 carry a rating. The rated members span 31.2 points, from 31.2 down to 0.0.
+  of which 4 carry a rating. The rated members span 33.6 points, from 33.6 down to 0.0.
 
 
   Its highest-rated surfaces are Hotel Tonight, ChangeTip, Trooly (Airbnb), Vamo.'

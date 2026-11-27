@@ -12,21 +12,21 @@ description: 'Zynga is a mobile and social game developer and publisher, founded
   "Zynga API" announced at Zynga Unleashed in 2011-2012 was retired with the zynga.com third-party publishing
   platform, and developers.zynga.com no longer resolves.'
 estate_rating:
-  agent_avg: 5.9
+  agent_avg: 6.6
   agent_band: minimal
   agent_native: 0
   agent_raw: 0.0
   agent_ready: 0
   band: minimal
-  best: 3.5
-  composite_avg: 11.4
+  best: 2.7
+  composite_avg: 12.1
   composite_band: emerging
-  composite_raw: 2.6
+  composite_raw: 2.1
   developing: 0
   exemplar: 0
-  rating: 9.2
+  rating: 9.9
   scored: 5
-  spread: 3.5
+  spread: 2.7
   strength: 0
   strong: 0
   worst: 0.0
@@ -50,7 +50,7 @@ member_bands:
     name: Peak Games
     relationship: acquisition
     score_band: minimal
-    score_composite: 3.5
+    score_composite: 2.7
     slug: peak-games
     source: prose
   - &id002
@@ -63,7 +63,7 @@ member_bands:
     name: naturalmotion
     relationship: product
     score_band: minimal
-    score_composite: 3.4
+    score_composite: 2.6
     slug: naturalmotion
     source: prose
   - &id003
@@ -76,7 +76,7 @@ member_bands:
     name: Small Giant Games
     relationship: acquisition
     score_band: minimal
-    score_composite: 3.4
+    score_composite: 2.6
     slug: small-giant-games
     source: prose
   - &id004
@@ -118,7 +118,7 @@ members:
 members_unrated: []
 name: Zynga
 overview: 'Zynga publishes its API surface across 5 provider profiles indexed on the APIs.io network,
-  of which 5 carry a rating. The rated members span 3.5 points, from 3.5 down to 0.0.
+  of which 5 carry a rating. The rated members span 2.7 points, from 2.7 down to 0.0.
 
 
   Its highest-rated surfaces are Peak Games, naturalmotion, Small Giant Games, Storemaven, DNA Games.'

@@ -10,24 +10,24 @@ description: American Express is a globally integrated payments company and card
   Offers, Account Connect card-on-file, and the R42 Network Loyalty Platform. Access is onboarding-gated
   for registered issuers, merchants, acquirers, and partners rather than open self-service.
 estate_rating:
-  agent_avg: 7.7
+  agent_avg: 8.5
   agent_band: minimal
   agent_native: 0
   agent_raw: 0.6
   agent_ready: 0
   band: emerging
-  best: 12.9
-  composite_avg: 16.1
+  best: 12.0
+  composite_avg: 17.2
   composite_band: emerging
-  composite_raw: 9.3
+  composite_raw: 9.2
   developing: 0
   exemplar: 0
-  rating: 12.7
+  rating: 13.7
   scored: 3
-  spread: 7.0
+  spread: 6.2
   strength: 0
   strong: 0
-  worst: 5.9
+  worst: 5.8
 estate_root: null
 estate_root_name: null
 image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/american-express.png
@@ -41,14 +41,14 @@ member_bands:
   - &id001
     acquired: null
     agent_band: human-only
-    agent_score: 1.9
+    agent_score: 1.8
     api_count: 3
     api_count_basis: split
     immediate_parent: american-express
     name: Resy
     relationship: acquisition
     score_band: emerging
-    score_composite: 12.9
+    score_composite: 12.0
     slug: resy
     source: prose
   label: Emerging
@@ -67,7 +67,7 @@ member_bands:
     name: Amex Bank of Canada
     relationship: product
     score_band: minimal
-    score_composite: 9.1
+    score_composite: 9.7
     slug: amex-bank-of-canada
     source: declared
   - &id003
@@ -80,7 +80,7 @@ member_bands:
     name: InAuth (American Express)
     relationship: product
     score_band: minimal
-    score_composite: 5.9
+    score_composite: 5.8
     slug: inauth-american-express
     source: parent-company-property
   label: Minimal
@@ -94,7 +94,7 @@ members:
 members_unrated: []
 name: American Express
 overview: 'American Express publishes its API surface across 3 provider profiles indexed on the APIs.io
-  network, of which 3 carry a rating. The rated members span 7.0 points, from 12.9 down to 5.9.
+  network, of which 3 carry a rating. The rated members span 6.2 points, from 12.0 down to 5.8.
 
 
   Its highest-rated surfaces are Resy, Amex Bank of Canada, InAuth (American Express).'

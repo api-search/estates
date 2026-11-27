@@ -13,24 +13,24 @@ description: 'Visma is a Nordic business-software group headquartered in Oslo, N
   first-party remote MCP servers — Business NXT at mcp.business.visma.net and Spiris at mcp.spiris.se
   — both OAuth-protected and discoverable via RFC 9728.'
 estate_rating:
-  agent_avg: 16.9
+  agent_avg: 17.5
   agent_band: emerging
   agent_native: 0
-  agent_raw: 25.1
+  agent_raw: 24.6
   agent_ready: 2
   band: emerging
-  best: 58.6
-  composite_avg: 26.5
+  best: 58.3
+  composite_avg: 27.4
   composite_band: thin
-  composite_raw: 37.1
+  composite_raw: 36.4
   developing: 1
   exemplar: 0
-  rating: 22.7
+  rating: 23.4
   scored: 3
-  spread: 55.2
+  spread: 55.7
   strength: 3
   strong: 1
-  worst: 3.4
+  worst: 2.6
 estate_root: null
 estate_root_name: null
 image: https://kinlane-productions2.s3.amazonaws.com/apis-json/apis-json-logo.jpg
@@ -44,14 +44,14 @@ member_bands:
   - &id001
     acquired: null
     agent_band: agent-ready
-    agent_score: 33.8
+    agent_score: 33.1
     api_count: 2
     api_count_basis: published
     immediate_parent: visma
     name: Bokio
     relationship: product
     score_band: strong
-    score_composite: 58.6
+    score_composite: 58.3
     slug: bokio
     source: x-parent-company
   label: Strong
@@ -63,14 +63,14 @@ member_bands:
   - &id002
     acquired: null
     agent_band: agent-ready
-    agent_score: 41.6
+    agent_score: 40.8
     api_count: 3
     api_count_basis: published
     immediate_parent: visma
     name: Silverfin
     relationship: product
     score_band: developing
-    score_composite: 49.4
+    score_composite: 48.3
     slug: silverfin
     source: prose
   label: Developing
@@ -89,7 +89,7 @@ member_bands:
     name: Mamut
     relationship: acquisition
     score_band: minimal
-    score_composite: 3.4
+    score_composite: 2.6
     slug: mamut
     source: prose
   label: Minimal
@@ -103,7 +103,7 @@ members:
 members_unrated: []
 name: Visma
 overview: 'Visma publishes its API surface across 3 provider profiles indexed on the APIs.io network,
-  of which 3 carry a rating. The rated members span 55.2 points, from 58.6 down to 3.4.
+  of which 3 carry a rating. The rated members span 55.7 points, from 58.3 down to 2.6.
 
 
   Its highest-rated surfaces are Bokio, Silverfin, Mamut.'

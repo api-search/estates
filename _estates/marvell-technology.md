@@ -9,19 +9,19 @@ description: Marvell Technology, Inc. is a Fortune 500 fabless semiconductor com
   associated with Marvell. Public developer documentation is gated behind a customer support portal and
   is not openly accessible.
 estate_rating:
-  agent_avg: 7.4
+  agent_avg: 8.2
   agent_band: minimal
   agent_native: 0
   agent_raw: 0.0
   agent_ready: 0
   band: emerging
   best: 2.6
-  composite_avg: 12.9
+  composite_avg: 14.1
   composite_band: emerging
   composite_raw: 0.9
   developing: 0
   exemplar: 0
-  rating: 10.7
+  rating: 11.7
   scored: 3
   spread: 2.6
   strength: 0

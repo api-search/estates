@@ -14,24 +14,24 @@ description: OpenText Cybersecurity is the security business of OpenText, assemb
   CLI (fcli), a first-party MCP server inside that CLI, and a published set of Agent Skills for Claude
   Code, GitHub Copilot, Codex and Gemini CLI.
 estate_rating:
-  agent_avg: 12.7
+  agent_avg: 13.8
   agent_band: emerging
   agent_native: 0
-  agent_raw: 13.7
+  agent_raw: 14.6
   agent_ready: 1
   band: emerging
-  best: 56.3
-  composite_avg: 25.2
+  best: 57.0
+  composite_avg: 26.4
   composite_band: thin
-  composite_raw: 31.4
+  composite_raw: 31.8
   developing: 0
   exemplar: 0
-  rating: 20.2
+  rating: 21.4
   scored: 4
-  spread: 49.7
+  spread: 50.2
   strength: 2
   strong: 1
-  worst: 6.6
+  worst: 6.8
 estate_root: null
 estate_root_name: null
 image: https://cari01mstrop62eprod.dxcloud.episerver.net/globalassets/smb-media/images/banners/csot-homepage-hero-2.webp
@@ -45,14 +45,14 @@ member_bands:
   - &id001
     acquired: null
     agent_band: agent-aware
-    agent_score: 22.2
+    agent_score: 26.4
     api_count: 3
     api_count_basis: published
     immediate_parent: opentext-cybersecurity
     name: Fortify
     relationship: product
     score_band: strong
-    score_composite: 56.3
+    score_composite: 57.0
     slug: fortify
     source: declared
   label: Strong
@@ -64,14 +64,14 @@ member_bands:
   - &id002
     acquired: null
     agent_band: agent-ready
-    agent_score: 30.1
+    agent_score: 29.5
     api_count: 1
     api_count_basis: published
     immediate_parent: opentext-cybersecurity
     name: CloudAlly
     relationship: acquisition
     score_band: thin
-    score_composite: 36.8
+    score_composite: 37.4
     slug: cloudally
     source: declared
   label: Thin
@@ -90,7 +90,7 @@ member_bands:
     name: Webroot
     relationship: product
     score_band: emerging
-    score_composite: 26.0
+    score_composite: 25.8
     slug: webroot
     source: prose
   label: Emerging
@@ -109,7 +109,7 @@ member_bands:
     name: ArcSight
     relationship: acquisition
     score_band: minimal
-    score_composite: 6.6
+    score_composite: 6.8
     slug: arcsight
     source: declared
   label: Minimal
@@ -124,7 +124,7 @@ members:
 members_unrated: []
 name: OpenText Cybersecurity
 overview: 'OpenText Cybersecurity publishes its API surface across 4 provider profiles indexed on the
-  APIs.io network, of which 4 carry a rating. The rated members span 49.7 points, from 56.3 down to 6.6.
+  APIs.io network, of which 4 carry a rating. The rated members span 50.2 points, from 57.0 down to 6.8.
 
 
   Its highest-rated surfaces are Fortify, CloudAlly, Webroot, ArcSight.'

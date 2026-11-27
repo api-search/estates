@@ -7,21 +7,21 @@ description: Southern Company is a leading American gas and electric utility hol
   6 states. Southern Company is a Fortune 500 company with operations spanning electricity generation,
   transmission, distribution, and natural gas distribution.
 estate_rating:
-  agent_avg: 7.4
+  agent_avg: 8.2
   agent_band: minimal
   agent_native: 0
   agent_raw: 0.0
   agent_ready: 0
   band: emerging
-  best: 10.0
-  composite_avg: 14.8
+  best: 8.4
+  composite_avg: 15.8
   composite_band: emerging
-  composite_raw: 5.7
+  composite_raw: 5.3
   developing: 0
   exemplar: 0
-  rating: 11.8
+  rating: 12.8
   scored: 3
-  spread: 7.1
+  spread: 5.5
   strength: 0
   strong: 0
   worst: 2.9
@@ -45,7 +45,7 @@ member_bands:
     name: AGL Resources
     relationship: product
     score_band: minimal
-    score_composite: 10.0
+    score_composite: 8.4
     slug: agl-resources
     source: parent-company-property
   - &id002
@@ -58,7 +58,7 @@ member_bands:
     name: Georgia Power
     relationship: subsidiary
     score_band: minimal
-    score_composite: 4.2
+    score_composite: 4.6
     slug: georgiapower-com
     source: prose
   - &id003
@@ -85,7 +85,7 @@ members:
 members_unrated: []
 name: Southern Company
 overview: 'Southern Company publishes its API surface across 3 provider profiles indexed on the APIs.io
-  network, of which 3 carry a rating. The rated members span 7.1 points, from 10.0 down to 2.9.
+  network, of which 3 carry a rating. The rated members span 5.5 points, from 8.4 down to 2.9.
 
 
   Its highest-rated surfaces are AGL Resources, Georgia Power, Alabama Power.'

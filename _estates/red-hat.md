@@ -6,22 +6,22 @@ description: APIs and developer resources from Red Hat, a leading provider of en
   open source platforms, and enterprise support, enabling organizations to build, deploy, and manage applications
   across on‑premises, public cloud, and edge environments with a focus on security, automation, and scalability.
 estate_rating:
-  agent_avg: 15.6
+  agent_avg: 16.4
   agent_band: emerging
   agent_native: 0
-  agent_raw: 18.2
+  agent_raw: 18.6
   agent_ready: 2
   band: emerging
-  best: 66.6
-  composite_avg: 29.3
+  best: 66.2
+  composite_avg: 29.8
   composite_band: thin
-  composite_raw: 35.7
-  developing: 2
-  exemplar: 1
-  rating: 23.8
+  composite_raw: 35.3
+  developing: 3
+  exemplar: 0
+  rating: 24.4
   scored: 7
-  spread: 64.0
-  strength: 7
+  spread: 63.6
+  strength: 5
   strong: 1
   worst: 2.6
 estate_root: ibm
@@ -30,72 +30,66 @@ image: https://www.redhat.com/cms/managed-files/Logo-Red_Hat-A-Standard-RGB.svg
 is_subfamily: true
 layout: estate
 member_bands:
-- band: exemplar
-  blurb: Complete, well-documented, and agent-ready
+- band: strong
+  blurb: Solid coverage with minor gaps
   count: 1
   items:
   - &id001
     acquired: null
     agent_band: agent-ready
-    agent_score: 37.7
+    agent_score: 37.0
     api_count: 5
     api_count_basis: published
     immediate_parent: red-hat
     name: Red Hat Ansible Automation Platform
     relationship: product
-    score_band: exemplar
-    score_composite: 66.6
-    slug: red-hat-ansible-automation-platform
-    source: declared
-  label: Exemplar
-  open: true
-- band: strong
-  blurb: Solid coverage with minor gaps
-  count: 1
-  items:
-  - &id002
-    acquired: null
-    agent_band: agent-aware
-    agent_score: 19.0
-    api_count: 2
-    api_count_basis: published
-    immediate_parent: red-hat
-    name: Red Hat OpenShift
-    relationship: product
     score_band: strong
-    score_composite: 55.7
-    slug: red-hat-openshift
+    score_composite: 66.2
+    slug: red-hat-ansible-automation-platform
     source: declared
   label: Strong
   open: true
 - band: developing
   blurb: Usable, with meaningful gaps to close
-  count: 2
+  count: 3
   items:
+  - &id002
+    acquired: null
+    agent_band: agent-aware
+    agent_score: 23.9
+    api_count: 2
+    api_count_basis: published
+    immediate_parent: red-hat
+    name: Red Hat OpenShift
+    relationship: product
+    score_band: developing
+    score_composite: 53.9
+    slug: red-hat-openshift
+    source: declared
   - &id003
     acquired: null
     agent_band: agent-aware
-    agent_score: 24.4
+    agent_score: 23.9
     api_count: 5
     api_count_basis: published
     immediate_parent: red-hat
     name: Red Hat 3scale
     relationship: product
     score_band: developing
-    score_composite: 50.7
+    score_composite: 51.0
     slug: red-hat-3scale
     source: declared
   - &id004
     acquired: null
     agent_band: agent-ready
-    agent_score: 30.4
+    agent_score: 29.7
     api_count: 1
     api_count_basis: published
     immediate_parent: red-hat
     name: Red Hat Enterprise Linux 8
     relationship: product
     score_band: developing
-    score_composite: 45.6
+    score_composite: 44.8
     slug: red-hat-enterprise-linux-8
     source: declared
   label: Developing
@@ -107,14 +101,14 @@ member_bands:
   - &id005
     acquired: null
     agent_band: agent-aware
-    agent_score: 16.1
+    agent_score: 15.8
     api_count: 5
     api_count_basis: split
     immediate_parent: red-hat
     name: JBoss
     relationship: subsidiary
     score_band: emerging
-    score_composite: 26.0
+    score_composite: 25.7
     slug: jboss
     source: prose
   label: Emerging
@@ -133,7 +127,7 @@ member_bands:
     name: CoreOS
     relationship: product
     score_band: minimal
-    score_composite: 2.9
+    score_composite: 3.2
     slug: coreos
     source: prose
   - &id007
@@ -184,7 +178,7 @@ members:
 members_unrated: []
 name: Red Hat
 overview: 'Red Hat publishes its API surface across 8 provider profiles indexed on the APIs.io network,
-  of which 8 carry a rating. The rated members span 64.0 points, from 66.6 down to 2.6.
+  of which 8 carry a rating. The rated members span 63.6 points, from 66.2 down to 2.6.
 
 
   Its highest-rated surfaces are Red Hat Ansible Automation Platform, Red Hat OpenShift, Red Hat 3scale,
@@ -201,7 +195,7 @@ subfamilies:
   members:
   - name: CoreOS
     score_band: minimal
-    score_composite: 2.9
+    score_composite: 3.2
     slug: coreos
   name: Red Hat OpenShift
   on_network: true

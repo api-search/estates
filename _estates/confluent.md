@@ -5,21 +5,21 @@ description: Stream, connect, process, and govern your data with an all-in-one, 
   the pioneer in data streaming. Build faster, scale smarter, and turn data chaos into instantly accessible
   and usable data products with the market leading Data Streaming Platform.
 estate_rating:
-  agent_avg: 15.0
+  agent_avg: 15.6
   agent_band: emerging
   agent_native: 0
-  agent_raw: 18.9
+  agent_raw: 18.5
   agent_ready: 1
   band: emerging
-  best: 82.0
-  composite_avg: 24.0
-  composite_band: emerging
-  composite_raw: 28.8
+  best: 82.1
+  composite_avg: 25.1
+  composite_band: thin
+  composite_raw: 28.9
   developing: 0
   exemplar: 1
-  rating: 20.4
+  rating: 21.3
   scored: 4
-  spread: 82.0
+  spread: 82.1
   strength: 3
   strong: 0
   worst: 0.0
@@ -36,14 +36,14 @@ member_bands:
   - &id001
     acquired: null
     agent_band: agent-ready
-    agent_score: 50.5
+    agent_score: 49.5
     api_count: 2
     api_count_basis: published
     immediate_parent: confluent
     name: Confluent | the Data Streaming Platform
     relationship: product
     score_band: exemplar
-    score_composite: 82.0
+    score_composite: 82.1
     slug: confluent-the-data-streaming-platform
     source: declared
   label: Exemplar
@@ -55,14 +55,14 @@ member_bands:
   - &id002
     acquired: null
     agent_band: agent-aware
-    agent_score: 25.1
+    agent_score: 24.6
     api_count: 1
     api_count_basis: published
     immediate_parent: confluent
     name: Confluent Schema Registry
     relationship: product
     score_band: thin
-    score_composite: 33.3
+    score_composite: 33.5
     slug: confluent-schema-registry
     source: declared
   label: Thin
@@ -109,7 +109,7 @@ members:
 members_unrated: []
 name: Confluent
 overview: 'Confluent publishes its API surface across 4 provider profiles indexed on the APIs.io network,
-  of which 4 carry a rating. The rated members span 82.0 points, from 82.0 down to 0.0.
+  of which 4 carry a rating. The rated members span 82.1 points, from 82.1 down to 0.0.
 
 
   Its highest-rated surfaces are Confluent | the Data Streaming Platform, Confluent Schema Registry, Noteable,

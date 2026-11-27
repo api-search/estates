@@ -13,21 +13,21 @@ description: 'EMC Corporation, acquired by Dell Technologies in 2016 and now ope
   whose specification API returns HTTP 401 to anonymous callers, so this profile is built from EMC''s
   own published client libraries on github.com/EMCECS and github.com/dell.'
 estate_rating:
-  agent_avg: 7.4
+  agent_avg: 8.2
   agent_band: minimal
   agent_native: 0
   agent_raw: 0.0
   agent_ready: 0
   band: emerging
-  best: 3.4
-  composite_avg: 13.0
+  best: 2.6
+  composite_avg: 14.1
   composite_band: emerging
-  composite_raw: 1.1
+  composite_raw: 0.9
   developing: 0
   exemplar: 0
-  rating: 10.8
+  rating: 11.7
   scored: 3
-  spread: 3.4
+  spread: 2.6
   strength: 0
   strong: 0
   worst: 0.0
@@ -51,7 +51,7 @@ member_bands:
     name: Scaleio
     relationship: product
     score_band: minimal
-    score_composite: 3.4
+    score_composite: 2.6
     slug: scaleio
     source: parent-company-property
   - &id002
@@ -111,7 +111,7 @@ members:
 members_unrated: []
 name: EMC
 overview: 'EMC publishes its API surface across 4 provider profiles indexed on the APIs.io network, of
-  which 4 carry a rating. The rated members span 3.4 points, from 3.4 down to 0.0.
+  which 4 carry a rating. The rated members span 2.6 points, from 2.6 down to 0.0.
 
 
   Its highest-rated surfaces are Scaleio, Kashya, Voyence, XtremIO.'

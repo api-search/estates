@@ -14,21 +14,21 @@ description: Yahoo is a consumer internet and advertising-technology company ope
   client-credentials JWT flow. Yahoo publishes no OpenAPI for any of these surfaces, distributing a public
   Postman collection and an llms.txt documentation index instead.
 estate_rating:
-  agent_avg: 4.2
+  agent_avg: 4.7
   agent_band: minimal
   agent_native: 0
   agent_raw: 0.0
   agent_ready: 0
   band: minimal
-  best: 20.6
-  composite_avg: 8.8
+  best: 18.6
+  composite_avg: 9.3
   composite_band: minimal
-  composite_raw: 2.5
+  composite_raw: 2.2
   developing: 0
   exemplar: 0
-  rating: 7.0
+  rating: 7.5
   scored: 9
-  spread: 20.6
+  spread: 18.6
   strength: 0
   strong: 0
   worst: 0.0
@@ -52,7 +52,7 @@ member_bands:
     name: Flurry
     relationship: product
     score_band: emerging
-    score_composite: 20.6
+    score_composite: 18.6
     slug: flurry
     source: parent-company-property
   label: Emerging
@@ -71,7 +71,7 @@ member_bands:
     name: CommonStock
     relationship: acquisition
     score_band: minimal
-    score_composite: 2.2
+    score_composite: 1.3
     slug: commonstock
     source: prose
   - &id003
@@ -202,7 +202,7 @@ members:
 members_unrated: []
 name: Yahoo
 overview: 'Yahoo publishes its API surface across 10 provider profiles indexed on the APIs.io network,
-  of which 10 carry a rating. The rated members span 20.6 points, from 20.6 down to 0.0.
+  of which 10 carry a rating. The rated members span 18.6 points, from 18.6 down to 0.0.
 
 
   Its highest-rated surfaces are Flurry, CommonStock, Aviate, Bix, Dapper.'

@@ -13,24 +13,24 @@ description: Life360 is a family safety platform built around a location-sharing
   and Content-Signal directives in robots.txt). This profile is maintained in the API Evangelist network
   for company discovery and monitoring.
 estate_rating:
-  agent_avg: 8.6
+  agent_avg: 9.6
   agent_band: minimal
   agent_native: 0
-  agent_raw: 3.1
+  agent_raw: 3.6
   agent_ready: 0
   band: emerging
-  best: 46.4
-  composite_avg: 21.4
+  best: 47.2
+  composite_avg: 23.0
   composite_band: emerging
-  composite_raw: 23.3
+  composite_raw: 24.5
   developing: 1
   exemplar: 0
-  rating: 16.3
+  rating: 17.6
   scored: 3
-  spread: 36.1
+  spread: 35.7
   strength: 1
   strong: 0
-  worst: 10.3
+  worst: 11.5
 estate_root: null
 estate_root_name: null
 image: https://www.life360.com/svgs/life360-logo-dark.svg
@@ -44,41 +44,35 @@ member_bands:
   - &id001
     acquired: null
     agent_band: agent-aware
-    agent_score: 9.2
+    agent_score: 9.0
     api_count: 2
     api_count_basis: split
     immediate_parent: life360
     name: Nativo
     relationship: product
     score_band: developing
-    score_composite: 46.4
+    score_composite: 47.2
     slug: nativo
     source: parent-company-property
   label: Developing
   open: false
 - band: emerging
   blurb: Early or largely undocumented
-  count: 1
+  count: 2
   items:
   - &id002
     acquired: null
     agent_band: human-only
-    agent_score: 0.0
+    agent_score: 1.7
     api_count: 0
     api_count_basis: split
     immediate_parent: life360
     name: Tile (thetileapp)
     relationship: product
     score_band: emerging
-    score_composite: 13.2
+    score_composite: 14.8
     slug: thetileapp
     source: parent-company-property
-  label: Emerging
-  open: false
-- band: minimal
-  blurb: Almost no public developer surface
-  count: 1
-  items:
   - &id003
     acquired: null
     agent_band: human-only
@@ -88,11 +82,11 @@ member_bands:
     immediate_parent: life360
     name: Jiobit
     relationship: acquisition
-    score_band: minimal
-    score_composite: 10.3
+    score_band: emerging
+    score_composite: 11.5
     slug: jiobit
     source: prose
-  label: Minimal
+  label: Emerging
   open: false
 member_on_network: 3
 member_total: 3
@@ -103,7 +97,7 @@ members:
 members_unrated: []
 name: Life360
 overview: 'Life360 publishes its API surface across 3 provider profiles indexed on the APIs.io network,
-  of which 3 carry a rating. The rated members span 36.1 points, from 46.4 down to 10.3.
+  of which 3 carry a rating. The rated members span 35.7 points, from 47.2 down to 11.5.
 
 
   Its highest-rated surfaces are Nativo, Tile (thetileapp), Jiobit.'

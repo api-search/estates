@@ -10,19 +10,19 @@ description: X (formerly Twitter) operates the X Developer Platform, the program
   skill, an A2A agent card and two hosted MCP servers. Access is sold pay-per-usage in prepaid credits
   rather than by subscription tier, with an Enterprise agreement for volume above the published cap.
 estate_rating:
-  agent_avg: 4.2
+  agent_avg: 4.7
   agent_band: minimal
   agent_native: 0
   agent_raw: 0.0
   agent_ready: 0
   band: minimal
   best: 0.0
-  composite_avg: 7.2
+  composite_avg: 7.9
   composite_band: minimal
   composite_raw: 0.0
   developing: 0
   exemplar: 0
-  rating: 6.0
+  rating: 6.6
   scored: 9
   spread: 0.0
   strength: 0

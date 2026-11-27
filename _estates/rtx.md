@@ -11,21 +11,21 @@ estate_rating:
   agent_avg: 9.9
   agent_band: minimal
   agent_native: 0
-  agent_raw: 8.4
-  agent_ready: 2
+  agent_raw: 7.6
+  agent_ready: 0
   band: emerging
-  best: 35.7
-  composite_avg: 15.5
+  best: 34.3
+  composite_avg: 16.2
   composite_band: emerging
-  composite_raw: 12.2
+  composite_raw: 12.0
   developing: 0
   exemplar: 0
-  rating: 13.3
+  rating: 13.7
   scored: 7
-  spread: 32.7
+  spread: 31.7
   strength: 0
   strong: 0
-  worst: 3.0
+  worst: 2.6
 estate_root: null
 estate_root_name: null
 image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/rtx.png
@@ -34,35 +34,41 @@ layout: estate
 member_bands:
 - band: thin
   blurb: Limited public surface area
-  count: 2
+  count: 1
   items:
   - &id001
     acquired: null
-    agent_band: agent-ready
-    agent_score: 28.8
+    agent_band: agent-aware
+    agent_score: 28.2
     api_count: 1
     api_count_basis: published
     immediate_parent: united-technologies
     name: Rockwell Collins
     relationship: product
     score_band: thin
-    score_composite: 35.7
+    score_composite: 34.3
     slug: rockwell-collins
     source: parent-company-property
+  label: Thin
+  open: false
+- band: emerging
+  blurb: Early or largely undocumented
+  count: 1
+  items:
   - &id002
     acquired: null
-    agent_band: agent-ready
-    agent_score: 30.2
+    agent_band: agent-aware
+    agent_score: 24.7
     api_count: 3
     api_count_basis: split
     immediate_parent: rtx
     name: United Technologies
     relationship: product
-    score_band: thin
-    score_composite: 27.1
+    score_band: emerging
+    score_composite: 25.2
     slug: united-technologies
     source: declared
-  label: Thin
+  label: Emerging
   open: false
 - band: minimal
   blurb: Almost no public developer surface
@@ -78,7 +84,7 @@ member_bands:
     name: Raytheon
     relationship: product
     score_band: minimal
-    score_composite: 7.1
+    score_composite: 10.8
     slug: raytheon
     source: declared
   - &id004
@@ -91,7 +97,7 @@ member_bands:
     name: B/E Aerospace
     relationship: product
     score_band: minimal
-    score_composite: 4.8
+    score_composite: 5.1
     slug: b-e-aerospace
     source: parent-company-property
   - &id005
@@ -104,23 +110,10 @@ member_bands:
     name: BBN Technologies
     relationship: subsidiary
     score_band: minimal
-    score_composite: 4.1
+    score_composite: 3.3
     slug: bbn-technologies
     source: prose
   - &id006
-    acquired: null
-    agent_band: human-only
-    agent_score: 0.0
-    api_count: 0
-    api_count_basis: split
-    immediate_parent: rtx
-    name: Pratt & Whitney
-    relationship: subsidiary
-    score_band: minimal
-    score_composite: 3.4
-    slug: pratt-and-whitney
-    source: prose
-  - &id007
     acquired: null
     agent_band: human-only
     agent_score: 0.0
@@ -133,6 +126,19 @@ member_bands:
     score_composite: 3.0
     slug: bbn
     source: declared
+  - &id007
+    acquired: null
+    agent_band: human-only
+    agent_score: 0.0
+    api_count: 0
+    api_count_basis: split
+    immediate_parent: rtx
+    name: Pratt & Whitney
+    relationship: subsidiary
+    score_band: minimal
+    score_composite: 2.6
+    slug: pratt-and-whitney
+    source: prose
   label: Minimal
   open: false
 member_on_network: 7
@@ -148,7 +154,7 @@ members:
 members_unrated: []
 name: RTX
 overview: 'RTX publishes its API surface across 7 provider profiles indexed on the APIs.io network, of
-  which 7 carry a rating. The rated members span 32.7 points, from 35.7 down to 3.0.
+  which 7 carry a rating. The rated members span 31.7 points, from 34.3 down to 2.6.
 
 
   Its highest-rated surfaces are Rockwell Collins, United Technologies, Raytheon, B/E Aerospace, BBN Technologies.'
@@ -164,11 +170,11 @@ subfamilies:
   members:
   - name: Rockwell Collins
     score_band: thin
-    score_composite: 35.7
+    score_composite: 34.3
     slug: rockwell-collins
   - name: B/E Aerospace
     score_band: minimal
-    score_composite: 4.8
+    score_composite: 5.1
     slug: b-e-aerospace
   name: United Technologies
   on_network: true

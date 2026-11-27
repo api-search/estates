@@ -6,21 +6,21 @@ description: Facebook is Meta's social networking platform providing APIs for de
   social graph. Meta also provides APIs for marketing and advertising, Instagram content management, Messenger
   bots, Threads publishing, and WhatsApp business messaging.
 estate_rating:
-  agent_avg: 6.8
+  agent_avg: 7.2
   agent_band: minimal
   agent_native: 0
   agent_raw: 3.5
   agent_ready: 0
   band: emerging
-  best: 37.4
-  composite_avg: 13.4
+  best: 37.2
+  composite_avg: 14.0
   composite_band: emerging
-  composite_raw: 9.1
+  composite_raw: 8.9
   developing: 0
   exemplar: 0
-  rating: 10.8
+  rating: 11.3
   scored: 8
-  spread: 37.4
+  spread: 37.2
   strength: 0
   strong: 0
   worst: 0.0
@@ -37,14 +37,14 @@ member_bands:
   - &id001
     acquired: null
     agent_band: agent-aware
-    agent_score: 25.9
+    agent_score: 25.4
     api_count: 1
     api_count_basis: split
     immediate_parent: facebook
     name: Parse
     relationship: product
     score_band: thin
-    score_composite: 37.4
+    score_composite: 37.2
     slug: parse
     source: parent-company-property
   label: Thin
@@ -63,7 +63,7 @@ member_bands:
     name: Wit.AI
     relationship: acquisition
     score_band: emerging
-    score_composite: 23.8
+    score_composite: 22.5
     slug: witai
     source: prose
   label: Emerging
@@ -82,7 +82,7 @@ member_bands:
     name: Bloomsbury
     relationship: product
     score_band: minimal
-    score_composite: 5.1
+    score_composite: 5.9
     slug: bloomsbury
     source: parent-company-property
   - &id004
@@ -92,11 +92,11 @@ member_bands:
     api_count: 0
     api_count_basis: split
     immediate_parent: facebook
-    name: Gowalla
+    name: CTRL-labs *
     relationship: product
     score_band: minimal
-    score_composite: 3.4
-    slug: gowalla
+    score_composite: 3.2
+    slug: ctrl-labs
     source: parent-company-property
   - &id005
     acquired: null
@@ -105,11 +105,11 @@ member_bands:
     api_count: 0
     api_count_basis: split
     immediate_parent: facebook
-    name: CTRL-labs *
+    name: Gowalla
     relationship: product
     score_band: minimal
-    score_composite: 2.9
-    slug: ctrl-labs
+    score_composite: 2.6
+    slug: gowalla
     source: parent-company-property
   - &id006
     acquired: null
@@ -166,10 +166,10 @@ members:
 members_unrated: []
 name: Facebook
 overview: 'Facebook publishes its API surface across 8 provider profiles indexed on the APIs.io network,
-  of which 8 carry a rating. The rated members span 37.4 points, from 37.4 down to 0.0.
+  of which 8 carry a rating. The rated members span 37.2 points, from 37.2 down to 0.0.
 
 
-  Its highest-rated surfaces are Parse, Wit.AI, Bloomsbury, Gowalla, CTRL-labs *.'
+  Its highest-rated surfaces are Parse, Wit.AI, Bloomsbury, CTRL-labs *, Gowalla.'
 parent_provider: facebook
 permalink: /estates/facebook/
 slug: facebook

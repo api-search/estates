@@ -8,21 +8,21 @@ description: Walmart is a multinational retail corporation that operates a chain
   The Walmart Marketplace APIs enable third-party sellers to list and sell products, manage orders, inventory,
   pricing, fulfillment, and reporting on Walmart.com.
 estate_rating:
-  agent_avg: 9.1
+  agent_avg: 9.7
   agent_band: minimal
   agent_native: 0
-  agent_raw: 6.9
+  agent_raw: 6.7
   agent_ready: 0
   band: emerging
-  best: 35.7
-  composite_avg: 16.3
+  best: 35.9
+  composite_avg: 17.1
   composite_band: emerging
-  composite_raw: 13.0
+  composite_raw: 12.9
   developing: 0
   exemplar: 0
-  rating: 13.4
+  rating: 14.1
   scored: 6
-  spread: 35.7
+  spread: 35.9
   strength: 0
   strong: 0
   worst: 0.0
@@ -39,27 +39,27 @@ member_bands:
   - &id001
     acquired: null
     agent_band: agent-aware
-    agent_score: 19.8
+    agent_score: 19.4
     api_count: 1
     api_count_basis: split
     immediate_parent: walmart
     name: Flipkart
     relationship: acquisition
     score_band: thin
-    score_composite: 35.7
+    score_composite: 35.9
     slug: flipkart
     source: prose
   - &id002
     acquired: null
     agent_band: agent-aware
-    agent_score: 21.3
+    agent_score: 20.9
     api_count: 1
     api_count_basis: published
     immediate_parent: walmart
     name: PhonePe
     relationship: acquisition
     score_band: thin
-    score_composite: 27.7
+    score_composite: 27.2
     slug: phonepe
     source: prose
   label: Thin
@@ -78,7 +78,7 @@ member_bands:
     name: Eloquii
     relationship: product
     score_band: emerging
-    score_composite: 11.5
+    score_composite: 11.8
     slug: eloquii
     source: parent-company-property
   label: Emerging
@@ -97,7 +97,7 @@ member_bands:
     name: Myntra
     relationship: acquisition
     score_band: minimal
-    score_composite: 3.4
+    score_composite: 2.6
     slug: myntra
     source: prose
   - &id005
@@ -140,7 +140,7 @@ members:
 members_unrated: []
 name: Walmart
 overview: 'Walmart publishes its API surface across 6 provider profiles indexed on the APIs.io network,
-  of which 6 carry a rating. The rated members span 35.7 points, from 35.7 down to 0.0.
+  of which 6 carry a rating. The rated members span 35.9 points, from 35.9 down to 0.0.
 
 
   Its highest-rated surfaces are Flipkart, PhonePe, Eloquii, Myntra, Jet (Walmart).'
@@ -156,7 +156,7 @@ subfamilies:
   members:
   - name: Myntra
     score_band: minimal
-    score_composite: 3.4
+    score_composite: 2.6
     slug: myntra
   name: Flipkart
   on_network: true

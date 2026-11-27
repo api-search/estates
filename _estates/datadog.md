@@ -7,21 +7,21 @@ description: Datadog is a monitoring and analytics platform that helps organizat
   platform enables companies to track performance metrics, troubleshoot issues, and optimize their systems
   for peak efficiency.
 estate_rating:
-  agent_avg: 18.5
+  agent_avg: 19.5
   agent_band: emerging
   agent_native: 0
-  agent_raw: 25.0
+  agent_raw: 25.7
   agent_ready: 1
   band: thin
-  best: 82.0
-  composite_avg: 32.4
+  best: 81.0
+  composite_avg: 33.0
   composite_band: thin
-  composite_raw: 44.6
+  composite_raw: 43.9
   developing: 1
   exemplar: 1
-  rating: 26.8
+  rating: 27.6
   scored: 5
-  spread: 82.0
+  spread: 81.0
   strength: 6
   strong: 1
   worst: 0.0
@@ -38,14 +38,14 @@ member_bands:
   - &id001
     acquired: null
     agent_band: agent-ready
-    agent_score: 55.0
+    agent_score: 54.2
     api_count: 2
     api_count_basis: published
     immediate_parent: datadog
     name: Datadog APM
     relationship: product
     score_band: exemplar
-    score_composite: 82.0
+    score_composite: 81.0
     slug: datadog-apm
     source: declared
   label: Exemplar
@@ -57,14 +57,14 @@ member_bands:
   - &id002
     acquired: null
     agent_band: agent-aware
-    agent_score: 26.4
+    agent_score: 25.8
     api_count: 1
     api_count_basis: published
     immediate_parent: datadog
     name: Metaplane
     relationship: acquisition
     score_band: strong
-    score_composite: 62.5
+    score_composite: 60.5
     slug: metaplane
     source: prose
   label: Strong
@@ -83,7 +83,7 @@ member_bands:
     name: Adaptive ML
     relationship: product
     score_band: developing
-    score_composite: 41.4
+    score_composite: 40.5
     slug: adaptive-ml
     source: parent-company-property
   label: Developing
@@ -95,14 +95,14 @@ member_bands:
   - &id004
     acquired: null
     agent_band: agent-aware
-    agent_score: 19.0
+    agent_score: 23.9
     api_count: 1
     api_count_basis: published
     immediate_parent: datadog
     name: Quickwit
     relationship: acquisition
     score_band: thin
-    score_composite: 37.3
+    score_composite: 37.5
     slug: quickwit
     source: prose
   label: Thin
@@ -137,7 +137,7 @@ members:
 members_unrated: []
 name: Datadog
 overview: 'Datadog publishes its API surface across 5 provider profiles indexed on the APIs.io network,
-  of which 5 carry a rating. The rated members span 82.0 points, from 82.0 down to 0.0.
+  of which 5 carry a rating. The rated members span 81.0 points, from 81.0 down to 0.0.
 
 
   Its highest-rated surfaces are Datadog APM, Metaplane, Adaptive ML, Quickwit, Sqreen.'

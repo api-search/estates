@@ -6,21 +6,21 @@ description: Nvidia is a Fortune 500 company that provides developer APIs and in
   and inference, and graphics. The platform includes APIs for CUDA, TensorRT, Omniverse, and cloud GPU
   services.
 estate_rating:
-  agent_avg: 6.5
+  agent_avg: 7.2
   agent_band: minimal
   agent_native: 0
-  agent_raw: 3.8
+  agent_raw: 4.2
   agent_ready: 0
-  band: minimal
-  best: 45.2
-  composite_avg: 12.1
+  band: emerging
+  best: 44.4
+  composite_avg: 12.7
   composite_band: emerging
-  composite_raw: 8.1
+  composite_raw: 8.0
   developing: 1
   exemplar: 0
-  rating: 9.9
+  rating: 10.5
   scored: 10
-  spread: 45.2
+  spread: 44.4
   strength: 1
   strong: 0
   worst: 0.0
@@ -37,14 +37,14 @@ member_bands:
   - &id001
     acquired: 2024
     agent_band: agent-aware
-    agent_score: 27.0
+    agent_score: 27.5
     api_count: 1
     api_count_basis: published
     immediate_parent: nvidia
     name: NVIDIA Run:ai
     relationship: acquisition
     score_band: developing
-    score_composite: 45.2
+    score_composite: 44.4
     slug: runai
     source: declared
   label: Developing
@@ -56,40 +56,40 @@ member_bands:
   - &id002
     acquired: 2025
     agent_band: human-only
-    agent_score: 1.9
+    agent_score: 2.9
     api_count: 1
     api_count_basis: split
     immediate_parent: nvidia
     name: Lepton AI
     relationship: acquisition
     score_band: minimal
-    score_composite: 10.8
+    score_composite: 10.7
     slug: lepton-ai
     source: declared
   - &id003
     acquired: null
     agent_band: agent-aware
-    agent_score: 8.6
+    agent_score: 9.5
     api_count: 0
     api_count_basis: split
     immediate_parent: nvidia
     name: Cumulus Networks
     relationship: acquisition
     score_band: minimal
-    score_composite: 6.0
+    score_composite: 6.1
     slug: cumulus-networks
     source: declared
   - &id004
     acquired: 2022
     agent_band: human-only
-    agent_score: 0.0
+    agent_score: 1.1
     api_count: 0
     api_count_basis: split
     immediate_parent: nvidia
     name: Excelero Storage
     relationship: acquisition
     score_band: minimal
-    score_composite: 4.5
+    score_composite: 5.2
     slug: excelero-storage
     source: declared
   - &id005
@@ -102,10 +102,23 @@ member_bands:
     name: Deci AI
     relationship: acquisition
     score_band: minimal
-    score_composite: 4.3
+    score_composite: 4.6
     slug: deci-ai
     source: declared
   - &id006
+    acquired: null
+    agent_band: human-only
+    agent_score: 1.1
+    api_count: 0
+    api_count_basis: split
+    immediate_parent: nvidia
+    name: SwiftStack
+    relationship: acquisition
+    score_band: minimal
+    score_composite: 3.3
+    slug: swiftstack
+    source: declared
+  - &id007
     acquired: 2024
     agent_band: human-only
     agent_score: 0.0
@@ -115,10 +128,10 @@ member_bands:
     name: Augtera Networks
     relationship: acquisition
     score_band: minimal
-    score_composite: 3.7
+    score_composite: 3.2
     slug: augtera-networks
     source: declared
-  - &id007
+  - &id008
     acquired: 2021
     agent_band: human-only
     agent_score: 0.0
@@ -128,21 +141,8 @@ member_bands:
     name: DeepMap
     relationship: acquisition
     score_band: minimal
-    score_composite: 3.4
-    slug: deepmap
-    source: declared
-  - &id008
-    acquired: null
-    agent_band: human-only
-    agent_score: 0.0
-    api_count: 0
-    api_count_basis: split
-    immediate_parent: nvidia
-    name: SwiftStack
-    relationship: acquisition
-    score_band: minimal
     score_composite: 2.6
-    slug: swiftstack
+    slug: deepmap
     source: declared
   - &id009
     acquired: 2011
@@ -188,7 +188,7 @@ members:
 members_unrated: []
 name: Nvidia
 overview: 'Nvidia publishes its API surface across 10 provider profiles indexed on the APIs.io network,
-  of which 10 carry a rating. The rated members span 45.2 points, from 45.2 down to 0.0.
+  of which 10 carry a rating. The rated members span 44.4 points, from 44.4 down to 0.0.
 
 
   Its highest-rated surfaces are NVIDIA Run:ai, Lepton AI, Cumulus Networks, Excelero Storage, Deci AI.'

@@ -6,24 +6,24 @@ description: Bloomberg delivers business and markets news, data, analysis, and v
   BLPAPI, Server API, and the Hypermedia API for programmatic access to market data, analytics, and enterprise
   services.
 estate_rating:
-  agent_avg: 6.5
+  agent_avg: 6.7
   agent_band: minimal
   agent_native: 0
   agent_raw: 5.7
-  agent_ready: 1
+  agent_ready: 2
   band: emerging
-  best: 49.0
-  composite_avg: 22.6
+  best: 50.7
+  composite_avg: 23.1
   composite_band: emerging
-  composite_raw: 22.9
-  developing: 2
+  composite_raw: 23.3
+  developing: 4
   exemplar: 0
-  rating: 16.2
+  rating: 16.5
   scored: 34
-  spread: 39.7
-  strength: 2
+  spread: 40.1
+  strength: 4
   strong: 0
-  worst: 9.3
+  worst: 10.6
 estate_root: null
 estate_root_name: null
 image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/bloomberg.png
@@ -32,77 +32,77 @@ layout: estate
 member_bands:
 - band: developing
   blurb: Usable, with meaningful gaps to close
-  count: 2
+  count: 4
   items:
   - &id001
     acquired: null
     agent_band: agent-ready
-    agent_score: 33.5
+    agent_score: 32.7
     api_count: 2
     api_count_basis: split
     immediate_parent: bloomberg
     name: Bloomberg Applications
     relationship: product
     score_band: developing
-    score_composite: 49.0
+    score_composite: 50.7
     slug: bloomberg-applications
     source: declared
   - &id002
     acquired: null
-    agent_band: agent-aware
-    agent_score: 25.4
+    agent_band: agent-ready
+    agent_score: 30.2
     api_count: 3
     api_count_basis: published
     immediate_parent: bloomberg
     name: Bloomberg AIM
     relationship: product
     score_band: developing
-    score_composite: 45.0
+    score_composite: 46.1
     slug: bloomberg-aim
     source: declared
-  label: Developing
-  open: false
-- band: thin
-  blurb: Limited public surface area
-  count: 7
-  items:
   - &id003
     acquired: null
     agent_band: agent-aware
-    agent_score: 27.0
+    agent_score: 26.4
     api_count: 1
     api_count_basis: published
     immediate_parent: bloomberg
     name: Bloomberg EMSX
     relationship: product
-    score_band: thin
-    score_composite: 38.6
+    score_band: developing
+    score_composite: 39.4
     slug: bloomberg-emsx
     source: declared
   - &id004
     acquired: null
     agent_band: agent-aware
-    agent_score: 26.0
+    agent_score: 25.5
     api_count: 4
     api_count_basis: published
     immediate_parent: bloomberg
     name: Bloomberg Buyside Enterprise Solutions
     relationship: product
-    score_band: thin
-    score_composite: 38.5
+    score_band: developing
+    score_composite: 39.3
     slug: bloomberg-buyside-enterprise-solutions
     source: declared
+  label: Developing
+  open: false
+- band: thin
+  blurb: Limited public surface area
+  count: 5
+  items:
   - &id005
     acquired: null
     agent_band: agent-aware
-    agent_score: 16.2
+    agent_score: 15.8
     api_count: 2
     api_count_basis: split
     immediate_parent: bloomberg
     name: Bloomberg Data Sets
     relationship: product
     score_band: thin
-    score_composite: 34.7
+    score_composite: 36.5
     slug: bloomberg-data-sets
     source: declared
   - &id006
@@ -115,47 +115,47 @@ member_bands:
     name: Bloomberg News
     relationship: product
     score_band: thin
-    score_composite: 33.3
+    score_composite: 33.7
     slug: bloomberg-news
     source: declared
   - &id007
     acquired: null
     agent_band: agent-aware
-    agent_score: 16.2
+    agent_score: 15.8
     api_count: 2
     api_count_basis: split
     immediate_parent: bloomberg
     name: Bloomberg Data Workflows
     relationship: product
     score_band: thin
-    score_composite: 31.4
+    score_composite: 33.5
     slug: bloomberg-data-workflows
     source: declared
   - &id008
     acquired: null
-    agent_band: human-only
-    agent_score: 1.9
-    api_count: 9
-    api_count_basis: split
-    immediate_parent: bloomberg
-    name: Bloomberg Professional Service
-    relationship: product
-    score_band: thin
-    score_composite: 29.7
-    slug: bloomberg-professional-service
-    source: declared
-  - &id009
-    acquired: null
     agent_band: agent-aware
-    agent_score: 16.9
+    agent_score: 16.5
     api_count: 2
     api_count_basis: split
     immediate_parent: bloomberg
     name: Bloomberg Data
     relationship: product
     score_band: thin
-    score_composite: 28.6
+    score_composite: 31.9
     slug: bloomberg-data
+    source: declared
+  - &id009
+    acquired: null
+    agent_band: human-only
+    agent_score: 1.8
+    api_count: 9
+    api_count_basis: split
+    immediate_parent: bloomberg
+    name: Bloomberg Professional Service
+    relationship: product
+    score_band: thin
+    score_composite: 29.4
+    slug: bloomberg-professional-service
     source: declared
   label: Thin
   open: false
@@ -166,14 +166,14 @@ member_bands:
   - &id010
     acquired: null
     agent_band: agent-aware
-    agent_score: 13.6
+    agent_score: 13.3
     api_count: 3
     api_count_basis: split
     immediate_parent: bloomberg
     name: Bloomberg Proprietary Technologies
     relationship: product
     score_band: emerging
-    score_composite: 23.9
+    score_composite: 24.3
     slug: bloomberg-proprietary-technologies
     source: declared
   - &id011
@@ -186,7 +186,7 @@ member_bands:
     name: Bloomberg Intelligence
     relationship: product
     score_band: emerging
-    score_composite: 22.8
+    score_composite: 23.2
     slug: bloomberg-intelligence
     source: declared
   - &id012
@@ -199,7 +199,7 @@ member_bands:
     name: Bloomberg Terminal
     relationship: product
     score_band: emerging
-    score_composite: 21.7
+    score_composite: 22.0
     slug: bloomberg-terminal
     source: declared
   - &id013
@@ -212,7 +212,7 @@ member_bands:
     name: Bloomberg Products and Platforms
     relationship: product
     score_band: emerging
-    score_composite: 20.2
+    score_composite: 21.3
     slug: bloomberg-products-and-platforms
     source: declared
   - &id014
@@ -225,7 +225,7 @@ member_bands:
     name: Bloomberg Enterprise
     relationship: product
     score_band: emerging
-    score_composite: 19.3
+    score_composite: 19.7
     slug: bloomberg-enterprise
     source: declared
   - &id015
@@ -245,6 +245,58 @@ member_bands:
     acquired: null
     agent_band: human-only
     agent_score: 0.6
+    api_count: 3
+    api_count_basis: split
+    immediate_parent: bloomberg
+    name: Bloomberg Platform
+    relationship: product
+    score_band: emerging
+    score_composite: 18.3
+    slug: bloomberg-platform
+    source: declared
+  - &id017
+    acquired: null
+    agent_band: human-only
+    agent_score: 0.6
+    api_count: 3
+    api_count_basis: split
+    immediate_parent: bloomberg
+    name: Bloomberg Financial Solutions
+    relationship: product
+    score_band: emerging
+    score_composite: 18.2
+    slug: bloomberg-financial-solutions
+    source: declared
+  - &id018
+    acquired: null
+    agent_band: human-only
+    agent_score: 0.6
+    api_count: 3
+    api_count_basis: split
+    immediate_parent: bloomberg
+    name: Bloomberg Product Suite
+    relationship: product
+    score_band: emerging
+    score_composite: 18.2
+    slug: bloomberg-product-suite
+    source: declared
+  - &id019
+    acquired: null
+    agent_band: human-only
+    agent_score: 0.6
+    api_count: 2
+    api_count_basis: split
+    immediate_parent: bloomberg
+    name: Bloomberg Excel Plug-ins
+    relationship: product
+    score_band: emerging
+    score_composite: 18.0
+    slug: bloomberg-excel-plug-ins
+    source: declared
+  - &id020
+    acquired: null
+    agent_band: human-only
+    agent_score: 0.6
     api_count: 2
     api_count_basis: split
     immediate_parent: bloomberg
@@ -254,7 +306,7 @@ member_bands:
     score_composite: 18.0
     slug: bloomberg-television-and-radio
     source: declared
-  - &id017
+  - &id021
     acquired: null
     agent_band: human-only
     agent_score: 0.6
@@ -267,33 +319,7 @@ member_bands:
     score_composite: 18.0
     slug: bloomberg-tv
     source: declared
-  - &id018
-    acquired: null
-    agent_band: human-only
-    agent_score: 0.6
-    api_count: 2
-    api_count_basis: split
-    immediate_parent: bloomberg
-    name: Bloomberg Excel Plug-ins
-    relationship: product
-    score_band: emerging
-    score_composite: 17.9
-    slug: bloomberg-excel-plug-ins
-    source: declared
-  - &id019
-    acquired: null
-    agent_band: human-only
-    agent_score: 0.6
-    api_count: 3
-    api_count_basis: split
-    immediate_parent: bloomberg
-    name: Bloomberg Platform
-    relationship: product
-    score_band: emerging
-    score_composite: 17.9
-    slug: bloomberg-platform
-    source: declared
-  - &id020
+  - &id022
     acquired: null
     agent_band: human-only
     agent_score: 0.6
@@ -306,33 +332,20 @@ member_bands:
     score_composite: 17.9
     slug: bloomberg-valuation-service-bval
     source: declared
-  - &id021
-    acquired: null
-    agent_band: human-only
-    agent_score: 0.6
-    api_count: 3
-    api_count_basis: split
-    immediate_parent: bloomberg
-    name: Bloomberg Financial Solutions
-    relationship: product
-    score_band: emerging
-    score_composite: 17.8
-    slug: bloomberg-financial-solutions
-    source: declared
-  - &id022
-    acquired: null
-    agent_band: human-only
-    agent_score: 0.6
-    api_count: 3
-    api_count_basis: split
-    immediate_parent: bloomberg
-    name: Bloomberg Product Suite
-    relationship: product
-    score_band: emerging
-    score_composite: 17.8
-    slug: bloomberg-product-suite
-    source: declared
   - &id023
+    acquired: null
+    agent_band: human-only
+    agent_score: 0.6
+    api_count: 2
+    api_count_basis: split
+    immediate_parent: bloomberg
+    name: Bloomberg Media Platforms
+    relationship: product
+    score_band: emerging
+    score_composite: 17.7
+    slug: bloomberg-media-platforms
+    source: declared
+  - &id024
     acquired: null
     agent_band: human-only
     agent_score: 0.6
@@ -345,7 +358,7 @@ member_bands:
     score_composite: 17.6
     slug: bloomberg-esg-products
     source: declared
-  - &id024
+  - &id025
     acquired: null
     agent_band: human-only
     agent_score: 0.6
@@ -358,7 +371,7 @@ member_bands:
     score_composite: 17.6
     slug: bloomberg-indices
     source: declared
-  - &id025
+  - &id026
     acquired: null
     agent_band: human-only
     agent_score: 0.6
@@ -371,33 +384,7 @@ member_bands:
     score_composite: 17.6
     slug: bloomberg-sustainable-finance-products
     source: declared
-  - &id026
-    acquired: null
-    agent_band: human-only
-    agent_score: 0.6
-    api_count: 3
-    api_count_basis: split
-    immediate_parent: bloomberg
-    name: Bloomberg Tradebook
-    relationship: product
-    score_band: emerging
-    score_composite: 17.5
-    slug: bloomberg-tradebook
-    source: declared
   - &id027
-    acquired: null
-    agent_band: human-only
-    agent_score: 0.6
-    api_count: 2
-    api_count_basis: split
-    immediate_parent: bloomberg
-    name: Bloomberg Media Platforms
-    relationship: product
-    score_band: emerging
-    score_composite: 17.4
-    slug: bloomberg-media-platforms
-    source: declared
-  - &id028
     acquired: null
     agent_band: human-only
     agent_score: 0.6
@@ -410,20 +397,7 @@ member_bands:
     score_composite: 17.3
     slug: bloomberg-tax-btax
     source: declared
-  - &id029
-    acquired: null
-    agent_band: human-only
-    agent_score: 0.6
-    api_count: 2
-    api_count_basis: split
-    immediate_parent: bloomberg
-    name: Bloomberg Index Solutions Limited (BISL)
-    relationship: product
-    score_band: emerging
-    score_composite: 17.1
-    slug: bloomberg-index-solutions-limited-bisl
-    source: declared
-  - &id030
+  - &id028
     acquired: null
     agent_band: human-only
     agent_score: 0.6
@@ -436,7 +410,7 @@ member_bands:
     score_composite: 17.1
     slug: bloomberg-instant-messaging
     source: declared
-  - &id031
+  - &id029
     acquired: null
     agent_band: human-only
     agent_score: 0.6
@@ -449,7 +423,7 @@ member_bands:
     score_composite: 17.1
     slug: bloomberg-message
     source: declared
-  - &id032
+  - &id030
     acquired: null
     agent_band: human-only
     agent_score: 0.6
@@ -462,7 +436,20 @@ member_bands:
     score_composite: 17.1
     slug: bloomberg-query-language-bql
     source: declared
-  - &id033
+  - &id031
+    acquired: null
+    agent_band: human-only
+    agent_score: 0.6
+    api_count: 3
+    api_count_basis: split
+    immediate_parent: bloomberg
+    name: Bloomberg Tradebook
+    relationship: product
+    score_band: emerging
+    score_composite: 15.5
+    slug: bloomberg-tradebook
+    source: declared
+  - &id032
     acquired: null
     agent_band: human-only
     agent_score: 0.6
@@ -474,6 +461,19 @@ member_bands:
     score_band: emerging
     score_composite: 15.4
     slug: bloomberg-tax-research
+    source: declared
+  - &id033
+    acquired: null
+    agent_band: human-only
+    agent_score: 0.6
+    api_count: 2
+    api_count_basis: split
+    immediate_parent: bloomberg
+    name: Bloomberg Index Solutions Limited (BISL)
+    relationship: product
+    score_band: emerging
+    score_composite: 15.0
+    slug: bloomberg-index-solutions-limited-bisl
     source: declared
   label: Emerging
   open: false
@@ -491,7 +491,7 @@ member_bands:
     name: Second Measure
     relationship: acquisition
     score_band: minimal
-    score_composite: 9.3
+    score_composite: 10.6
     slug: second-measure
     source: declared
   label: Minimal
@@ -536,7 +536,7 @@ members:
 members_unrated: []
 name: Bloomberg
 overview: 'Bloomberg publishes its API surface across 34 provider profiles indexed on the APIs.io network,
-  of which 34 carry a rating. The rated members span 39.7 points, from 49.0 down to 9.3.
+  of which 34 carry a rating. The rated members span 40.1 points, from 50.7 down to 10.6.
 
 
   Its highest-rated surfaces are Bloomberg Applications, Bloomberg AIM, Bloomberg EMSX, Bloomberg Buyside

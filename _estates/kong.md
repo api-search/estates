@@ -9,49 +9,49 @@ description: Kong is the AI Connectivity Company. Its platform spans Kong Gatewa
   and Kong Insomnia (API design and testing). Together they unify governance across APIs, real-time event
   streams, LLM calls, MCP tools, and agent-to-agent communication for the agentic era.
 estate_rating:
-  agent_avg: 13.0
+  agent_avg: 14.5
   agent_band: emerging
   agent_native: 0
-  agent_raw: 14.9
+  agent_raw: 16.6
   agent_ready: 0
   band: emerging
-  best: 52.3
-  composite_avg: 27.7
+  best: 57.5
+  composite_avg: 29.6
   composite_band: thin
-  composite_raw: 40.3
-  developing: 1
+  composite_raw: 42.0
+  developing: 0
   exemplar: 0
-  rating: 21.8
+  rating: 23.6
   scored: 3
-  spread: 20.6
-  strength: 1
-  strong: 0
-  worst: 31.7
+  spread: 25.5
+  strength: 2
+  strong: 1
+  worst: 32.0
 estate_root: null
 estate_root_name: null
 image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/kong.png
 is_subfamily: false
 layout: estate
 member_bands:
-- band: developing
-  blurb: Usable, with meaningful gaps to close
+- band: strong
+  blurb: Solid coverage with minor gaps
   count: 1
   items:
   - &id001
     acquired: 2019
     agent_band: agent-aware
-    agent_score: 20.5
+    agent_score: 20.6
     api_count: 1
     api_count_basis: published
     immediate_parent: kong
     name: Insomnia
     relationship: acquisition
-    score_band: developing
-    score_composite: 52.3
+    score_band: strong
+    score_composite: 57.5
     slug: insomnia
     source: declared
-  label: Developing
-  open: false
+  label: Strong
+  open: true
 - band: thin
   blurb: Limited public surface area
   count: 2
@@ -66,20 +66,20 @@ member_bands:
     name: Kong AI Gateway
     relationship: product
     score_band: thin
-    score_composite: 37.0
+    score_composite: 36.6
     slug: kong-ai-gateway
     source: declared
   - &id003
     acquired: 2025
     agent_band: agent-aware
-    agent_score: 20.6
+    agent_score: 25.5
     api_count: 1
     api_count_basis: published
     immediate_parent: kong
     name: OpenMeter
     relationship: acquisition
     score_band: thin
-    score_composite: 31.7
+    score_composite: 32.0
     slug: openmeter
     source: declared
   label: Thin
@@ -93,7 +93,7 @@ members:
 members_unrated: []
 name: Kong
 overview: 'Kong publishes its API surface across 3 provider profiles indexed on the APIs.io network, of
-  which 3 carry a rating. The rated members span 20.6 points, from 52.3 down to 31.7.
+  which 3 carry a rating. The rated members span 25.5 points, from 57.5 down to 32.0.
 
 
   Its highest-rated surfaces are Insomnia, Kong AI Gateway, OpenMeter.'

@@ -3,21 +3,21 @@ api_total: 3
 category: Estates
 description: Collection of Apple's public APIs and developer resources.
 estate_rating:
-  agent_avg: 6.2
+  agent_avg: 6.5
   agent_band: minimal
   agent_native: 0
   agent_raw: 3.8
   agent_ready: 0
   band: emerging
-  best: 69.6
-  composite_avg: 13.3
+  best: 67.9
+  composite_avg: 13.7
   composite_band: emerging
-  composite_raw: 10.5
+  composite_raw: 10.2
   developing: 0
   exemplar: 1
-  rating: 10.5
+  rating: 10.8
   scored: 12
-  spread: 69.6
+  spread: 67.9
   strength: 3
   strong: 0
   worst: 0.0
@@ -34,14 +34,14 @@ member_bands:
   - &id001
     acquired: null
     agent_band: agent-aware
-    agent_score: 25.2
+    agent_score: 24.7
     api_count: 1
     api_count_basis: published
     immediate_parent: apple
     name: Apple CloudKit
     relationship: product
     score_band: exemplar
-    score_composite: 69.6
+    score_composite: 67.9
     slug: cloudkit
     source: declared
   label: Exemplar
@@ -53,14 +53,14 @@ member_bands:
   - &id002
     acquired: null
     agent_band: agent-aware
-    agent_score: 20.7
+    agent_score: 20.3
     api_count: 1
     api_count_basis: published
     immediate_parent: apple
     name: Shazam
     relationship: product
     score_band: thin
-    score_composite: 38.7
+    score_composite: 37.2
     slug: shazam
     source: parent-company-property
   label: Thin
@@ -79,7 +79,7 @@ member_bands:
     name: Silk Labs
     relationship: acquisition
     score_band: emerging
-    score_composite: 12.1
+    score_composite: 11.9
     slug: silk-labs
     source: prose
   label: Emerging
@@ -245,7 +245,7 @@ members:
 members_unrated: []
 name: Apple
 overview: 'Apple publishes its API surface across 13 provider profiles indexed on the APIs.io network,
-  of which 13 carry a rating. The rated members span 69.6 points, from 69.6 down to 0.0.
+  of which 13 carry a rating. The rated members span 67.9 points, from 67.9 down to 0.0.
 
 
   Its highest-rated surfaces are Apple CloudKit, Shazam, Silk Labs, Drishti, Siri.'

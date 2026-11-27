@@ -7,21 +7,21 @@ description: Spotify is the world's leading music streaming platform with 600M+ 
   OAuth 2.0 with scopes for user-authorized access. The API underwent significant changes in February
   2026 with new generic library endpoints and streamlined playlist management.
 estate_rating:
-  agent_avg: 8.9
-  agent_band: minimal
+  agent_avg: 11.0
+  agent_band: emerging
   agent_native: 0
-  agent_raw: 5.2
-  agent_ready: 0
+  agent_raw: 8.2
+  agent_ready: 1
   band: emerging
-  best: 34.0
-  composite_avg: 16.2
+  best: 33.6
+  composite_avg: 17.0
   composite_band: emerging
-  composite_raw: 11.1
+  composite_raw: 10.7
   developing: 0
   exemplar: 0
-  rating: 13.3
+  rating: 14.6
   scored: 4
-  spread: 34.0
+  spread: 33.6
   strength: 0
   strong: 0
   worst: 0.0
@@ -37,15 +37,15 @@ member_bands:
   items:
   - &id001
     acquired: null
-    agent_band: agent-aware
-    agent_score: 20.7
+    agent_band: agent-ready
+    agent_score: 32.7
     api_count: 1
     api_count_basis: published
     immediate_parent: spotify
     name: Megaphone
     relationship: acquisition
     score_band: thin
-    score_composite: 34.0
+    score_composite: 33.6
     slug: megaphone
     source: prose
   label: Thin
@@ -64,7 +64,7 @@ member_bands:
     name: SoundBetter
     relationship: product
     score_band: minimal
-    score_composite: 7.1
+    score_composite: 6.7
     slug: soundbetter
     source: parent-company-property
   - &id003
@@ -77,7 +77,7 @@ member_bands:
     name: Cord Project
     relationship: acquisition
     score_band: minimal
-    score_composite: 3.4
+    score_composite: 2.6
     slug: cordproject
     source: prose
   - &id004
@@ -139,7 +139,7 @@ members:
 members_unrated: []
 name: Spotify
 overview: 'Spotify publishes its API surface across 6 provider profiles indexed on the APIs.io network,
-  of which 6 carry a rating. The rated members span 34.0 points, from 34.0 down to 0.0.
+  of which 6 carry a rating. The rated members span 33.6 points, from 33.6 down to 0.0.
 
 
   Its highest-rated surfaces are Megaphone, SoundBetter, Cord Project, The Echo Nest, Betty Labs.'

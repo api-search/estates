@@ -6,21 +6,21 @@ description: Verizon is a leading telecommunications company providing wireless,
   5G edge computing, TM Forum service management, dynamic network bandwidth, and communications platform
   APIs for contact center and SMS solutions.
 estate_rating:
-  agent_avg: 9.1
+  agent_avg: 9.6
   agent_band: minimal
   agent_native: 0
-  agent_raw: 6.8
+  agent_raw: 6.7
   agent_ready: 1
   band: emerging
-  best: 46.2
-  composite_avg: 17.0
+  best: 48.9
+  composite_avg: 18.3
   composite_band: emerging
-  composite_raw: 14.4
+  composite_raw: 15.2
   developing: 1
   exemplar: 0
-  rating: 13.8
+  rating: 14.8
   scored: 6
-  spread: 46.2
+  spread: 48.9
   strength: 1
   strong: 0
   worst: 0.0
@@ -37,14 +37,14 @@ member_bands:
   - &id001
     acquired: null
     agent_band: agent-ready
-    agent_score: 36.1
+    agent_score: 35.3
     api_count: 1
     api_count_basis: published
     immediate_parent: verizon
     name: AOL
     relationship: acquisition
     score_band: developing
-    score_composite: 46.2
+    score_composite: 48.9
     slug: aol
     source: prose
   label: Developing
@@ -63,7 +63,7 @@ member_bands:
     name: TechCrunch
     relationship: product
     score_band: emerging
-    score_composite: 20.3
+    score_composite: 21.5
     slug: techcrunch
     source: parent-company-property
   - &id003
@@ -76,7 +76,7 @@ member_bands:
     name: Starry
     relationship: acquisition
     score_band: emerging
-    score_composite: 19.9
+    score_composite: 20.8
     slug: starry
     source: prose
   label: Emerging
@@ -172,7 +172,7 @@ members:
 members_unrated: []
 name: Verizon
 overview: 'Verizon publishes its API surface across 8 provider profiles indexed on the APIs.io network,
-  of which 8 carry a rating. The rated members span 46.2 points, from 46.2 down to 0.0.
+  of which 8 carry a rating. The rated members span 48.9 points, from 48.9 down to 0.0.
 
 
   Its highest-rated surfaces are AOL, TechCrunch, Starry, CloudSwitch, Outside.in.'
@@ -188,7 +188,7 @@ subfamilies:
   members:
   - name: TechCrunch
     score_band: emerging
-    score_composite: 20.3
+    score_composite: 21.5
     slug: techcrunch
   - name: Outside.in
     score_band: minimal

@@ -8,24 +8,24 @@ description: Sage provides cloud-based ERP, accounting, payroll, and HR software
   Sage Accounting API v3.1 is the current supported REST version with daily limits of 1,296,000 requests
   per app.
 estate_rating:
-  agent_avg: 10.8
+  agent_avg: 11.3
   agent_band: emerging
   agent_native: 0
-  agent_raw: 9.9
+  agent_raw: 9.7
   agent_ready: 0
   band: emerging
-  best: 35.6
-  composite_avg: 21.2
+  best: 34.3
+  composite_avg: 21.7
   composite_band: emerging
-  composite_raw: 22.0
+  composite_raw: 21.3
   developing: 0
   exemplar: 0
-  rating: 17.0
+  rating: 17.5
   scored: 6
-  spread: 32.7
+  spread: 32.3
   strength: 0
   strong: 0
-  worst: 2.9
+  worst: 2.0
 estate_root: null
 estate_root_name: null
 image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/sage.png
@@ -39,40 +39,40 @@ member_bands:
   - &id001
     acquired: null
     agent_band: agent-aware
-    agent_score: 25.4
+    agent_score: 24.9
     api_count: 1
     api_count_basis: published
     immediate_parent: sage
     name: Sage HR
     relationship: acquisition
     score_band: thin
-    score_composite: 35.6
+    score_composite: 34.3
     slug: sage-hr
     source: prose
   - &id002
     acquired: null
     agent_band: agent-aware
-    agent_score: 13.6
+    agent_score: 13.3
     api_count: 3
     api_count_basis: split
     immediate_parent: sage
     name: Sage X3
     relationship: product
     score_band: thin
-    score_composite: 28.7
+    score_composite: 27.7
     slug: sage-x3
     source: declared
   - &id003
     acquired: null
     agent_band: agent-aware
-    agent_score: 15.5
+    agent_score: 15.1
     api_count: 2
     api_count_basis: split
     immediate_parent: sage
     name: Sage Intacct
     relationship: product
     score_band: thin
-    score_composite: 26.3
+    score_composite: 26.5
     slug: sage-intacct
     source: declared
   label: Thin
@@ -91,7 +91,7 @@ member_bands:
     name: Sage Accounting
     relationship: product
     score_band: emerging
-    score_composite: 22.0
+    score_composite: 21.4
     slug: sage-accounting
     source: declared
   - &id005
@@ -104,7 +104,7 @@ member_bands:
     name: Anvyl
     relationship: product
     score_band: emerging
-    score_composite: 16.4
+    score_composite: 16.0
     slug: anvyl
     source: parent-company-property
   label: Emerging
@@ -123,7 +123,7 @@ member_bands:
     name: Folhamatic
     relationship: product
     score_band: minimal
-    score_composite: 2.9
+    score_composite: 2.0
     slug: folhamatic
     source: prose
   label: Minimal
@@ -140,7 +140,7 @@ members:
 members_unrated: []
 name: Sage
 overview: 'Sage publishes its API surface across 6 provider profiles indexed on the APIs.io network, of
-  which 6 carry a rating. The rated members span 32.7 points, from 35.6 down to 2.9.
+  which 6 carry a rating. The rated members span 32.3 points, from 34.3 down to 2.0.
 
 
   Its highest-rated surfaces are Sage HR, Sage X3, Sage Intacct, Sage Accounting, Anvyl.'

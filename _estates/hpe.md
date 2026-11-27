@@ -7,21 +7,21 @@ description: Hewlett Packard Enterprise (HPE) is a global edge-to-cloud technolo
   3.0 REST APIs covering compute, storage, networking, data services, identity, and workspace management,
   all authenticated via OAuth 2.0 client credentials and bearer tokens through a unified global API gateway.
 estate_rating:
-  agent_avg: 11.0
+  agent_avg: 11.9
   agent_band: emerging
   agent_native: 0
-  agent_raw: 10.8
+  agent_raw: 11.5
   agent_ready: 3
   band: emerging
-  best: 62.4
-  composite_avg: 19.9
+  best: 61.2
+  composite_avg: 20.0
   composite_band: emerging
-  composite_raw: 19.9
+  composite_raw: 19.3
   developing: 1
   exemplar: 0
-  rating: 16.3
+  rating: 16.8
   scored: 16
-  spread: 62.4
+  spread: 61.2
   strength: 5
   strong: 2
   worst: 0.0
@@ -38,27 +38,27 @@ member_bands:
   - &id001
     acquired: null
     agent_band: agent-ready
-    agent_score: 34.2
+    agent_score: 38.2
     api_count: 1
     api_count_basis: published
     immediate_parent: juniper
     name: Mist
     relationship: product
     score_band: strong
-    score_composite: 62.4
+    score_composite: 61.2
     slug: mist
     source: parent-company-property
   - &id002
     acquired: null
     agent_band: agent-ready
-    agent_score: 38.1
+    agent_score: 42.0
     api_count: 6
     api_count_basis: published
     immediate_parent: hpe
     name: Juniper Networks
     relationship: product
     score_band: strong
-    score_composite: 58.7
+    score_composite: 57.3
     slug: juniper
     source: declared
   label: Strong
@@ -70,14 +70,14 @@ member_bands:
   - &id003
     acquired: null
     agent_band: agent-ready
-    agent_score: 33.3
+    agent_score: 38.0
     api_count: 1
     api_count_basis: published
     immediate_parent: juniper
     name: Juniper Mist AI
     relationship: acquisition
     score_band: developing
-    score_composite: 47.5
+    score_composite: 45.4
     slug: mist-ai
     source: prose
   label: Developing
@@ -89,40 +89,40 @@ member_bands:
   - &id004
     acquired: 2020
     agent_band: agent-aware
-    agent_score: 25.2
+    agent_score: 24.6
     api_count: 1
     api_count_basis: split
     immediate_parent: juniper
     name: 128 Technology
     relationship: acquisition
     score_band: thin
-    score_composite: 37.0
+    score_composite: 36.8
     slug: 128-technology
     source: declared
   - &id005
     acquired: null
     agent_band: agent-aware
-    agent_score: 23.7
+    agent_score: 23.2
     api_count: 1
     api_count_basis: published
     immediate_parent: hpe
     name: SimpliVity
     relationship: product
     score_band: thin
-    score_composite: 32.7
+    score_composite: 31.8
     slug: simplivity
     source: declared
   - &id006
     acquired: null
     agent_band: agent-aware
-    agent_score: 15.5
+    agent_score: 15.1
     api_count: 1
     api_count_basis: split
     immediate_parent: hpe
     name: Pachyderm
     relationship: acquisition
     score_band: thin
-    score_composite: 26.6
+    score_composite: 27.8
     slug: pachyderm
     source: prose
   label: Thin
@@ -141,7 +141,7 @@ member_bands:
     name: Nimble Storage
     relationship: product
     score_band: emerging
-    score_composite: 18.0
+    score_composite: 17.4
     slug: nimble-storage
     source: parent-company-property
   - &id008
@@ -154,7 +154,7 @@ member_bands:
     name: 3PAR (HPE 3PAR StoreServ)
     relationship: product
     score_band: emerging
-    score_composite: 12.8
+    score_composite: 13.1
     slug: 3par
     source: prose
   label: Emerging
@@ -173,7 +173,7 @@ member_bands:
     name: BTI Systems (Juniper)
     relationship: product
     score_band: minimal
-    score_composite: 8.5
+    score_composite: 7.7
     slug: bti-systems-juniper
     source: declared
   - &id010
@@ -186,7 +186,7 @@ member_bands:
     name: Axis Security
     relationship: acquisition
     score_band: minimal
-    score_composite: 3.4
+    score_composite: 2.6
     slug: axis-security
     source: prose
   - &id011
@@ -199,7 +199,7 @@ member_bands:
     name: CloudPhysics
     relationship: product
     score_band: minimal
-    score_composite: 3.4
+    score_composite: 2.6
     slug: cloudphysics
     source: parent-company-property
   - &id012
@@ -212,7 +212,7 @@ member_bands:
     name: Cray
     relationship: product
     score_band: minimal
-    score_composite: 3.4
+    score_composite: 2.6
     slug: cray
     source: prose
   - &id013
@@ -225,7 +225,7 @@ member_bands:
     name: TidalScale
     relationship: acquisition
     score_band: minimal
-    score_composite: 3.4
+    score_composite: 2.6
     slug: tidalscale
     source: prose
   - &id014
@@ -311,7 +311,7 @@ members:
 members_unrated: []
 name: Hewlett Packard Enterprise
 overview: 'Hewlett Packard Enterprise publishes its API surface across 17 provider profiles indexed on
-  the APIs.io network, of which 17 carry a rating. The rated members span 62.4 points, from 62.4 down
+  the APIs.io network, of which 17 carry a rating. The rated members span 61.2 points, from 61.2 down
   to 0.0.
 
 
@@ -328,19 +328,19 @@ subfamilies:
   members:
   - name: Mist
     score_band: strong
-    score_composite: 62.4
+    score_composite: 61.2
     slug: mist
   - name: Juniper Mist AI
     score_band: developing
-    score_composite: 47.5
+    score_composite: 45.4
     slug: mist-ai
   - name: 128 Technology
     score_band: thin
-    score_composite: 37.0
+    score_composite: 36.8
     slug: 128-technology
   - name: BTI Systems (Juniper)
     score_band: minimal
-    score_composite: 8.5
+    score_composite: 7.7
     slug: bti-systems-juniper
   - name: Argon Networks
     score_band: minimal

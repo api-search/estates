@@ -4,21 +4,21 @@ category: Estates
 description: Collection of VMware APIs for cloud infrastructure, virtualization, and management solutions
   including vSphere, NSX, vCloud Director, Tanzu, and Aria operations.
 estate_rating:
-  agent_avg: 7.4
+  agent_avg: 8.3
   agent_band: minimal
   agent_native: 0
-  agent_raw: 5.6
+  agent_raw: 6.3
   agent_ready: 1
   band: emerging
-  best: 62.1
-  composite_avg: 15.1
+  best: 59.7
+  composite_avg: 15.3
   composite_band: emerging
-  composite_raw: 13.0
+  composite_raw: 12.4
   developing: 0
   exemplar: 0
-  rating: 12.0
+  rating: 12.5
   scored: 12
-  spread: 62.1
+  spread: 59.7
   strength: 2
   strong: 1
   worst: 0.0
@@ -35,14 +35,14 @@ member_bands:
   - &id001
     acquired: 2018
     agent_band: agent-ready
-    agent_score: 40.2
+    agent_score: 43.5
     api_count: 8
     api_count_basis: split
     immediate_parent: vmware
     name: CloudHealth
     relationship: acquisition
     score_band: strong
-    score_composite: 62.1
+    score_composite: 59.7
     slug: cloudhealth
     source: declared
   label: Strong
@@ -54,14 +54,14 @@ member_bands:
   - &id002
     acquired: null
     agent_band: agent-aware
-    agent_score: 19.0
+    agent_score: 23.9
     api_count: 2
     api_count_basis: published
     immediate_parent: vmware
     name: VMware Tanzu
     relationship: product
     score_band: thin
-    score_composite: 33.5
+    score_composite: 32.0
     slug: vmware-tanzu
     source: declared
   label: Thin
@@ -73,14 +73,14 @@ member_bands:
   - &id003
     acquired: 2020
     agent_band: agent-aware
-    agent_score: 5.4
+    agent_score: 5.3
     api_count: 1
     api_count_basis: split
     immediate_parent: vmware
     name: Lastline
     relationship: acquisition
     score_band: emerging
-    score_composite: 23.5
+    score_composite: 22.4
     slug: lastline
     source: declared
   - &id004
@@ -93,7 +93,7 @@ member_bands:
     name: Carbon Black
     relationship: acquisition
     score_band: emerging
-    score_composite: 19.1
+    score_composite: 18.5
     slug: carbon-black
     source: declared
   label: Emerging
@@ -112,7 +112,7 @@ member_bands:
     name: AVI Networks
     relationship: acquisition
     score_band: minimal
-    score_composite: 7.6
+    score_composite: 7.0
     slug: avi-networks
     source: declared
   - &id006
@@ -125,7 +125,7 @@ member_bands:
     name: SpringSource
     relationship: acquisition
     score_band: minimal
-    score_composite: 5.3
+    score_composite: 4.5
     slug: springsource
     source: declared
   - &id007
@@ -226,7 +226,7 @@ members:
 members_unrated: []
 name: VMware
 overview: 'VMware publishes its API surface across 12 provider profiles indexed on the APIs.io network,
-  of which 12 carry a rating. The rated members span 62.1 points, from 62.1 down to 0.0.
+  of which 12 carry a rating. The rated members span 59.7 points, from 59.7 down to 0.0.
 
 
   Its highest-rated surfaces are CloudHealth, VMware Tanzu, Lastline, Carbon Black, AVI Networks.'

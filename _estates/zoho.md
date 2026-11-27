@@ -5,21 +5,21 @@ description: Zoho is a comprehensive cloud software suite offering 55+ integrate
   for sales, marketing, customer service, finance, HR, collaboration, and custom solutions, trusted by
   over 130 million users worldwide.
 estate_rating:
-  agent_avg: 21.9
+  agent_avg: 21.8
   agent_band: emerging
   agent_native: 0
-  agent_raw: 24.7
-  agent_ready: 7
+  agent_raw: 24.2
+  agent_ready: 6
   band: thin
-  best: 86.0
-  composite_avg: 34.8
+  best: 85.4
+  composite_avg: 35.4
   composite_band: thin
-  composite_raw: 38.8
+  composite_raw: 39.1
   developing: 4
   exemplar: 1
-  rating: 29.6
+  rating: 30.0
   scored: 18
-  spread: 66.4
+  spread: 65.8
   strength: 9
   strong: 1
   worst: 19.6
@@ -36,14 +36,14 @@ member_bands:
   - &id001
     acquired: null
     agent_band: agent-ready
-    agent_score: 44.2
+    agent_score: 43.3
     api_count: 105
     api_count_basis: published
     immediate_parent: zoho
     name: Zoho CRM
     relationship: product
     score_band: exemplar
-    score_composite: 86.0
+    score_composite: 85.4
     slug: zoho-crm
     source: declared
   label: Exemplar
@@ -55,14 +55,14 @@ member_bands:
   - &id002
     acquired: null
     agent_band: agent-ready
-    agent_score: 33.5
+    agent_score: 32.7
     api_count: 2
     api_count_basis: split
     immediate_parent: zoho
     name: Zoho Campaigns
     relationship: product
     score_band: strong
-    score_composite: 63.4
+    score_composite: 64.5
     slug: zoho-campaigns
     source: declared
   label: Strong
@@ -74,53 +74,53 @@ member_bands:
   - &id003
     acquired: null
     agent_band: agent-aware
-    agent_score: 23.0
-    api_count: 37
-    api_count_basis: published
-    immediate_parent: zoho
-    name: Zoho Inventory
-    relationship: product
-    score_band: developing
-    score_composite: 48.1
-    slug: zoho-inventory
-    source: declared
-  - &id004
-    acquired: null
-    agent_band: agent-ready
-    agent_score: 35.6
-    api_count: 22
-    api_count_basis: published
-    immediate_parent: zoho
-    name: Zoho Cliq
-    relationship: product
-    score_band: developing
-    score_composite: 47.7
-    slug: zoho-cliq
-    source: declared
-  - &id005
-    acquired: null
-    agent_band: agent-aware
-    agent_score: 18.9
+    agent_score: 18.6
     api_count: 1
     api_count_basis: published
     immediate_parent: zoho
     name: Zoho Books
     relationship: product
     score_band: developing
-    score_composite: 45.5
+    score_composite: 47.5
     slug: zoho-books
+    source: declared
+  - &id004
+    acquired: null
+    agent_band: agent-aware
+    agent_score: 22.5
+    api_count: 37
+    api_count_basis: published
+    immediate_parent: zoho
+    name: Zoho Inventory
+    relationship: product
+    score_band: developing
+    score_composite: 47.0
+    slug: zoho-inventory
+    source: declared
+  - &id005
+    acquired: null
+    agent_band: agent-ready
+    agent_score: 34.9
+    api_count: 22
+    api_count_basis: published
+    immediate_parent: zoho
+    name: Zoho Cliq
+    relationship: product
+    score_band: developing
+    score_composite: 46.7
+    slug: zoho-cliq
     source: declared
   - &id006
     acquired: null
     agent_band: agent-aware
-    agent_score: 25.5
+    agent_score: 25.0
     api_count: 1
     api_count_basis: published
     immediate_parent: zoho
     name: Zoho People
     relationship: product
     score_band: developing
-    score_composite: 40.1
+    score_composite: 41.4
     slug: zoho-people
     source: declared
   label: Developing
@@ -132,132 +132,132 @@ member_bands:
   - &id007
     acquired: null
     agent_band: agent-ready
-    agent_score: 30.2
+    agent_score: 29.6
     api_count: 1
     api_count_basis: published
     immediate_parent: zoho
     name: Zoho Sign
     relationship: product
     score_band: thin
-    score_composite: 39.0
+    score_composite: 39.1
     slug: zoho-sign
     source: declared
   - &id008
     acquired: null
     agent_band: agent-ready
-    agent_score: 31.2
+    agent_score: 30.5
     api_count: 7
     api_count_basis: published
     immediate_parent: zoho
     name: Zoho Analytics
     relationship: product
     score_band: thin
-    score_composite: 36.5
+    score_composite: 36.7
     slug: zoho-analytics
     source: declared
   - &id009
     acquired: null
     agent_band: agent-aware
-    agent_score: 24.6
+    agent_score: 24.1
     api_count: 1
     api_count_basis: published
     immediate_parent: zoho
     name: Zoho Mail
     relationship: product
     score_band: thin
-    score_composite: 36.4
+    score_composite: 36.6
     slug: zoho-mail
     source: declared
   - &id010
     acquired: null
     agent_band: agent-ready
-    agent_score: 38.7
+    agent_score: 37.9
     api_count: 1
     api_count_basis: published
     immediate_parent: zoho
     name: Zoho Writer
     relationship: product
     score_band: thin
-    score_composite: 35.6
+    score_composite: 35.8
     slug: zoho-writer
     source: declared
   - &id011
     acquired: null
-    agent_band: agent-ready
-    agent_score: 28.7
+    agent_band: agent-aware
+    agent_score: 28.1
     api_count: 1
     api_count_basis: published
     immediate_parent: zoho
     name: Zoho Sheet
     relationship: product
     score_band: thin
-    score_composite: 34.9
+    score_composite: 35.1
     slug: zoho-sheet
     source: declared
   - &id012
     acquired: null
     agent_band: agent-aware
-    agent_score: 27.1
+    agent_score: 26.6
     api_count: 1
     api_count_basis: published
     immediate_parent: zoho
     name: Zoho Creator
     relationship: product
     score_band: thin
-    score_composite: 34.0
+    score_composite: 33.6
     slug: zoho-creator
     source: declared
   - &id013
     acquired: null
     agent_band: agent-aware
-    agent_score: 18.9
+    agent_score: 18.6
     api_count: 1
     api_count_basis: published
     immediate_parent: zoho
     name: Zoho Invoice
     relationship: product
     score_band: thin
-    score_composite: 28.9
+    score_composite: 28.8
     slug: zoho-invoice
     source: declared
   - &id014
     acquired: null
     agent_band: agent-aware
-    agent_score: 15.5
-    api_count: 1
-    api_count_basis: published
-    immediate_parent: zoho
-    name: Zoho Recruit
-    relationship: product
-    score_band: thin
-    score_composite: 26.9
-    slug: zoho-recruit
-    source: declared
-  - &id015
-    acquired: null
-    agent_band: agent-aware
-    agent_score: 16.1
-    api_count: 1
-    api_count_basis: split
-    immediate_parent: zoho
-    name: Zoho Forms
-    relationship: product
-    score_band: thin
-    score_composite: 26.6
-    slug: zoho-forms
-    source: declared
-  - &id016
-    acquired: null
-    agent_band: agent-aware
-    agent_score: 17.3
+    agent_score: 16.9
     api_count: 1
     api_count_basis: published
     immediate_parent: zoho
     name: Zoho Desk
     relationship: product
     score_band: thin
-    score_composite: 26.5
+    score_composite: 28.2
     slug: zoho-desk
+    source: declared
+  - &id015
+    acquired: null
+    agent_band: agent-aware
+    agent_score: 15.1
+    api_count: 1
+    api_count_basis: published
+    immediate_parent: zoho
+    name: Zoho Recruit
+    relationship: product
+    score_band: thin
+    score_composite: 27.0
+    slug: zoho-recruit
+    source: declared
+  - &id016
+    acquired: null
+    agent_band: agent-aware
+    agent_score: 15.8
+    api_count: 1
+    api_count_basis: split
+    immediate_parent: zoho
+    name: Zoho Forms
+    relationship: product
+    score_band: thin
+    score_composite: 26.7
+    slug: zoho-forms
     source: declared
   label: Thin
   open: false
@@ -268,14 +268,14 @@ member_bands:
   - &id017
     acquired: null
     agent_band: agent-aware
-    agent_score: 13.6
+    agent_score: 13.3
     api_count: 1
     api_count_basis: split
     immediate_parent: zoho
     name: Zoho Projects
     relationship: product
     score_band: emerging
-    score_composite: 23.3
+    score_composite: 23.5
     slug: zoho-projects
     source: declared
   - &id018
@@ -317,10 +317,10 @@ members:
 members_unrated: []
 name: Zoho
 overview: 'Zoho publishes its API surface across 18 provider profiles indexed on the APIs.io network,
-  of which 18 carry a rating. The rated members span 66.4 points, from 86.0 down to 19.6.
+  of which 18 carry a rating. The rated members span 65.8 points, from 85.4 down to 19.6.
 
 
-  Its highest-rated surfaces are Zoho CRM, Zoho Campaigns, Zoho Inventory, Zoho Cliq, Zoho Books.'
+  Its highest-rated surfaces are Zoho CRM, Zoho Campaigns, Zoho Books, Zoho Inventory, Zoho Cliq.'
 parent_provider: zoho
 permalink: /estates/zoho/
 slug: zoho

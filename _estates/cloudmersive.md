@@ -12,24 +12,24 @@ description: Cloudmersive, LLC (Pleasanton, California) sells a portfolio of sta
   connectors. The free tier is 600 calls a month with no expiration; paid tiers run from $19.99 to $499.99
   a month plus managed single-tenant instances and a self-hosted Private Cloud.
 estate_rating:
-  agent_avg: 7.4
+  agent_avg: 8.2
   agent_band: minimal
   agent_native: 0
   agent_raw: 0.0
   agent_ready: 0
   band: emerging
-  best: 5.2
-  composite_avg: 14.6
+  best: 4.3
+  composite_avg: 15.4
   composite_band: emerging
-  composite_raw: 5.2
+  composite_raw: 4.3
   developing: 0
   exemplar: 0
-  rating: 11.7
+  rating: 12.5
   scored: 3
   spread: 0.0
   strength: 0
   strong: 0
-  worst: 5.2
+  worst: 4.3
 estate_root: null
 estate_root_name: null
 image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/cloudmersive.png
@@ -50,7 +50,7 @@ member_bands:
     name: Cloudmersive Document and Data Conversion
     relationship: product
     score_band: minimal
-    score_composite: 5.2
+    score_composite: 4.3
     slug: cloudmersive-document-and-data-conversion
     source: declared
   - &id002
@@ -63,7 +63,7 @@ member_bands:
     name: Cloudmersive Natural Language Processing
     relationship: product
     score_band: minimal
-    score_composite: 5.2
+    score_composite: 4.3
     slug: cloudmersive-natural-language-processing
     source: declared
   - &id003
@@ -76,7 +76,7 @@ member_bands:
     name: Cloudmersive Validate
     relationship: product
     score_band: minimal
-    score_composite: 5.2
+    score_composite: 4.3
     slug: cloudmersive-validate
     source: declared
   label: Minimal
@@ -90,7 +90,7 @@ members:
 members_unrated: []
 name: Cloudmersive
 overview: 'Cloudmersive publishes its API surface across 3 provider profiles indexed on the APIs.io network,
-  of which 3 carry a rating. The rated members span 0.0 points, from 5.2 down to 5.2.
+  of which 3 carry a rating. The rated members span 0.0 points, from 4.3 down to 4.3.
 
 
   Its highest-rated surfaces are Cloudmersive Document and Data Conversion, Cloudmersive Natural Language

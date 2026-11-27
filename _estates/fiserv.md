@@ -4,21 +4,21 @@ category: Estates
 description: Fiserv is a global provider of financial services technology solutions, offering a wide range
   of products and services to help clients in the banking, payments, and wealth management industries.
 estate_rating:
-  agent_avg: 6.7
+  agent_avg: 7.3
   agent_band: minimal
   agent_native: 0
   agent_raw: 1.4
   agent_ready: 0
   band: emerging
-  best: 16.7
-  composite_avg: 13.4
+  best: 15.8
+  composite_avg: 14.4
   composite_band: emerging
-  composite_raw: 6.7
+  composite_raw: 6.8
   developing: 0
   exemplar: 0
-  rating: 10.7
+  rating: 11.6
   scored: 5
-  spread: 16.7
+  spread: 15.8
   strength: 0
   strong: 0
   worst: 0.0
@@ -30,27 +30,21 @@ layout: estate
 member_bands:
 - band: emerging
   blurb: Early or largely undocumented
-  count: 1
+  count: 2
   items:
   - &id001
     acquired: null
     agent_band: agent-aware
-    agent_score: 7.1
+    agent_score: 7.0
     api_count: 2
     api_count_basis: split
     immediate_parent: fiserv
     name: First Data (Fiserv)
     relationship: acquisition
     score_band: emerging
-    score_composite: 16.7
+    score_composite: 15.8
     slug: first-data
     source: declared
-  label: Emerging
-  open: false
-- band: minimal
-  blurb: Almost no public developer surface
-  count: 4
-  items:
   - &id002
     acquired: null
     agent_band: human-only
@@ -60,10 +54,16 @@ member_bands:
     immediate_parent: first-data
     name: Salido
     relationship: acquisition
-    score_band: minimal
-    score_composite: 10.7
+    score_band: emerging
+    score_composite: 12.9
     slug: salido
     source: prose
+  label: Emerging
+  open: false
+- band: minimal
+  blurb: Almost no public developer surface
+  count: 3
+  items:
   - &id003
     acquired: null
     agent_band: human-only
@@ -74,7 +74,7 @@ member_bands:
     name: BentoBox
     relationship: product
     score_band: minimal
-    score_composite: 5.9
+    score_composite: 5.4
     slug: bentobox
     source: prose
   - &id004
@@ -136,7 +136,7 @@ members:
 members_unrated: []
 name: Fiserv
 overview: 'Fiserv publishes its API surface across 6 provider profiles indexed on the APIs.io network,
-  of which 6 carry a rating. The rated members span 16.7 points, from 16.7 down to 0.0.
+  of which 6 carry a rating. The rated members span 15.8 points, from 15.8 down to 0.0.
 
 
   Its highest-rated surfaces are First Data (Fiserv), Salido, BentoBox, Corillian, Fincentric.'
@@ -151,8 +151,8 @@ subfamilies:
   member_count: 2
   members:
   - name: Salido
-    score_band: minimal
-    score_composite: 10.7
+    score_band: emerging
+    score_composite: 12.9
     slug: salido
   - name: Clover Networks
     score_band: null

@@ -16,24 +16,24 @@ description: 'Uniphore is an enterprise AI company — "The Business AI Company"
   which documents fifteen REST API families plus a webhook/SNMP health-alert surface without publishing
   a machine-readable contract.'
 estate_rating:
-  agent_avg: 11.3
+  agent_avg: 12.1
   agent_band: emerging
   agent_native: 0
-  agent_raw: 10.4
-  agent_ready: 1
+  agent_raw: 10.2
+  agent_ready: 0
   band: emerging
-  best: 48.5
-  composite_avg: 22.7
+  best: 47.8
+  composite_avg: 23.5
   composite_band: emerging
-  composite_raw: 26.8
+  composite_raw: 25.9
   developing: 1
   exemplar: 0
-  rating: 18.1
+  rating: 18.9
   scored: 3
-  spread: 45.6
+  spread: 44.6
   strength: 1
   strong: 0
-  worst: 2.9
+  worst: 3.2
 estate_root: null
 estate_root_name: null
 image: https://www.uniphore.com/wp-content/uploads/2025/12/cropped-Uniphore–Bug–Gradient–Light-192x192.webp
@@ -46,15 +46,15 @@ member_bands:
   items:
   - &id001
     acquired: null
-    agent_band: agent-ready
-    agent_score: 28.6
+    agent_band: agent-aware
+    agent_score: 28.0
     api_count: 1
     api_count_basis: published
     immediate_parent: uniphore
     name: Infoworks
     relationship: product
     score_band: developing
-    score_composite: 48.5
+    score_composite: 47.8
     slug: infoworks
     source: declared
   label: Developing
@@ -73,7 +73,7 @@ member_bands:
     name: ActionIQ
     relationship: acquisition
     score_band: thin
-    score_composite: 29.1
+    score_composite: 26.7
     slug: actioniq
     source: prose
   label: Thin
@@ -92,7 +92,7 @@ member_bands:
     name: Orby AI
     relationship: acquisition
     score_band: minimal
-    score_composite: 2.9
+    score_composite: 3.2
     slug: orby-ai
     source: prose
   label: Minimal
@@ -106,7 +106,7 @@ members:
 members_unrated: []
 name: Uniphore
 overview: 'Uniphore publishes its API surface across 3 provider profiles indexed on the APIs.io network,
-  of which 3 carry a rating. The rated members span 45.6 points, from 48.5 down to 2.9.
+  of which 3 carry a rating. The rated members span 44.6 points, from 47.8 down to 3.2.
 
 
   Its highest-rated surfaces are Infoworks, ActionIQ, Orby AI.'

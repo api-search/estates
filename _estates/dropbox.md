@@ -5,21 +5,21 @@ description: Dropbox is a file hosting service operated by the American company 
   in San Francisco, California, U.S. that offers cloud storage, file synchronization, personal cloud,
   and client software.
 estate_rating:
-  agent_avg: 14.1
+  agent_avg: 14.6
   agent_band: emerging
   agent_native: 0
-  agent_raw: 16.0
+  agent_raw: 15.7
   agent_ready: 2
   band: emerging
-  best: 71.4
-  composite_avg: 20.5
+  best: 71.1
+  composite_avg: 21.3
   composite_band: emerging
-  composite_raw: 20.7
+  composite_raw: 20.6
   developing: 1
   exemplar: 1
-  rating: 17.9
+  rating: 18.6
   scored: 6
-  spread: 71.4
+  spread: 71.1
   strength: 4
   strong: 0
   worst: 0.0
@@ -36,14 +36,14 @@ member_bands:
   - &id001
     acquired: null
     agent_band: agent-ready
-    agent_score: 48.8
+    agent_score: 48.1
     api_count: 1
     api_count_basis: published
     immediate_parent: dropbox
     name: Dropbox Sign (HelloSign)
     relationship: product
     score_band: exemplar
-    score_composite: 71.4
+    score_composite: 71.1
     slug: hellosign
     source: parent-company-property
   label: Exemplar
@@ -55,14 +55,14 @@ member_bands:
   - &id002
     acquired: null
     agent_band: agent-ready
-    agent_score: 47.1
+    agent_score: 46.1
     api_count: 1
     api_count_basis: split
     immediate_parent: dropbox
     name: DocSend
     relationship: product
     score_band: developing
-    score_composite: 50.1
+    score_composite: 49.8
     slug: docsend
     source: prose
   label: Developing
@@ -137,7 +137,7 @@ members:
 members_unrated: []
 name: Dropbox
 overview: 'Dropbox publishes its API surface across 6 provider profiles indexed on the APIs.io network,
-  of which 6 carry a rating. The rated members span 71.4 points, from 71.4 down to 0.0.
+  of which 6 carry a rating. The rated members span 71.1 points, from 71.1 down to 0.0.
 
 
   Its highest-rated surfaces are Dropbox Sign (HelloSign), DocSend, Command E, Clementine, Hackpad.'

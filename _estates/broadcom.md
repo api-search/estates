@@ -7,21 +7,21 @@ description: Broadcom is a global technology company that specializes in the des
   electronics markets. Broadcom's technology is used in a variety of devices such as smartphones, tablets,
   routers, and smart TVs.
 estate_rating:
-  agent_avg: 6.5
+  agent_avg: 7.1
   agent_band: minimal
   agent_native: 0
-  agent_raw: 5.6
+  agent_raw: 6.0
   agent_ready: 1
   band: emerging
-  best: 62.1
-  composite_avg: 14.8
+  best: 59.7
+  composite_avg: 14.5
   composite_band: emerging
-  composite_raw: 13.9
+  composite_raw: 13.2
   developing: 3
   exemplar: 0
   rating: 11.5
   scored: 29
-  spread: 62.1
+  spread: 59.7
   strength: 5
   strong: 1
   worst: 0.0
@@ -38,14 +38,14 @@ member_bands:
   - &id001
     acquired: 2018
     agent_band: agent-ready
-    agent_score: 40.2
+    agent_score: 43.5
     api_count: 8
     api_count_basis: split
     immediate_parent: vmware
     name: CloudHealth
     relationship: acquisition
     score_band: strong
-    score_composite: 62.1
+    score_composite: 59.7
     slug: cloudhealth
     source: declared
   label: Strong
@@ -57,40 +57,40 @@ member_bands:
   - &id002
     acquired: 2023
     agent_band: agent-aware
-    agent_score: 23.7
+    agent_score: 23.3
     api_count: 1
     api_count_basis: published
     immediate_parent: broadcom
     name: VMware
     relationship: acquisition
     score_band: developing
-    score_composite: 51.3
+    score_composite: 49.8
     slug: vmware
     source: declared
   - &id003
     acquired: 2017
     agent_band: agent-aware
-    agent_score: 19.6
+    agent_score: 19.2
     api_count: 1
     api_count_basis: published
     immediate_parent: broadcom
     name: Brocade
     relationship: acquisition
     score_band: developing
-    score_composite: 44.5
+    score_composite: 43.6
     slug: brocade
     source: declared
   - &id004
     acquired: 2021
     agent_band: agent-aware
-    agent_score: 28.1
+    agent_score: 27.5
     api_count: 2
     api_count_basis: split
     immediate_parent: broadcom
     name: AppNeta
     relationship: acquisition
     score_band: developing
-    score_composite: 42.3
+    score_composite: 39.9
     slug: appneta
     source: declared
   label: Developing
@@ -102,27 +102,27 @@ member_bands:
   - &id005
     acquired: 2019
     agent_band: agent-aware
-    agent_score: 21.3
+    agent_score: 26.3
     api_count: 1
     api_count_basis: published
     immediate_parent: broadcom
     name: Symantec
     relationship: acquisition
     score_band: thin
-    score_composite: 39.0
+    score_composite: 37.5
     slug: symantec
     source: declared
   - &id006
     acquired: null
     agent_band: agent-aware
-    agent_score: 19.0
+    agent_score: 23.9
     api_count: 2
     api_count_basis: published
     immediate_parent: vmware
     name: VMware Tanzu
     relationship: product
     score_band: thin
-    score_composite: 33.5
+    score_composite: 32.0
     slug: vmware-tanzu
     source: declared
   label: Thin
@@ -134,14 +134,14 @@ member_bands:
   - &id007
     acquired: 2020
     agent_band: agent-aware
-    agent_score: 5.4
+    agent_score: 5.3
     api_count: 1
     api_count_basis: split
     immediate_parent: vmware
     name: Lastline
     relationship: acquisition
     score_band: emerging
-    score_composite: 23.5
+    score_composite: 22.4
     slug: lastline
     source: declared
   - &id008
@@ -154,23 +154,10 @@ member_bands:
     name: CA Technologies (Broadcom)
     relationship: acquisition
     score_band: emerging
-    score_composite: 19.4
+    score_composite: 19.3
     slug: ca
     source: declared
   - &id009
-    acquired: null
-    agent_band: human-only
-    agent_score: 2.5
-    api_count: 1
-    api_count_basis: split
-    immediate_parent: ca
-    name: Runscope
-    relationship: acquisition
-    score_band: emerging
-    score_composite: 19.3
-    slug: runscope
-    source: prose
-  - &id010
     acquired: 2019
     agent_band: human-only
     agent_score: 2.5
@@ -180,9 +167,22 @@ member_bands:
     name: Carbon Black
     relationship: acquisition
     score_band: emerging
-    score_composite: 19.1
+    score_composite: 18.5
     slug: carbon-black
     source: declared
+  - &id010
+    acquired: null
+    agent_band: human-only
+    agent_score: 2.5
+    api_count: 1
+    api_count_basis: split
+    immediate_parent: ca
+    name: Runscope
+    relationship: acquisition
+    score_band: emerging
+    score_composite: 17.8
+    slug: runscope
+    source: prose
   - &id011
     acquired: 2016
     agent_band: human-only
@@ -193,7 +193,7 @@ member_bands:
     name: Bluecoat (Symantec)
     relationship: acquisition
     score_band: emerging
-    score_composite: 14.1
+    score_composite: 13.2
     slug: bluecoat-symantec
     source: declared
   label: Emerging
@@ -212,7 +212,7 @@ member_bands:
     name: AVI Networks
     relationship: acquisition
     score_band: minimal
-    score_composite: 7.6
+    score_composite: 7.0
     slug: avi-networks
     source: declared
   - &id013
@@ -225,7 +225,7 @@ member_bands:
     name: Tracelytics
     relationship: acquisition
     score_band: minimal
-    score_composite: 5.9
+    score_composite: 5.3
     slug: tracelytics
     source: declared
   - &id014
@@ -238,7 +238,7 @@ member_bands:
     name: SpringSource
     relationship: acquisition
     score_band: minimal
-    score_composite: 5.3
+    score_composite: 4.5
     slug: springsource
     source: declared
   - &id015
@@ -251,7 +251,7 @@ member_bands:
     name: Avago Technologies
     relationship: rename
     score_band: minimal
-    score_composite: 4.3
+    score_composite: 3.4
     slug: avago-technologies
     source: declared
   - &id016
@@ -264,23 +264,10 @@ member_bands:
     name: Nimsoft
     relationship: product
     score_band: minimal
-    score_composite: 3.9
+    score_composite: 3.0
     slug: nimsoft
     source: parent-company-property
   - &id017
-    acquired: 2010
-    agent_band: human-only
-    agent_score: 0.0
-    api_count: 0
-    api_count_basis: split
-    immediate_parent: ca
-    name: Arcot Systems
-    relationship: acquisition
-    score_band: minimal
-    score_composite: 2.7
-    slug: arcot-systems
-    source: declared
-  - &id018
     acquired: 2012
     agent_band: human-only
     agent_score: 0.0
@@ -293,7 +280,7 @@ member_bands:
     score_composite: 2.6
     slug: nicira-networks
     source: declared
-  - &id019
+  - &id018
     acquired: 2020
     agent_band: human-only
     agent_score: 0.0
@@ -305,6 +292,19 @@ member_bands:
     score_band: minimal
     score_composite: 2.6
     slug: octarine
+    source: declared
+  - &id019
+    acquired: 2010
+    agent_band: human-only
+    agent_score: 0.0
+    api_count: 0
+    api_count_basis: split
+    immediate_parent: ca
+    name: Arcot Systems
+    relationship: acquisition
+    score_band: minimal
+    score_composite: 1.9
+    slug: arcot-systems
     source: declared
   - &id020
     acquired: 2017
@@ -521,7 +521,7 @@ members:
 members_unrated: []
 name: Broadcom
 overview: 'Broadcom publishes its API surface across 32 provider profiles indexed on the APIs.io network,
-  of which 32 carry a rating. The rated members span 62.1 points, from 62.1 down to 0.0.
+  of which 32 carry a rating. The rated members span 59.7 points, from 59.7 down to 0.0.
 
 
   Its highest-rated surfaces are CloudHealth, VMware, Brocade, AppNeta, Symantec.'
@@ -537,27 +537,27 @@ subfamilies:
   members:
   - name: CloudHealth
     score_band: strong
-    score_composite: 62.1
+    score_composite: 59.7
     slug: cloudhealth
   - name: VMware Tanzu
     score_band: thin
-    score_composite: 33.5
+    score_composite: 32.0
     slug: vmware-tanzu
   - name: Lastline
     score_band: emerging
-    score_composite: 23.5
+    score_composite: 22.4
     slug: lastline
   - name: Carbon Black
     score_band: emerging
-    score_composite: 19.1
+    score_composite: 18.5
     slug: carbon-black
   - name: AVI Networks
     score_band: minimal
-    score_composite: 7.6
+    score_composite: 7.0
     slug: avi-networks
   - name: SpringSource
     score_band: minimal
-    score_composite: 5.3
+    score_composite: 4.5
     slug: springsource
   - name: Nicira Networks
     score_band: minimal
@@ -592,7 +592,7 @@ subfamilies:
   members:
   - name: Bluecoat (Symantec)
     score_band: emerging
-    score_composite: 14.1
+    score_composite: 13.2
     slug: bluecoat-symantec
   - name: Brightmail
     score_band: minimal
@@ -634,11 +634,11 @@ subfamilies:
   members:
   - name: Runscope
     score_band: emerging
-    score_composite: 19.3
+    score_composite: 17.8
     slug: runscope
   - name: Arcot Systems
     score_band: minimal
-    score_composite: 2.7
+    score_composite: 1.9
     slug: arcot-systems
   - name: Flowdock (Discontinued)
     score_band: minimal
@@ -653,7 +653,7 @@ subfamilies:
   members:
   - name: Tracelytics
     score_band: minimal
-    score_composite: 5.9
+    score_composite: 5.3
     slug: tracelytics
   name: AppNeta
   on_network: true

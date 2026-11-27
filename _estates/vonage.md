@@ -7,24 +7,24 @@ description: Vonage (part of Ericsson) provides cloud communications APIs for vo
   video conferencing, and two-factor authentication. SDKs are available for Node.js, Python, Java, PHP,
   Ruby, .NET, Go, and Kotlin.
 estate_rating:
-  agent_avg: 14.7
+  agent_avg: 16.0
   agent_band: emerging
   agent_native: 0
-  agent_raw: 19.3
+  agent_raw: 20.6
   agent_ready: 0
   band: emerging
-  best: 31.6
-  composite_avg: 23.5
-  composite_band: emerging
-  composite_raw: 29.0
+  best: 35.5
+  composite_avg: 25.0
+  composite_band: thin
+  composite_raw: 30.0
   developing: 0
   exemplar: 0
-  rating: 20.0
+  rating: 21.4
   scored: 3
-  spread: 4.7
+  spread: 8.7
   strength: 0
   strong: 0
-  worst: 26.9
+  worst: 26.8
 estate_root: null
 estate_root_name: null
 image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/vonage.png
@@ -38,40 +38,40 @@ member_bands:
   - &id001
     acquired: null
     agent_band: agent-aware
-    agent_score: 17.3
+    agent_score: 16.9
     api_count: 1
     api_count_basis: split
     immediate_parent: vonage
     name: TokBox
     relationship: product
     score_band: thin
-    score_composite: 31.6
+    score_composite: 35.5
     slug: tokbox
     source: prose
   - &id002
     acquired: null
     agent_band: agent-aware
-    agent_score: 19.8
+    agent_score: 19.4
     api_count: 1
     api_count_basis: split
     immediate_parent: vonage
     name: NewVoiceMedia
     relationship: product
     score_band: thin
-    score_composite: 28.6
+    score_composite: 27.6
     slug: newvoicemedia
     source: parent-company-property
   - &id003
     acquired: null
     agent_band: agent-aware
-    agent_score: 20.7
+    agent_score: 25.6
     api_count: 1
     api_count_basis: published
     immediate_parent: vonage
     name: Vonage Video API
     relationship: product
     score_band: thin
-    score_composite: 26.9
+    score_composite: 26.8
     slug: vonage-video
     source: declared
   label: Thin
@@ -85,7 +85,7 @@ members:
 members_unrated: []
 name: Vonage
 overview: 'Vonage publishes its API surface across 3 provider profiles indexed on the APIs.io network,
-  of which 3 carry a rating. The rated members span 4.7 points, from 31.6 down to 26.9.
+  of which 3 carry a rating. The rated members span 8.7 points, from 35.5 down to 26.8.
 
 
   Its highest-rated surfaces are TokBox, NewVoiceMedia, Vonage Video API.'

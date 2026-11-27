@@ -4,21 +4,21 @@ category: Estates
 description: Online payment processing for internet businesses. Stripe is a suite of payment APIs that
   powers commerce for online businesses of all sizes.
 estate_rating:
-  agent_avg: 17.8
+  agent_avg: 19.8
   agent_band: emerging
-  agent_native: 0
-  agent_raw: 23.6
-  agent_ready: 2
+  agent_native: 1
+  agent_raw: 26.4
+  agent_ready: 3
   band: thin
-  best: 59.7
-  composite_avg: 29.9
+  best: 59.4
+  composite_avg: 30.6
   composite_band: thin
-  composite_raw: 39.6
+  composite_raw: 39.0
   developing: 2
   exemplar: 0
-  rating: 25.1
+  rating: 26.3
   scored: 5
-  spread: 56.7
+  spread: 56.4
   strength: 4
   strong: 1
   worst: 3.0
@@ -34,15 +34,15 @@ member_bands:
   items:
   - &id001
     acquired: null
-    agent_band: agent-aware
-    agent_score: 24.8
+    agent_band: agent-ready
+    agent_score: 29.8
     api_count: 14
     api_count_basis: published
     immediate_parent: stripe
     name: Paystack
     relationship: product
     score_band: strong
-    score_composite: 59.7
+    score_composite: 59.4
     slug: paystack
     source: parent-company-property
   label: Strong
@@ -53,28 +53,28 @@ member_bands:
   items:
   - &id002
     acquired: null
-    agent_band: agent-ready
-    agent_score: 39.9
+    agent_band: agent-native
+    agent_score: 44.1
     api_count: 1
     api_count_basis: published
     immediate_parent: stripe
     name: Bridge
     relationship: product
     score_band: developing
-    score_composite: 49.8
+    score_composite: 49.9
     slug: bridge
     source: parent-company-property
   - &id003
     acquired: null
-    agent_band: agent-aware
-    agent_score: 23.8
+    agent_band: agent-ready
+    agent_score: 28.8
     api_count: 1
     api_count_basis: published
     immediate_parent: stripe
     name: TaxJar
     relationship: product
     score_band: developing
-    score_composite: 49.3
+    score_composite: 47.7
     slug: taxjar
     source: declared
   label: Developing
@@ -86,14 +86,14 @@ member_bands:
   - &id004
     acquired: null
     agent_band: agent-ready
-    agent_score: 29.7
+    agent_score: 29.1
     api_count: 1
     api_count_basis: published
     immediate_parent: stripe
     name: Aqueduct
     relationship: acquisition
     score_band: thin
-    score_composite: 36.1
+    score_composite: 35.2
     slug: aqueduct
     source: prose
   label: Thin
@@ -128,7 +128,7 @@ members:
 members_unrated: []
 name: Stripe
 overview: 'Stripe publishes its API surface across 5 provider profiles indexed on the APIs.io network,
-  of which 5 carry a rating. The rated members span 56.7 points, from 59.7 down to 3.0.
+  of which 5 carry a rating. The rated members span 56.4 points, from 59.4 down to 3.0.
 
 
   Its highest-rated surfaces are Paystack, Bridge, TaxJar, Aqueduct, BlueYard.'

@@ -5,24 +5,24 @@ description: Zendesk provides customer service and engagement software that help
   tickets, automate workflows, and offer multi-channel supportincluding email, chat, social media, and
   phonethrough a unified platform.
 estate_rating:
-  agent_avg: 17.0
+  agent_avg: 18.3
   agent_band: emerging
   agent_native: 0
-  agent_raw: 25.4
+  agent_raw: 26.9
   agent_ready: 1
   band: thin
-  best: 70.1
-  composite_avg: 34.3
+  best: 72.8
+  composite_avg: 35.2
   composite_band: thin
-  composite_raw: 57.7
+  composite_raw: 57.0
   developing: 0
   exemplar: 1
-  rating: 27.4
+  rating: 28.4
   scored: 3
-  spread: 31.8
+  spread: 34.8
   strength: 5
   strong: 1
-  worst: 38.3
+  worst: 38.0
 estate_root: null
 estate_root_name: null
 image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/zendesk.png
@@ -36,14 +36,14 @@ member_bands:
   - &id001
     acquired: null
     agent_band: agent-ready
-    agent_score: 30.1
+    agent_score: 30.0
     api_count: 1
     api_count_basis: published
     immediate_parent: zendesk
     name: Zendesk Sell
     relationship: product
     score_band: exemplar
-    score_composite: 70.1
+    score_composite: 72.8
     slug: zendesk-sell
     source: declared
   label: Exemplar
@@ -55,14 +55,14 @@ member_bands:
   - &id002
     acquired: null
     agent_band: agent-aware
-    agent_score: 25.3
+    agent_score: 24.8
     api_count: 2
     api_count_basis: published
     immediate_parent: zendesk
     name: Klaus
     relationship: product
     score_band: strong
-    score_composite: 64.7
+    score_composite: 60.3
     slug: klaus
     source: parent-company-property
   label: Strong
@@ -74,14 +74,14 @@ member_bands:
   - &id003
     acquired: null
     agent_band: agent-aware
-    agent_score: 20.9
+    agent_score: 25.9
     api_count: 2
     api_count_basis: published
     immediate_parent: zendesk
     name: Forethought
     relationship: product
     score_band: thin
-    score_composite: 38.3
+    score_composite: 38.0
     slug: forethought
     source: prose
   label: Thin
@@ -95,7 +95,7 @@ members:
 members_unrated: []
 name: Zendesk
 overview: 'Zendesk publishes its API surface across 3 provider profiles indexed on the APIs.io network,
-  of which 3 carry a rating. The rated members span 31.8 points, from 70.1 down to 38.3.
+  of which 3 carry a rating. The rated members span 34.8 points, from 72.8 down to 38.0.
 
 
   Its highest-rated surfaces are Zendesk Sell, Klaus, Forethought.'

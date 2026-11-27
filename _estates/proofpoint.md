@@ -11,21 +11,21 @@ description: 'Proofpoint is an enterprise cybersecurity company focused on human
   public HTML and every one of them is credential-gated at runtime; Proofpoint publishes no OpenAPI, AsyncAPI,
   GraphQL or MCP contract for any of them.'
 estate_rating:
-  agent_avg: 9.7
-  agent_band: minimal
+  agent_avg: 10.4
+  agent_band: emerging
   agent_native: 0
-  agent_raw: 7.0
+  agent_raw: 6.9
   agent_ready: 0
   band: emerging
-  best: 33.9
-  composite_avg: 16.9
+  best: 32.9
+  composite_avg: 17.7
   composite_band: emerging
-  composite_raw: 12.9
+  composite_raw: 12.2
   developing: 0
   exemplar: 0
-  rating: 14.0
+  rating: 14.8
   scored: 4
-  spread: 31.3
+  spread: 30.3
   strength: 0
   strong: 0
   worst: 2.6
@@ -42,21 +42,21 @@ member_bands:
   - &id001
     acquired: null
     agent_band: agent-aware
-    agent_score: 28.1
+    agent_score: 27.5
     api_count: 1
     api_count_basis: published
     immediate_parent: proofpoint
     name: Tessian
     relationship: product
     score_band: thin
-    score_composite: 33.9
+    score_composite: 32.9
     slug: tessian
     source: prose
   label: Thin
   open: false
-- band: emerging
-  blurb: Early or largely undocumented
-  count: 1
+- band: minimal
+  blurb: Almost no public developer surface
+  count: 3
   items:
   - &id002
     acquired: null
@@ -67,30 +67,11 @@ member_bands:
     immediate_parent: proofpoint
     name: ObserveIT (Proofpoint)
     relationship: acquisition
-    score_band: emerging
-    score_composite: 11.6
+    score_band: minimal
+    score_composite: 10.6
     slug: observeit-proofpoint
     source: declared
-  label: Emerging
-  open: false
-- band: minimal
-  blurb: Almost no public developer surface
-  count: 2
-  items:
   - &id003
-    acquired: null
-    agent_band: human-only
-    agent_score: 0.0
-    api_count: 0
-    api_count_basis: split
-    immediate_parent: proofpoint
-    name: Normalyze
-    relationship: acquisition
-    score_band: minimal
-    score_composite: 3.4
-    slug: normalyze
-    source: prose
-  - &id004
     acquired: null
     agent_band: human-only
     agent_score: 0.0
@@ -103,6 +84,19 @@ member_bands:
     score_composite: 2.6
     slug: illusive-networks
     source: declared
+  - &id004
+    acquired: null
+    agent_band: human-only
+    agent_score: 0.0
+    api_count: 0
+    api_count_basis: split
+    immediate_parent: proofpoint
+    name: Normalyze
+    relationship: acquisition
+    score_band: minimal
+    score_composite: 2.6
+    slug: normalyze
+    source: prose
   label: Minimal
   open: false
 member_on_network: 4
@@ -115,10 +109,10 @@ members:
 members_unrated: []
 name: Proofpoint
 overview: 'Proofpoint publishes its API surface across 4 provider profiles indexed on the APIs.io network,
-  of which 4 carry a rating. The rated members span 31.3 points, from 33.9 down to 2.6.
+  of which 4 carry a rating. The rated members span 30.3 points, from 32.9 down to 2.6.
 
 
-  Its highest-rated surfaces are Tessian, ObserveIT (Proofpoint), Normalyze, Illusive Networks.'
+  Its highest-rated surfaces are Tessian, ObserveIT (Proofpoint), Illusive Networks, Normalyze.'
 parent_provider: proofpoint
 permalink: /estates/proofpoint/
 slug: proofpoint

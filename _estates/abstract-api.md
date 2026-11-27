@@ -8,24 +8,24 @@ description: Abstract API is a platform that offers a wide range of API services
   generation. Abstract API provides a seamless way for developers to access powerful features without
   having to build them from scratch.
 estate_rating:
-  agent_avg: 10.3
+  agent_avg: 10.9
   agent_band: emerging
   agent_native: 0
-  agent_raw: 8.3
+  agent_raw: 8.1
   agent_ready: 1
   band: emerging
-  best: 27.7
-  composite_avg: 16.0
+  best: 27.6
+  composite_avg: 17.0
   composite_band: emerging
-  composite_raw: 10.8
+  composite_raw: 10.7
   developing: 0
   exemplar: 0
-  rating: 13.7
+  rating: 14.6
   scored: 4
-  spread: 22.5
+  spread: 22.6
   strength: 0
   strong: 0
-  worst: 5.2
+  worst: 5.0
 estate_root: null
 estate_root_name: null
 image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/abstract-api.png
@@ -39,14 +39,14 @@ member_bands:
   - &id001
     acquired: null
     agent_band: agent-ready
-    agent_score: 33.2
+    agent_score: 32.4
     api_count: 1
     api_count_basis: published
     immediate_parent: abstract-api
     name: Abstract API Phone Validation
     relationship: product
     score_band: thin
-    score_composite: 27.7
+    score_composite: 27.6
     slug: abstractapi-phone
     source: declared
   label: Thin
@@ -65,7 +65,7 @@ member_bands:
     name: Email Validation
     relationship: product
     score_band: minimal
-    score_composite: 5.2
+    score_composite: 5.0
     slug: email-validation
     source: declared
   - &id003
@@ -78,7 +78,7 @@ member_bands:
     name: IP Geolocation
     relationship: product
     score_band: minimal
-    score_composite: 5.2
+    score_composite: 5.0
     slug: ip-geolocation
     source: declared
   - &id004
@@ -91,7 +91,7 @@ member_bands:
     name: Phone Validation
     relationship: product
     score_band: minimal
-    score_composite: 5.2
+    score_composite: 5.0
     slug: phone-validation
     source: declared
   label: Minimal
@@ -106,7 +106,7 @@ members:
 members_unrated: []
 name: Abstract API
 overview: 'Abstract API publishes its API surface across 4 provider profiles indexed on the APIs.io network,
-  of which 4 carry a rating. The rated members span 22.5 points, from 27.7 down to 5.2.
+  of which 4 carry a rating. The rated members span 22.6 points, from 27.6 down to 5.0.
 
 
   Its highest-rated surfaces are Abstract API Phone Validation, Email Validation, IP Geolocation, Phone

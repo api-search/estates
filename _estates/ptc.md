@@ -1,28 +1,29 @@
 ---
 api_total: 2
 category: Estates
-description: PTC is an industrial technology company providing software platforms and APIs for Industrial
-  IoT (ThingWorx), Product Lifecycle Management (Windchill, Arena), Augmented Reality (Vuforia), Field
-  Service Management (ServiceMax), and industrial connectivity (Kepware) in manufacturing environments.
+description: PTC is a global leader in product lifecycle management and industrial IoT solutions, offering
+  platforms such as ThingWorx, Windchill, Arena, Vuforia, ServiceMax, and Kepware. Its software enables
+  companies to design, engineer, manufacture, and service products more efficiently, driving digital transformation
+  across the enterprise.
 estate_rating:
-  agent_avg: 16.1
+  agent_avg: 17.4
   agent_band: emerging
   agent_native: 0
-  agent_raw: 23.2
-  agent_ready: 1
+  agent_raw: 24.5
+  agent_ready: 2
   band: emerging
-  best: 63.0
-  composite_avg: 27.0
+  best: 62.7
+  composite_avg: 27.8
   composite_band: thin
-  composite_raw: 38.4
+  composite_raw: 37.4
   developing: 0
   exemplar: 0
-  rating: 22.6
+  rating: 23.6
   scored: 3
-  spread: 46.4
+  spread: 47.3
   strength: 2
   strong: 1
-  worst: 16.6
+  worst: 15.4
 estate_root: null
 estate_root_name: null
 image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/ptc.png
@@ -36,14 +37,14 @@ member_bands:
   - &id001
     acquired: null
     agent_band: agent-ready
-    agent_score: 35.1
+    agent_score: 34.4
     api_count: 1
     api_count_basis: published
     immediate_parent: ptc
     name: Onshape
     relationship: product
     score_band: strong
-    score_composite: 63.0
+    score_composite: 62.7
     slug: onshape
     source: prose
   label: Strong
@@ -54,15 +55,15 @@ member_bands:
   items:
   - &id002
     acquired: null
-    agent_band: agent-aware
-    agent_score: 23.7
+    agent_band: agent-ready
+    agent_score: 28.6
     api_count: 1
     api_count_basis: published
     immediate_parent: ptc
     name: PTC ThingWorx
     relationship: product
     score_band: thin
-    score_composite: 35.6
+    score_composite: 34.0
     slug: ptc-thingworx
     source: declared
   label: Thin
@@ -74,14 +75,14 @@ member_bands:
   - &id003
     acquired: null
     agent_band: agent-aware
-    agent_score: 10.8
+    agent_score: 10.6
     api_count: 0
     api_count_basis: split
     immediate_parent: ptc
     name: ServiceMax
     relationship: product
     score_band: emerging
-    score_composite: 16.6
+    score_composite: 15.4
     slug: servicemax
     source: parent-company-property
   label: Emerging
@@ -95,7 +96,7 @@ members:
 members_unrated: []
 name: PTC
 overview: 'PTC publishes its API surface across 3 provider profiles indexed on the APIs.io network, of
-  which 3 carry a rating. The rated members span 46.4 points, from 63.0 down to 16.6.
+  which 3 carry a rating. The rated members span 47.3 points, from 62.7 down to 15.4.
 
 
   Its highest-rated surfaces are Onshape, PTC ThingWorx, ServiceMax.'

@@ -7,21 +7,21 @@ description: Tripadvisor is the world's largest travel guidance platform, helpin
   and 29 languages. Tripadvisor provides APIs for content integration, hotel connectivity, and restaurant
   reservations.
 estate_rating:
-  agent_avg: 8.6
+  agent_avg: 9.8
   agent_band: minimal
   agent_native: 0
-  agent_raw: 5.4
-  agent_ready: 0
+  agent_raw: 6.4
+  agent_ready: 1
   band: emerging
-  best: 40.5
-  composite_avg: 14.7
+  best: 40.8
+  composite_avg: 15.6
   composite_band: emerging
-  composite_raw: 9.2
+  composite_raw: 9.1
   developing: 1
   exemplar: 0
-  rating: 12.3
+  rating: 13.3
   scored: 5
-  spread: 40.5
+  spread: 40.8
   strength: 1
   strong: 0
   worst: 0.0
@@ -37,15 +37,15 @@ member_bands:
   items:
   - &id001
     acquired: null
-    agent_band: agent-aware
-    agent_score: 27.0
+    agent_band: agent-ready
+    agent_score: 31.8
     api_count: 7
     api_count_basis: published
     immediate_parent: tripadvisor
     name: TheFork
     relationship: product
     score_band: developing
-    score_composite: 40.5
+    score_composite: 40.8
     slug: thefork
     source: prose
   label: Developing
@@ -64,7 +64,7 @@ member_bands:
     name: Oyster.com (TripAdvisor)
     relationship: acquisition
     score_band: minimal
-    score_composite: 3.9
+    score_composite: 3.0
     slug: oystercom-tripadvisor
     source: prose
   - &id003
@@ -119,7 +119,7 @@ members:
 members_unrated: []
 name: Tripadvisor
 overview: 'Tripadvisor publishes its API surface across 5 provider profiles indexed on the APIs.io network,
-  of which 5 carry a rating. The rated members span 40.5 points, from 40.5 down to 0.0.
+  of which 5 carry a rating. The rated members span 40.8 points, from 40.8 down to 0.0.
 
 
   Its highest-rated surfaces are TheFork, Oyster.com (TripAdvisor), bookatable, HouseTrip, Restorando.'

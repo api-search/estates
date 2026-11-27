@@ -14,24 +14,24 @@ description: 'Centene Corporation is a Fortune 500 managed care organization del
   with a per-API audience. Beyond the mandated interoperability estate Centene also publishes X12 / CAQH
   CORE EDI transaction, provider-search, product-mapping and care-management APIs.'
 estate_rating:
-  agent_avg: 8.9
+  agent_avg: 9.5
   agent_band: minimal
   agent_native: 0
-  agent_raw: 6.0
+  agent_raw: 5.8
   agent_ready: 1
   band: emerging
-  best: 34.7
-  composite_avg: 15.2
+  best: 33.3
+  composite_avg: 15.8
   composite_band: emerging
-  composite_raw: 10.2
+  composite_raw: 9.6
   developing: 0
   exemplar: 0
-  rating: 12.7
+  rating: 13.3
   scored: 5
-  spread: 31.6
+  spread: 31.0
   strength: 0
   strong: 0
-  worst: 3.1
+  worst: 2.3
 estate_root: null
 estate_root_name: null
 image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/centene.png
@@ -45,14 +45,14 @@ member_bands:
   - &id001
     acquired: null
     agent_band: agent-ready
-    agent_score: 29.8
+    agent_score: 29.1
     api_count: 2
     api_count_basis: published
     immediate_parent: centene
     name: WellCare Health Plans
     relationship: product
     score_band: thin
-    score_composite: 34.7
+    score_composite: 33.3
     slug: wellcare-health-plans
     source: parent-company-property
   label: Thin
@@ -84,7 +84,7 @@ member_bands:
     name: Magellan Health
     relationship: acquisition
     score_band: minimal
-    score_composite: 4.0
+    score_composite: 3.6
     slug: magellan-health
     source: prose
   - &id004
@@ -97,7 +97,7 @@ member_bands:
     name: Apixio (Centene)
     relationship: product
     score_band: minimal
-    score_composite: 3.7
+    score_composite: 3.0
     slug: apixio-centene
     source: parent-company-property
   - &id005
@@ -110,7 +110,7 @@ member_bands:
     name: Health Net
     relationship: subsidiary
     score_band: minimal
-    score_composite: 3.1
+    score_composite: 2.3
     slug: health-net
     source: prose
   label: Minimal
@@ -126,7 +126,7 @@ members:
 members_unrated: []
 name: Centene
 overview: 'Centene publishes its API surface across 5 provider profiles indexed on the APIs.io network,
-  of which 5 carry a rating. The rated members span 31.6 points, from 34.7 down to 3.1.
+  of which 5 carry a rating. The rated members span 31.0 points, from 33.3 down to 2.3.
 
 
   Its highest-rated surfaces are WellCare Health Plans, Universal American, Magellan Health, Apixio (Centene),

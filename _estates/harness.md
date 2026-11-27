@@ -6,24 +6,24 @@ description: Harness is an AI-powered software delivery platform that automates 
   across DevOps, testing and resilience, security and compliance, and cost optimization, helping engineering
   teams ship code faster, safer, and smarter as they scale.
 estate_rating:
-  agent_avg: 16.3
+  agent_avg: 17.9
   agent_band: emerging
   agent_native: 0
-  agent_raw: 21.8
+  agent_raw: 23.9
   agent_ready: 0
   band: emerging
-  best: 38.4
-  composite_avg: 27.0
+  best: 37.2
+  composite_avg: 27.7
   composite_band: thin
-  composite_raw: 35.6
+  composite_raw: 34.7
   developing: 0
   exemplar: 0
-  rating: 22.7
+  rating: 23.8
   scored: 4
-  spread: 4.9
+  spread: 5.3
   strength: 0
   strong: 0
-  worst: 33.5
+  worst: 31.9
 estate_root: null
 estate_root_name: null
 image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/harness.png
@@ -37,33 +37,33 @@ member_bands:
   - &id001
     acquired: null
     agent_band: agent-aware
-    agent_score: 19.0
+    agent_score: 18.6
     api_count: 1
     api_count_basis: published
     immediate_parent: harness
     name: Harness Cloud Cost Management
     relationship: product
     score_band: thin
-    score_composite: 38.4
+    score_composite: 37.2
     slug: harness-cloud-cost
     source: declared
   - &id002
     acquired: null
     agent_band: agent-aware
-    agent_score: 26.4
+    agent_score: 25.9
     api_count: 6
     api_count_basis: published
     immediate_parent: harness
     name: Armory
     relationship: acquisition
     score_band: thin
-    score_composite: 36.8
+    score_composite: 36.0
     slug: armory
     source: prose
   - &id003
     acquired: null
     agent_band: agent-aware
-    agent_score: 21.3
+    agent_score: 25.5
     api_count: 1
     api_count_basis: published
     immediate_parent: harness
@@ -76,14 +76,14 @@ member_bands:
   - &id004
     acquired: null
     agent_band: agent-aware
-    agent_score: 20.6
+    agent_score: 25.5
     api_count: 1
     api_count_basis: published
     immediate_parent: harness
     name: Drone
     relationship: acquisition
     score_band: thin
-    score_composite: 33.5
+    score_composite: 31.9
     slug: drone
     source: prose
   label: Thin
@@ -98,7 +98,7 @@ members:
 members_unrated: []
 name: Harness
 overview: 'Harness publishes its API surface across 4 provider profiles indexed on the APIs.io network,
-  of which 4 carry a rating. The rated members span 4.9 points, from 38.4 down to 33.5.
+  of which 4 carry a rating. The rated members span 5.3 points, from 37.2 down to 31.9.
 
 
   Its highest-rated surfaces are Harness Cloud Cost Management, Armory, Overops, Drone.'

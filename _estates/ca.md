@@ -8,21 +8,21 @@ description: CA Technologies (originally Computer Associates) was a major enterp
   Rally / Agile Central, Clarity PPM, BlazeMeter, AutoSys workload automation, and mainframe management
   suites. The primary developer portal is developer.broadcom.com.
 estate_rating:
-  agent_avg: 7.7
+  agent_avg: 8.6
   agent_band: minimal
   agent_native: 0
   agent_raw: 0.8
   agent_ready: 0
   band: emerging
-  best: 19.3
-  composite_avg: 15.4
+  best: 17.8
+  composite_avg: 16.3
   composite_band: emerging
-  composite_raw: 7.3
+  composite_raw: 6.6
   developing: 0
   exemplar: 0
-  rating: 12.3
+  rating: 13.2
   scored: 3
-  spread: 19.3
+  spread: 17.8
   strength: 0
   strong: 0
   worst: 0.0
@@ -46,7 +46,7 @@ member_bands:
     name: Runscope
     relationship: acquisition
     score_band: emerging
-    score_composite: 19.3
+    score_composite: 17.8
     slug: runscope
     source: prose
   label: Emerging
@@ -65,7 +65,7 @@ member_bands:
     name: Arcot Systems
     relationship: acquisition
     score_band: minimal
-    score_composite: 2.7
+    score_composite: 1.9
     slug: arcot-systems
     source: declared
   - &id003
@@ -92,7 +92,7 @@ members:
 members_unrated: []
 name: CA Technologies (Broadcom)
 overview: 'CA Technologies (Broadcom) publishes its API surface across 3 provider profiles indexed on
-  the APIs.io network, of which 3 carry a rating. The rated members span 19.3 points, from 19.3 down to
+  the APIs.io network, of which 3 carry a rating. The rated members span 17.8 points, from 17.8 down to
   0.0.
 
 

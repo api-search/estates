@@ -12,24 +12,24 @@ description: 'Mitratech is an Austin, Texas based enterprise software company su
   2.0 API Explorer, TeamConnect 7.2+ ships a modernized OAuth 2.0 REST API on each customer instance,
   and mitratech.com itself serves an OAuth-protected Model Context Protocol server.'
 estate_rating:
-  agent_avg: 10.3
+  agent_avg: 11.8
   agent_band: emerging
   agent_native: 0
-  agent_raw: 7.7
+  agent_raw: 9.5
   agent_ready: 0
   band: emerging
-  best: 36.7
-  composite_avg: 18.2
+  best: 34.6
+  composite_avg: 19.0
   composite_band: emerging
-  composite_raw: 15.0
+  composite_raw: 14.0
   developing: 0
   exemplar: 0
-  rating: 15.0
+  rating: 16.1
   scored: 3
-  spread: 33.3
+  spread: 32.0
   strength: 0
   strong: 0
-  worst: 3.4
+  worst: 2.6
 estate_root: null
 estate_root_name: null
 image: https://mitratech.com/wp-content/uploads/Mitratech_Web-Assets_Home-Feature-Image-HD-1024x577.png
@@ -43,14 +43,14 @@ member_bands:
   - &id001
     acquired: null
     agent_band: agent-aware
-    agent_score: 23.0
+    agent_score: 28.4
     api_count: 2
     api_count_basis: published
     immediate_parent: mitratech
     name: Trakstar
     relationship: acquisition
     score_band: thin
-    score_composite: 36.7
+    score_composite: 34.6
     slug: trakstar
     source: prose
   label: Thin
@@ -69,7 +69,7 @@ member_bands:
     name: Alyne
     relationship: acquisition
     score_band: minimal
-    score_composite: 4.8
+    score_composite: 4.7
     slug: alyne
     source: declared
   - &id003
@@ -82,7 +82,7 @@ member_bands:
     name: Prevalent
     relationship: acquisition
     score_band: minimal
-    score_composite: 3.4
+    score_composite: 2.6
     slug: prevalent
     source: declared
   label: Minimal
@@ -96,7 +96,7 @@ members:
 members_unrated: []
 name: Mitratech
 overview: 'Mitratech publishes its API surface across 3 provider profiles indexed on the APIs.io network,
-  of which 3 carry a rating. The rated members span 33.3 points, from 36.7 down to 3.4.
+  of which 3 carry a rating. The rated members span 32.0 points, from 34.6 down to 2.6.
 
 
   Its highest-rated surfaces are Trakstar, Alyne, Prevalent.'

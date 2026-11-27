@@ -9,21 +9,21 @@ description: Berkshire Hathaway is a multinational conglomerate holding company 
   a public API Center providing customer APIs for shipment tracking, pricing, scheduling, and waybill
   management.
 estate_rating:
-  agent_avg: 8.9
-  agent_band: minimal
+  agent_avg: 10.1
+  agent_band: emerging
   agent_native: 0
-  agent_raw: 5.9
+  agent_raw: 7.0
   agent_ready: 1
   band: emerging
-  best: 50.1
-  composite_avg: 17.2
+  best: 49.9
+  composite_avg: 18.1
   composite_band: emerging
   composite_raw: 14.1
   developing: 1
   exemplar: 0
-  rating: 13.9
+  rating: 14.9
   scored: 5
-  spread: 47.5
+  spread: 47.3
   strength: 1
   strong: 0
   worst: 2.6
@@ -40,35 +40,41 @@ member_bands:
   - &id001
     acquired: null
     agent_band: agent-ready
-    agent_score: 29.4
+    agent_score: 33.4
     api_count: 16
     api_count_basis: published
     immediate_parent: berkshire-hathaway
     name: BNSF
     relationship: subsidiary
     score_band: developing
-    score_composite: 50.1
+    score_composite: 49.9
     slug: bnsf
     source: declared
   label: Developing
   open: false
-- band: minimal
-  blurb: Almost no public developer surface
-  count: 4
+- band: emerging
+  blurb: Early or largely undocumented
+  count: 1
   items:
   - &id002
     acquired: null
     agent_band: human-only
-    agent_score: 0.0
+    agent_score: 1.7
     api_count: 0
     api_count_basis: split
     immediate_parent: berkshire-hathaway
     name: GEICO
     relationship: subsidiary
-    score_band: minimal
-    score_composite: 10.8
+    score_band: emerging
+    score_composite: 12.5
     slug: geico
     source: prose
+  label: Emerging
+  open: false
+- band: minimal
+  blurb: Almost no public developer surface
+  count: 3
+  items:
   - &id003
     acquired: null
     agent_band: human-only
@@ -79,7 +85,7 @@ member_bands:
     name: Alleghany
     relationship: acquisition
     score_band: minimal
-    score_composite: 3.8
+    score_composite: 3.0
     slug: alleghany
     source: declared
   - &id004
@@ -92,7 +98,7 @@ member_bands:
     name: Dairyqueen
     relationship: subsidiary
     score_band: minimal
-    score_composite: 3.4
+    score_composite: 2.6
     slug: dairyqueen
     source: prose
   - &id005
@@ -121,7 +127,7 @@ members:
 members_unrated: []
 name: Berkshire Hathaway
 overview: 'Berkshire Hathaway publishes its API surface across 5 provider profiles indexed on the APIs.io
-  network, of which 5 carry a rating. The rated members span 47.5 points, from 50.1 down to 2.6.
+  network, of which 5 carry a rating. The rated members span 47.3 points, from 49.9 down to 2.6.
 
 
   Its highest-rated surfaces are BNSF, GEICO, Alleghany, Dairyqueen, Precision Castparts.'

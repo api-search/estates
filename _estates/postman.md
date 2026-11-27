@@ -7,21 +7,21 @@ description: Postman is the world's leading API platform, used by 35+ million de
   Builder, the Postman MCP Server and MCP Generator, API Governance, the Private API Network, Live Collections,
   Insights, and a public Postman API Network with millions of public workspaces.
 estate_rating:
-  agent_avg: 11.7
+  agent_avg: 12.6
   agent_band: emerging
   agent_native: 0
-  agent_raw: 11.5
+  agent_raw: 12.2
   agent_ready: 1
   band: emerging
-  best: 47.9
-  composite_avg: 20.3
+  best: 50.3
+  composite_avg: 21.8
   composite_band: emerging
-  composite_raw: 20.4
+  composite_raw: 21.5
   developing: 1
   exemplar: 0
-  rating: 16.9
+  rating: 18.1
   scored: 6
-  spread: 47.9
+  spread: 50.3
   strength: 1
   strong: 0
   worst: 0.0
@@ -38,54 +38,54 @@ member_bands:
   - &id001
     acquired: 2025
     agent_band: agent-aware
-    agent_score: 21.0
+    agent_score: 20.5
     api_count: 13
     api_count_basis: split
     immediate_parent: postman
     name: Liblab
     relationship: acquisition
     score_band: developing
-    score_composite: 47.9
+    score_composite: 50.3
     slug: liblab
     source: declared
   label: Developing
   open: false
 - band: thin
   blurb: Limited public surface area
-  count: 2
+  count: 1
   items:
   - &id002
     acquired: 2026
     agent_band: agent-ready
-    agent_score: 38.6
+    agent_score: 42.8
     api_count: 1
     api_count_basis: published
     immediate_parent: postman
     name: Fern
     relationship: acquisition
     score_band: thin
-    score_composite: 29.2
+    score_composite: 35.7
     slug: fern-api
-    source: declared
-  - &id003
-    acquired: 2023
-    agent_band: agent-aware
-    agent_score: 8.6
-    api_count: 2
-    api_count_basis: split
-    immediate_parent: postman
-    name: Akita Software
-    relationship: acquisition
-    score_band: thin
-    score_composite: 26.2
-    slug: akita-software
     source: declared
   label: Thin
   open: false
 - band: emerging
   blurb: Early or largely undocumented
-  count: 1
+  count: 2
   items:
+  - &id003
+    acquired: 2023
+    agent_band: agent-aware
+    agent_score: 9.1
+    api_count: 2
+    api_count_basis: split
+    immediate_parent: postman
+    name: Akita Software
+    relationship: acquisition
+    score_band: emerging
+    score_composite: 24.5
+    slug: akita-software
+    source: declared
   - &id004
     acquired: null
     agent_band: human-only
@@ -96,7 +96,7 @@ member_bands:
     name: Newman
     relationship: product
     score_band: emerging
-    score_composite: 13.8
+    score_composite: 14.2
     slug: newman
     source: declared
   label: Emerging
@@ -115,7 +115,7 @@ member_bands:
     name: Postman Echo
     relationship: product
     score_band: minimal
-    score_composite: 5.2
+    score_composite: 4.3
     slug: postman-echo
     source: declared
   - &id006
@@ -145,7 +145,7 @@ members:
 members_unrated: []
 name: Postman
 overview: 'Postman publishes its API surface across 6 provider profiles indexed on the APIs.io network,
-  of which 6 carry a rating. The rated members span 47.9 points, from 47.9 down to 0.0.
+  of which 6 carry a rating. The rated members span 50.3 points, from 50.3 down to 0.0.
 
 
   Its highest-rated surfaces are Liblab, Fern, Akita Software, Newman, Postman Echo.'

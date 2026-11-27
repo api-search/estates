@@ -8,18 +8,18 @@ estate_rating:
   agent_avg: 23.5
   agent_band: emerging
   agent_native: 0
-  agent_raw: 29.2
+  agent_raw: 28.7
   agent_ready: 5
   band: thin
-  best: 82.6
-  composite_avg: 38.0
+  best: 82.4
+  composite_avg: 38.5
   composite_band: thin
-  composite_raw: 46.9
+  composite_raw: 46.8
   developing: 2
   exemplar: 4
-  rating: 32.2
+  rating: 32.5
   scored: 10
-  spread: 82.6
+  spread: 82.4
   strength: 14
   strong: 0
   worst: 0.0
@@ -36,53 +36,53 @@ member_bands:
   - &id001
     acquired: null
     agent_band: agent-ready
-    agent_score: 65.7
+    agent_score: 64.4
     api_count: 4
     api_count_basis: published
     immediate_parent: atlassian
     name: Jira
     relationship: product
     score_band: exemplar
-    score_composite: 82.6
+    score_composite: 82.4
     slug: jira
     source: declared
   - &id002
     acquired: null
     agent_band: agent-ready
-    agent_score: 56.9
+    agent_score: 55.8
     api_count: 3
     api_count_basis: published
     immediate_parent: atlassian
     name: Confluence
     relationship: product
     score_band: exemplar
-    score_composite: 78.0
+    score_composite: 77.7
     slug: confluence
     source: declared
   - &id003
     acquired: null
     agent_band: agent-ready
-    agent_score: 49.1
+    agent_score: 48.1
     api_count: 2
     api_count_basis: published
     immediate_parent: atlassian
     name: Atlassian Compass
     relationship: product
     score_band: exemplar
-    score_composite: 75.8
+    score_composite: 75.4
     slug: atlassian-compass
     source: declared
   - &id004
     acquired: null
     agent_band: agent-ready
-    agent_score: 36.0
+    agent_score: 35.3
     api_count: 1
     api_count_basis: published
     immediate_parent: atlassian
     name: Bitbucket
     relationship: acquisition
     score_band: exemplar
-    score_composite: 72.0
+    score_composite: 71.9
     slug: bitbucket
     source: declared
   label: Exemplar
@@ -94,27 +94,27 @@ member_bands:
   - &id005
     acquired: null
     agent_band: agent-ready
-    agent_score: 34.9
+    agent_score: 34.3
     api_count: 1
     api_count_basis: published
     immediate_parent: bitbucket
     name: Bitbucket Pipelines
     relationship: product
     score_band: developing
-    score_composite: 53.5
+    score_composite: 51.1
     slug: bitbucket-pipelines
     source: declared
   - &id006
     acquired: null
     agent_band: agent-aware
-    agent_score: 27.1
+    agent_score: 26.5
     api_count: 12
     api_count_basis: published
     immediate_parent: atlassian
     name: OpsGenie
     relationship: acquisition
     score_band: developing
-    score_composite: 48.9
+    score_composite: 48.6
     slug: opsgenie
     source: declared
   label: Developing
@@ -126,14 +126,14 @@ member_bands:
   - &id007
     acquired: null
     agent_band: agent-aware
-    agent_score: 20.1
+    agent_score: 19.7
     api_count: 1
     api_count_basis: published
     immediate_parent: atlassian
     name: Statuspage
     relationship: product
     score_band: thin
-    score_composite: 35.1
+    score_composite: 36.0
     slug: statuspage
     source: declared
   label: Thin
@@ -152,7 +152,7 @@ member_bands:
     name: Optic
     relationship: acquisition
     score_band: emerging
-    score_composite: 19.7
+    score_composite: 21.8
     slug: optic
     source: prose
   label: Emerging
@@ -171,7 +171,7 @@ member_bands:
     name: Wikidocs
     relationship: acquisition
     score_band: minimal
-    score_composite: 3.4
+    score_composite: 2.6
     slug: wikidocs
     source: prose
   - &id010
@@ -205,7 +205,7 @@ members:
 members_unrated: []
 name: Atlassian
 overview: 'Atlassian publishes its API surface across 10 provider profiles indexed on the APIs.io network,
-  of which 10 carry a rating. The rated members span 82.6 points, from 82.6 down to 0.0.
+  of which 10 carry a rating. The rated members span 82.4 points, from 82.4 down to 0.0.
 
 
   Its highest-rated surfaces are Jira, Confluence, Atlassian Compass, Bitbucket, Bitbucket Pipelines.'
@@ -221,7 +221,7 @@ subfamilies:
   members:
   - name: Bitbucket Pipelines
     score_band: developing
-    score_composite: 53.5
+    score_composite: 51.1
     slug: bitbucket-pipelines
   name: Bitbucket
   on_network: true

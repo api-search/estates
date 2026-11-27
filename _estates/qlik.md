@@ -3,24 +3,24 @@ api_total: 129
 category: Estates
 description: APIs for Qlik's analytics and data integration platform.
 estate_rating:
-  agent_avg: 16.4
+  agent_avg: 16.8
   agent_band: emerging
   agent_native: 0
-  agent_raw: 19.2
+  agent_raw: 19.1
   agent_ready: 3
-  band: emerging
-  best: 74.2
-  composite_avg: 29.7
+  band: thin
+  best: 72.9
+  composite_avg: 30.4
   composite_band: thin
   composite_raw: 35.6
   developing: 1
   exemplar: 1
-  rating: 24.4
+  rating: 25.0
   scored: 8
-  spread: 71.1
+  spread: 70.7
   strength: 6
   strong: 1
-  worst: 3.1
+  worst: 2.2
 estate_root: null
 estate_root_name: null
 image: https://www.qlik.com/us/-/media/images/qlik/global/qlik-logo.png
@@ -34,14 +34,14 @@ member_bands:
   - &id001
     acquired: null
     agent_band: agent-ready
-    agent_score: 45.6
+    agent_score: 44.7
     api_count: 78
     api_count_basis: published
     immediate_parent: qlik
     name: Qlik Sense
     relationship: product
     score_band: exemplar
-    score_composite: 74.2
+    score_composite: 72.9
     slug: qliksense
     source: declared
   label: Exemplar
@@ -53,14 +53,14 @@ member_bands:
   - &id002
     acquired: null
     agent_band: agent-ready
-    agent_score: 45.7
+    agent_score: 46.8
     api_count: 16
     api_count_basis: published
     immediate_parent: qlik
     name: Talend
     relationship: product
     score_band: strong
-    score_composite: 59.9
+    score_composite: 62.0
     slug: talend
     source: parent-company-property
   label: Strong
@@ -72,14 +72,14 @@ member_bands:
   - &id003
     acquired: null
     agent_band: human-only
-    agent_score: 5.0
+    agent_score: 4.9
     api_count: 10
     api_count_basis: split
     immediate_parent: qlik
     name: QlikView
     relationship: product
     score_band: developing
-    score_composite: 48.1
+    score_composite: 48.0
     slug: qlikview
     source: declared
   label: Developing
@@ -91,27 +91,27 @@ member_bands:
   - &id004
     acquired: null
     agent_band: agent-ready
-    agent_score: 31.8
+    agent_score: 31.1
     api_count: 6
     api_count_basis: published
     immediate_parent: qlik
     name: Qlik Sense Enterprise
     relationship: product
     score_band: thin
-    score_composite: 36.6
+    score_composite: 38.4
     slug: qlik-sense-enterprise
     source: declared
   - &id005
     acquired: null
     agent_band: agent-aware
-    agent_score: 22.7
+    agent_score: 22.2
     api_count: 13
     api_count_basis: split
     immediate_parent: qlik
     name: Qlik Cloud
     relationship: product
     score_band: thin
-    score_composite: 31.9
+    score_composite: 32.8
     slug: qlik-cloud
     source: declared
   label: Thin
@@ -130,7 +130,7 @@ member_bands:
     name: Upsolver
     relationship: product
     score_band: emerging
-    score_composite: 16.4
+    score_composite: 15.6
     slug: upsolver
     source: parent-company-property
   - &id007
@@ -143,7 +143,7 @@ member_bands:
     name: Qlik Mashups
     relationship: product
     score_band: emerging
-    score_composite: 14.4
+    score_composite: 12.9
     slug: qlik-mashups
     source: declared
   label: Emerging
@@ -162,7 +162,7 @@ member_bands:
     name: Blendr.io
     relationship: acquisition
     score_band: minimal
-    score_composite: 3.1
+    score_composite: 2.2
     slug: blendr
     source: prose
   label: Minimal
@@ -201,7 +201,7 @@ members:
 members_unrated: []
 name: Qlik
 overview: 'Qlik publishes its API surface across 9 provider profiles indexed on the APIs.io network, of
-  which 9 carry a rating. The rated members span 71.1 points, from 74.2 down to 3.1.
+  which 9 carry a rating. The rated members span 70.7 points, from 72.9 down to 2.2.
 
 
   Its highest-rated surfaces are Qlik Sense, Talend, QlikView, Qlik Sense Enterprise, Qlik Cloud.'

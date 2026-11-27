@@ -12,21 +12,21 @@ description: OneTrust is an enterprise trust, privacy, and AI-governance platfor
   against a per-tenant environment host, and the portal also serves an RFC 9727 /.well-known/api-catalog,
   an llms.txt, and a public remote MCP server.
 estate_rating:
-  agent_avg: 7.8
+  agent_avg: 8.6
   agent_band: minimal
   agent_native: 0
   agent_raw: 1.0
   agent_ready: 0
   band: emerging
-  best: 26.0
-  composite_avg: 17.5
+  best: 24.7
+  composite_avg: 18.5
   composite_band: emerging
-  composite_raw: 13.1
+  composite_raw: 12.4
   developing: 0
   exemplar: 0
-  rating: 13.6
+  rating: 14.5
   scored: 3
-  spread: 23.4
+  spread: 22.1
   strength: 0
   strong: 0
   worst: 2.6
@@ -50,7 +50,7 @@ member_bands:
     name: Convercent
     relationship: acquisition
     score_band: emerging
-    score_composite: 26.0
+    score_composite: 24.7
     slug: convercent
     source: prose
   label: Emerging
@@ -69,7 +69,7 @@ member_bands:
     name: Tugboat Logic
     relationship: product
     score_band: minimal
-    score_composite: 10.8
+    score_composite: 10.0
     slug: tugboat-logic
     source: declared
   - &id003
@@ -96,7 +96,7 @@ members:
 members_unrated: []
 name: OneTrust
 overview: 'OneTrust publishes its API surface across 3 provider profiles indexed on the APIs.io network,
-  of which 3 carry a rating. The rated members span 23.4 points, from 26.0 down to 2.6.
+  of which 3 carry a rating. The rated members span 22.1 points, from 24.7 down to 2.6.
 
 
   Its highest-rated surfaces are Convercent, Tugboat Logic, Planetly.'

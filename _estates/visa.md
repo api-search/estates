@@ -8,21 +8,21 @@ description: Visa is a global payment technology company that facilitates electr
   The Visa Developer platform provides APIs for money movement (Visa Direct), merchant intelligence, account
   validation, transaction controls, foreign exchange, digital wallets, tokenization, and more.
 estate_rating:
-  agent_avg: 13.1
+  agent_avg: 14.3
   agent_band: emerging
   agent_native: 0
-  agent_raw: 14.6
+  agent_raw: 15.7
   agent_ready: 1
   band: emerging
-  best: 62.9
-  composite_avg: 22.4
+  best: 63.2
+  composite_avg: 23.3
   composite_band: emerging
-  composite_raw: 25.1
+  composite_raw: 24.8
   developing: 0
   exemplar: 0
-  rating: 18.7
+  rating: 19.7
   scored: 4
-  spread: 61.0
+  spread: 61.3
   strength: 2
   strong: 1
   worst: 1.9
@@ -39,14 +39,14 @@ member_bands:
   - &id001
     acquired: null
     agent_band: agent-ready
-    agent_score: 39.5
+    agent_score: 38.7
     api_count: 2
     api_count_basis: published
     immediate_parent: visa
     name: Currencycloud
     relationship: product
     score_band: strong
-    score_composite: 62.9
+    score_composite: 63.2
     slug: currencycloud
     source: prose
   label: Strong
@@ -58,14 +58,14 @@ member_bands:
   - &id002
     acquired: null
     agent_band: agent-aware
-    agent_score: 19.0
+    agent_score: 23.9
     api_count: 1
     api_count_basis: published
     immediate_parent: visa
     name: Pismo
     relationship: acquisition
     score_band: thin
-    score_composite: 28.9
+    score_composite: 28.4
     slug: pismo
     source: prose
   label: Thin
@@ -84,7 +84,7 @@ member_bands:
     name: Featurespace
     relationship: acquisition
     score_band: minimal
-    score_composite: 6.8
+    score_composite: 5.8
     slug: featurespace
     source: prose
   - &id004
@@ -112,7 +112,7 @@ members:
 members_unrated: []
 name: Visa
 overview: 'Visa publishes its API surface across 4 provider profiles indexed on the APIs.io network, of
-  which 4 carry a rating. The rated members span 61.0 points, from 62.9 down to 1.9.
+  which 4 carry a rating. The rated members span 61.3 points, from 63.2 down to 1.9.
 
 
   Its highest-rated surfaces are Currencycloud, Pismo, Featurespace, Payworks.'

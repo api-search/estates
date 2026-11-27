@@ -9,24 +9,24 @@ description: 'Enghouse Systems Limited (TSX: ENGH) is a publicly traded Canadian
   — telecom OSS/BSS, media and broadcast, and network monitoring; plus transportation, public-safety and
   transit systems). The company grows largely through acquisition of specialized software brands.'
 estate_rating:
-  agent_avg: 7.7
+  agent_avg: 8.6
   agent_band: minimal
   agent_native: 0
   agent_raw: 0.8
   agent_ready: 0
   band: emerging
-  best: 32.9
-  composite_avg: 17.8
+  best: 29.5
+  composite_avg: 18.5
   composite_band: emerging
-  composite_raw: 13.8
+  composite_raw: 12.6
   developing: 0
   exemplar: 0
-  rating: 13.8
+  rating: 14.5
   scored: 3
-  spread: 28.9
+  spread: 26.0
   strength: 0
   strong: 0
-  worst: 4.0
+  worst: 3.5
 estate_root: null
 estate_root_name: null
 image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/enghouse.png
@@ -47,7 +47,7 @@ member_bands:
     name: Lifesize
     relationship: acquisition
     score_band: thin
-    score_composite: 32.9
+    score_composite: 29.5
     slug: lifesize
     source: prose
   label: Thin
@@ -63,11 +63,11 @@ member_bands:
     api_count: 0
     api_count_basis: split
     immediate_parent: enghouse
-    name: Qumu
+    name: Altitude Software
     relationship: acquisition
     score_band: minimal
-    score_composite: 4.4
-    slug: qumu
+    score_composite: 4.7
+    slug: altitude-software
     source: prose
   - &id003
     acquired: null
@@ -76,11 +76,11 @@ member_bands:
     api_count: 0
     api_count_basis: split
     immediate_parent: enghouse
-    name: Altitude Software
+    name: Qumu
     relationship: acquisition
     score_band: minimal
-    score_composite: 4.0
-    slug: altitude-software
+    score_composite: 3.5
+    slug: qumu
     source: prose
   label: Minimal
   open: false
@@ -93,10 +93,10 @@ members:
 members_unrated: []
 name: Enghouse
 overview: 'Enghouse publishes its API surface across 3 provider profiles indexed on the APIs.io network,
-  of which 3 carry a rating. The rated members span 28.9 points, from 32.9 down to 4.0.
+  of which 3 carry a rating. The rated members span 26.0 points, from 29.5 down to 3.5.
 
 
-  Its highest-rated surfaces are Lifesize, Qumu, Altitude Software.'
+  Its highest-rated surfaces are Lifesize, Altitude Software, Qumu.'
 parent_provider: enghouse
 permalink: /estates/enghouse/
 slug: enghouse

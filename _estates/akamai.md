@@ -6,21 +6,21 @@ description: Akamai is a global content delivery network (CDN), cloud services, 
   edge platform spans over 4,000 locations in 130+ countries, enabling customers to accelerate content
   delivery, protect against cyberattacks, and run cloud applications at the edge of the internet.
 estate_rating:
-  agent_avg: 9.9
-  agent_band: minimal
+  agent_avg: 10.8
+  agent_band: emerging
   agent_native: 0
-  agent_raw: 8.2
+  agent_raw: 8.8
   agent_ready: 0
   band: emerging
-  best: 38.4
-  composite_avg: 16.9
+  best: 37.6
+  composite_avg: 17.6
   composite_band: emerging
-  composite_raw: 14.1
+  composite_raw: 13.8
   developing: 0
   exemplar: 0
-  rating: 14.1
+  rating: 14.9
   scored: 6
-  spread: 38.4
+  spread: 37.6
   strength: 0
   strong: 0
   worst: 0.0
@@ -37,27 +37,27 @@ member_bands:
   - &id001
     acquired: null
     agent_band: agent-aware
-    agent_score: 27.9
+    agent_score: 27.3
     api_count: 1
     api_count_basis: published
     immediate_parent: akamai
     name: Akamai API Security
     relationship: product
     score_band: thin
-    score_composite: 38.4
+    score_composite: 37.6
     slug: akamai-api-security
     source: declared
   - &id002
     acquired: null
     agent_band: agent-aware
-    agent_score: 20.6
+    agent_score: 25.0
     api_count: 1
     api_count_basis: published
     immediate_parent: akamai
     name: Styra
     relationship: acquisition
     score_band: thin
-    score_composite: 30.6
+    score_composite: 30.7
     slug: styra
     source: prose
   label: Thin
@@ -76,7 +76,7 @@ member_bands:
     name: Noname Security
     relationship: product
     score_band: minimal
-    score_composite: 9.6
+    score_composite: 9.4
     slug: noname-security
     source: parent-company-property
   - &id004
@@ -89,7 +89,7 @@ member_bands:
     name: Guardicore
     relationship: product
     score_band: minimal
-    score_composite: 3.4
+    score_composite: 2.6
     slug: guardicore
     source: parent-company-property
   - &id005
@@ -152,7 +152,7 @@ members:
 members_unrated: []
 name: Akamai
 overview: 'Akamai publishes its API surface across 7 provider profiles indexed on the APIs.io network,
-  of which 7 carry a rating. The rated members span 38.4 points, from 38.4 down to 0.0.
+  of which 7 carry a rating. The rated members span 37.6 points, from 37.6 down to 0.0.
 
 
   Its highest-rated surfaces are Akamai API Security, Styra, Noname Security, Guardicore, Soha Systems.'

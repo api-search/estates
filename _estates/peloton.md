@@ -9,21 +9,21 @@ description: A connected fitness company offering stationary bikes, treadmills, 
   surfaces are internal and only reachable through the consumer apps. Reverse-engineered community libraries
   exist on GitHub but are unsupported by Peloton.
 estate_rating:
-  agent_avg: 7.4
+  agent_avg: 8.2
   agent_band: minimal
   agent_native: 0
   agent_raw: 0.0
   agent_ready: 0
   band: emerging
-  best: 10.3
-  composite_avg: 14.6
+  best: 8.8
+  composite_avg: 15.5
   composite_band: emerging
-  composite_raw: 5.2
+  composite_raw: 4.7
   developing: 0
   exemplar: 0
-  rating: 11.7
+  rating: 12.6
   scored: 3
-  spread: 10.3
+  spread: 8.8
   strength: 0
   strong: 0
   worst: 0.0
@@ -47,7 +47,7 @@ member_bands:
     name: Breathwrk
     relationship: product
     score_band: minimal
-    score_composite: 10.3
+    score_composite: 8.8
     slug: breathwrk
     source: prose
   - &id002
@@ -60,7 +60,7 @@ member_bands:
     name: Peloton Interactive
     relationship: product
     score_band: minimal
-    score_composite: 5.4
+    score_composite: 5.2
     slug: peloton-interactive
     source: declared
   - &id003
@@ -87,7 +87,7 @@ members:
 members_unrated: []
 name: Peloton
 overview: 'Peloton publishes its API surface across 3 provider profiles indexed on the APIs.io network,
-  of which 3 carry a rating. The rated members span 10.3 points, from 10.3 down to 0.0.
+  of which 3 carry a rating. The rated members span 8.8 points, from 8.8 down to 0.0.
 
 
   Its highest-rated surfaces are Breathwrk, Peloton Interactive, Atlas Wearables.'

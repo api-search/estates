@@ -5,64 +5,58 @@ description: A multinational semiconductor company designing high-performance pr
   and adaptive computing solutions. Competes in data center, gaming, and embedded markets with its Ryzen,
   EPYC, and Radeon product lines.
 estate_rating:
-  agent_avg: 10.0
+  agent_avg: 10.8
   agent_band: emerging
   agent_native: 0
-  agent_raw: 7.0
+  agent_raw: 6.8
   agent_ready: 0
   band: emerging
-  best: 26.3
-  composite_avg: 18.1
+  best: 25.2
+  composite_avg: 19.0
   composite_band: emerging
-  composite_raw: 14.7
+  composite_raw: 13.9
   developing: 0
   exemplar: 0
-  rating: 14.9
+  rating: 15.7
   scored: 3
-  spread: 22.6
+  spread: 22.0
   strength: 0
   strong: 0
-  worst: 3.7
+  worst: 3.2
 estate_root: null
 estate_root_name: null
 image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/amd.png
 is_subfamily: false
 layout: estate
 member_bands:
-- band: thin
-  blurb: Limited public surface area
-  count: 1
+- band: emerging
+  blurb: Early or largely undocumented
+  count: 2
   items:
   - &id001
     acquired: null
     agent_band: agent-aware
-    agent_score: 15.5
+    agent_score: 15.1
     api_count: 0
     api_count_basis: split
     immediate_parent: amd
     name: Xilinx
     relationship: product
-    score_band: thin
-    score_composite: 26.3
+    score_band: emerging
+    score_composite: 25.2
     slug: xilinx
     source: parent-company-property
-  label: Thin
-  open: false
-- band: emerging
-  blurb: Early or largely undocumented
-  count: 1
-  items:
   - &id002
     acquired: 2022
     agent_band: agent-aware
-    agent_score: 5.4
+    agent_score: 5.3
     api_count: 1
     api_count_basis: split
     immediate_parent: amd
     name: Pensando *
     relationship: acquisition
     score_band: emerging
-    score_composite: 14.0
+    score_composite: 13.2
     slug: pensando
     source: declared
   label: Emerging
@@ -81,7 +75,7 @@ member_bands:
     name: Mipsology
     relationship: product
     score_band: minimal
-    score_composite: 3.7
+    score_composite: 3.2
     slug: mipsology
     source: parent-company-property
   label: Minimal
@@ -95,7 +89,7 @@ members:
 members_unrated: []
 name: AMD
 overview: 'AMD publishes its API surface across 3 provider profiles indexed on the APIs.io network, of
-  which 3 carry a rating. The rated members span 22.6 points, from 26.3 down to 3.7.
+  which 3 carry a rating. The rated members span 22.0 points, from 25.2 down to 3.2.
 
 
   Its highest-rated surfaces are Xilinx, Pensando *, Mipsology.'

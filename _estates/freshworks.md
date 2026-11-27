@@ -4,21 +4,21 @@ category: Estates
 description: Freshworks is a software company that develops cloud-based business software including customer
   support, IT service management, sales force automation, marketing automation, and HR applications.
 estate_rating:
-  agent_avg: 18.2
+  agent_avg: 19.2
   agent_band: emerging
   agent_native: 0
-  agent_raw: 22.6
+  agent_raw: 23.5
   agent_ready: 2
   band: emerging
-  best: 72.5
-  composite_avg: 26.9
+  best: 71.5
+  composite_avg: 27.4
   composite_band: thin
-  composite_raw: 31.7
+  composite_raw: 31.3
   developing: 0
   exemplar: 1
-  rating: 23.4
+  rating: 24.1
   scored: 7
-  spread: 72.5
+  spread: 71.5
   strength: 3
   strong: 0
   worst: 0.0
@@ -35,14 +35,14 @@ member_bands:
   - &id001
     acquired: null
     agent_band: agent-ready
-    agent_score: 35.1
+    agent_score: 34.4
     api_count: 2
     api_count_basis: published
     immediate_parent: freshworks
     name: FireHydrant
     relationship: product
     score_band: exemplar
-    score_composite: 72.5
+    score_composite: 71.5
     slug: firehydrant
     source: prose
   label: Exemplar
@@ -54,41 +54,41 @@ member_bands:
   - &id002
     acquired: null
     agent_band: agent-aware
-    agent_score: 22.8
+    agent_score: 23.4
     api_count: 1
     api_count_basis: published
     immediate_parent: freshworks
     name: Freshchat
     relationship: product
     score_band: thin
-    score_composite: 37.3
+    score_composite: 36.2
     slug: freshchat
     source: declared
   - &id003
     acquired: null
-    agent_band: agent-ready
-    agent_score: 43.3
-    api_count: 1
-    api_count_basis: published
-    immediate_parent: freshworks
-    name: Freshservice
-    relationship: product
-    score_band: thin
-    score_composite: 36.2
-    slug: freshservice
-    source: declared
-  - &id004
-    acquired: null
     agent_band: agent-aware
-    agent_score: 19.0
+    agent_score: 19.7
     api_count: 1
     api_count_basis: published
     immediate_parent: freshworks
     name: Freshsales
     relationship: product
     score_band: thin
-    score_composite: 36.1
+    score_composite: 36.2
     slug: freshsales
+    source: declared
+  - &id004
+    acquired: null
+    agent_band: agent-ready
+    agent_score: 43.4
+    api_count: 1
+    api_count_basis: published
+    immediate_parent: freshworks
+    name: Freshservice
+    relationship: product
+    score_band: thin
+    score_composite: 35.8
+    slug: freshservice
     source: declared
   label: Thin
   open: false
@@ -99,27 +99,27 @@ member_bands:
   - &id005
     acquired: null
     agent_band: agent-aware
-    agent_score: 20.6
+    agent_score: 26.5
     api_count: 1
     api_count_basis: published
     immediate_parent: freshworks
     name: Freshteam
     relationship: product
     score_band: emerging
-    score_composite: 25.8
+    score_composite: 26.1
     slug: freshteam
     source: declared
   - &id006
     acquired: null
     agent_band: agent-aware
-    agent_score: 17.6
+    agent_score: 17.3
     api_count: 1
     api_count_basis: split
     immediate_parent: firehydrant
     name: Blameless
     relationship: product
     score_band: emerging
-    score_composite: 13.7
+    score_composite: 13.1
     slug: blameless
     source: parent-company-property
   label: Emerging
@@ -156,10 +156,10 @@ members:
 members_unrated: []
 name: Freshworks
 overview: 'Freshworks publishes its API surface across 7 provider profiles indexed on the APIs.io network,
-  of which 7 carry a rating. The rated members span 72.5 points, from 72.5 down to 0.0.
+  of which 7 carry a rating. The rated members span 71.5 points, from 71.5 down to 0.0.
 
 
-  Its highest-rated surfaces are FireHydrant, Freshchat, Freshservice, Freshsales, Freshteam.'
+  Its highest-rated surfaces are FireHydrant, Freshchat, Freshsales, Freshservice, Freshteam.'
 parent_provider: freshworks
 permalink: /estates/freshworks/
 slug: freshworks
@@ -172,7 +172,7 @@ subfamilies:
   members:
   - name: Blameless
     score_band: emerging
-    score_composite: 13.7
+    score_composite: 13.1
     slug: blameless
   name: FireHydrant
   on_network: true

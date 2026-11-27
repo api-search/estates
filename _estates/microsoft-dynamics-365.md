@@ -5,24 +5,24 @@ description: Microsoft Dynamics 365 is a cloud-based suite of business applicati
   ERP capabilities to help organizations manage sales, marketing, customer service, finance, operations,
   and commerce.
 estate_rating:
-  agent_avg: 22.2
+  agent_avg: 23.4
   agent_band: emerging
   agent_native: 0
-  agent_raw: 39.5
+  agent_raw: 40.3
   agent_ready: 3
   band: thin
-  best: 77.5
-  composite_avg: 40.3
+  best: 76.7
+  composite_avg: 41.5
   composite_band: developing
-  composite_raw: 73.9
+  composite_raw: 74.0
   developing: 0
   exemplar: 3
-  rating: 33.1
+  rating: 34.3
   scored: 3
-  spread: 7.3
+  spread: 4.5
   strength: 9
   strong: 0
-  worst: 70.2
+  worst: 72.2
 estate_root: microsoft
 estate_root_name: Microsoft
 image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/microsoft-dynamics-365.png
@@ -36,41 +36,41 @@ member_bands:
   - &id001
     acquired: null
     agent_band: agent-ready
-    agent_score: 43.6
+    agent_score: 43.1
     api_count: 1
     api_count_basis: published
     immediate_parent: microsoft-dynamics-365
     name: Microsoft Dynamics 365 Sales
     relationship: product
     score_band: exemplar
-    score_composite: 77.5
+    score_composite: 76.7
     slug: microsoft-dynamics-365-sales
     source: declared
   - &id002
     acquired: null
     agent_band: agent-ready
-    agent_score: 38.7
-    api_count: 3
-    api_count_basis: published
-    immediate_parent: microsoft-dynamics-365
-    name: Microsoft Dynamics NAV
-    relationship: product
-    score_band: exemplar
-    score_composite: 73.9
-    slug: navision
-    source: declared
-  - &id003
-    acquired: null
-    agent_band: agent-ready
-    agent_score: 36.1
+    agent_score: 39.9
     api_count: 1
     api_count_basis: published
     immediate_parent: microsoft-dynamics-365
     name: Microsoft Dynamics 365 Business Central
     relationship: product
     score_band: exemplar
-    score_composite: 70.2
+    score_composite: 73.1
     slug: microsoft-dynamics-365-business-central
+    source: declared
+  - &id003
+    acquired: null
+    agent_band: agent-ready
+    agent_score: 37.9
+    api_count: 3
+    api_count_basis: published
+    immediate_parent: microsoft-dynamics-365
+    name: Microsoft Dynamics NAV
+    relationship: product
+    score_band: exemplar
+    score_composite: 72.2
+    slug: navision
     source: declared
   label: Exemplar
   open: true
@@ -83,11 +83,11 @@ members:
 members_unrated: []
 name: Microsoft Dynamics 365
 overview: 'Microsoft Dynamics 365 publishes its API surface across 3 provider profiles indexed on the
-  APIs.io network, of which 3 carry a rating. The rated members span 7.3 points, from 77.5 down to 70.2.
+  APIs.io network, of which 3 carry a rating. The rated members span 4.5 points, from 76.7 down to 72.2.
 
 
-  Its highest-rated surfaces are Microsoft Dynamics 365 Sales, Microsoft Dynamics NAV, Microsoft Dynamics
-  365 Business Central.'
+  Its highest-rated surfaces are Microsoft Dynamics 365 Sales, Microsoft Dynamics 365 Business Central,
+  Microsoft Dynamics NAV.'
 parent_provider: microsoft-dynamics-365
 permalink: /estates/microsoft-dynamics-365/
 slug: microsoft-dynamics-365

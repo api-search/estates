@@ -7,24 +7,24 @@ description: MongoDB provides a document‑model database platform that can be d
   is used by developers and enterprises building applications that require scalable, searchable, and AI‑enabled
   data handling.
 estate_rating:
-  agent_avg: 14.0
+  agent_avg: 15.7
   agent_band: emerging
   agent_native: 0
-  agent_raw: 19.1
+  agent_raw: 21.9
   agent_ready: 0
   band: emerging
-  best: 37.4
-  composite_avg: 23.5
+  best: 37.9
+  composite_avg: 24.6
   composite_band: emerging
-  composite_raw: 31.6
+  composite_raw: 31.0
   developing: 0
   exemplar: 0
-  rating: 19.7
+  rating: 21.0
   scored: 2
-  spread: 11.5
+  spread: 13.7
   strength: 0
   strong: 0
-  worst: 25.9
+  worst: 24.2
 estate_root: null
 estate_root_name: null
 image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/mongodb.png
@@ -38,14 +38,14 @@ member_bands:
   - &id001
     acquired: null
     agent_band: agent-aware
-    agent_score: 22.2
+    agent_score: 22.3
     api_count: 1
     api_count_basis: published
     immediate_parent: mongodb
     name: MongoDB Atlas
     relationship: product
     score_band: thin
-    score_composite: 37.4
+    score_composite: 37.9
     slug: mongodb-atlas
     source: declared
   label: Thin
@@ -57,14 +57,14 @@ member_bands:
   - &id002
     acquired: null
     agent_band: agent-aware
-    agent_score: 16.1
+    agent_score: 21.4
     api_count: 1
     api_count_basis: published
     immediate_parent: mongodb
     name: Voyage AI
     relationship: acquisition
     score_band: emerging
-    score_composite: 25.9
+    score_composite: 24.2
     slug: voyage-ai
     source: prose
   label: Emerging
@@ -97,7 +97,7 @@ members:
 members_unrated: []
 name: MongoDB
 overview: 'MongoDB publishes its API surface across 3 provider profiles indexed on the APIs.io network,
-  of which 3 carry a rating. The rated members span 11.5 points, from 37.4 down to 25.9.
+  of which 3 carry a rating. The rated members span 13.7 points, from 37.9 down to 24.2.
 
 
   Its highest-rated surfaces are MongoDB Atlas, Voyage AI, Schema Free.'

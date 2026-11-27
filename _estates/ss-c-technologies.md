@@ -13,23 +13,23 @@ description: 'SS&C Technologies Holdings (NASDAQ: SSNC) is a global provider of 
   amendment, pair and basket orders, allocations and trade reports, real-time and historical market data,
   and intraday balances, positions and activity.'
 estate_rating:
-  agent_avg: 10.0
+  agent_avg: 10.7
   agent_band: emerging
   agent_native: 0
-  agent_raw: 7.7
+  agent_raw: 7.5
   agent_ready: 1
   band: emerging
-  best: 52.3
-  composite_avg: 19.9
+  best: 55.9
+  composite_avg: 21.3
   composite_band: emerging
-  composite_raw: 19.6
-  developing: 1
+  composite_raw: 20.4
+  developing: 0
   exemplar: 0
-  rating: 15.9
+  rating: 17.1
   scored: 4
-  spread: 50.2
-  strength: 1
-  strong: 0
+  spread: 53.8
+  strength: 2
+  strong: 1
   worst: 2.1
 estate_root: null
 estate_root_name: null
@@ -37,25 +37,25 @@ image: https://www.ssctech.com/hubfs/website/logos/ssc_logo_1200x630.png
 is_subfamily: false
 layout: estate
 member_bands:
-- band: developing
-  blurb: Usable, with meaningful gaps to close
+- band: strong
+  blurb: Solid coverage with minor gaps
   count: 1
   items:
   - &id001
     acquired: null
     agent_band: agent-ready
-    agent_score: 30.8
+    agent_score: 30.2
     api_count: 1
     api_count_basis: published
     immediate_parent: ss-c-technologies
     name: Blue Prism
     relationship: acquisition
-    score_band: developing
-    score_composite: 52.3
+    score_band: strong
+    score_composite: 55.9
     slug: blue-prism
     source: prose
-  label: Developing
-  open: false
+  label: Strong
+  open: true
 - band: emerging
   blurb: Early or largely undocumented
   count: 2
@@ -70,7 +70,7 @@ member_bands:
     name: SS&C Geneva
     relationship: product
     score_band: emerging
-    score_composite: 13.1
+    score_composite: 12.7
     slug: ssc-geneva
     source: declared
   - &id003
@@ -117,7 +117,7 @@ members:
 members_unrated: []
 name: SS&C Technologies
 overview: 'SS&C Technologies publishes its API surface across 4 provider profiles indexed on the APIs.io
-  network, of which 4 carry a rating. The rated members span 50.2 points, from 52.3 down to 2.1.
+  network, of which 4 carry a rating. The rated members span 53.8 points, from 55.9 down to 2.1.
 
 
   Its highest-rated surfaces are Blue Prism, SS&C Geneva, Calastone, DST Systems.'

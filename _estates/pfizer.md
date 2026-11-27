@@ -4,24 +4,24 @@ category: Estates
 description: Pfizer is a Fortune 500 American multinational pharmaceutical and biotechnology corporation
   that researches, develops, and manufactures medicines and vaccines for a wide range of medical disciplines.
 estate_rating:
-  agent_avg: 7.4
+  agent_avg: 8.2
   agent_band: minimal
   agent_native: 0
   agent_raw: 0.0
   agent_ready: 0
   band: emerging
-  best: 3.7
-  composite_avg: 13.8
+  best: 3.0
+  composite_avg: 14.8
   composite_band: emerging
-  composite_raw: 3.2
+  composite_raw: 2.7
   developing: 0
   exemplar: 0
-  rating: 11.2
+  rating: 12.2
   scored: 3
   spread: 0.9
   strength: 0
   strong: 0
-  worst: 2.8
+  worst: 2.1
 estate_root: null
 estate_root_name: null
 image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/pfizer.png
@@ -42,7 +42,7 @@ member_bands:
     name: Lucira Health
     relationship: acquisition
     score_band: minimal
-    score_composite: 3.7
+    score_composite: 3.0
     slug: lucira-health
     source: prose
   - &id002
@@ -68,7 +68,7 @@ member_bands:
     name: Hospira
     relationship: acquisition
     score_band: minimal
-    score_composite: 2.8
+    score_composite: 2.1
     slug: hospira
     source: prose
   label: Minimal
@@ -82,7 +82,7 @@ members:
 members_unrated: []
 name: Pfizer
 overview: 'Pfizer publishes its API surface across 3 provider profiles indexed on the APIs.io network,
-  of which 3 carry a rating. The rated members span 0.9 points, from 3.7 down to 2.8.
+  of which 3 carry a rating. The rated members span 0.9 points, from 3.0 down to 2.1.
 
 
   Its highest-rated surfaces are Lucira Health, Trillium Therapeutics, Hospira.'

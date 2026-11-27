@@ -12,24 +12,24 @@ description: 'Renaissance Learning, Inc. is a pre-K–12 education technology co
   Renaissance-controlled hosts: the Student Proficiency Service, the Student Pathway Event Proxy and the
   Lexile API.'
 estate_rating:
-  agent_avg: 7.4
+  agent_avg: 8.2
   agent_band: minimal
   agent_native: 0
   agent_raw: 0.0
   agent_ready: 0
   band: emerging
-  best: 19.0
-  composite_avg: 18.2
+  best: 17.4
+  composite_avg: 18.6
   composite_band: emerging
-  composite_raw: 14.8
+  composite_raw: 12.9
   developing: 0
   exemplar: 0
-  rating: 13.9
+  rating: 14.4
   scored: 3
-  spread: 7.9
+  spread: 9.3
   strength: 0
   strong: 0
-  worst: 11.1
+  worst: 8.1
 estate_root: null
 estate_root_name: null
 image: https://www.renaissance.com/wp-content/uploads/2023/04/renaissance-logo-facebook.png
@@ -38,7 +38,7 @@ layout: estate
 member_bands:
 - band: emerging
   blurb: Early or largely undocumented
-  count: 3
+  count: 2
   items:
   - &id001
     acquired: null
@@ -50,7 +50,7 @@ member_bands:
     name: Nearpod
     relationship: product
     score_band: emerging
-    score_composite: 19.0
+    score_composite: 17.4
     slug: nearpod
     source: prose
   - &id002
@@ -63,9 +63,15 @@ member_bands:
     name: Lalilo
     relationship: acquisition
     score_band: emerging
-    score_composite: 14.2
+    score_composite: 13.2
     slug: lalilo
     source: declared
+  label: Emerging
+  open: false
+- band: minimal
+  blurb: Almost no public developer surface
+  count: 1
+  items:
   - &id003
     acquired: null
     agent_band: human-only
@@ -75,11 +81,11 @@ member_bands:
     immediate_parent: renaissance
     name: Freckle Education
     relationship: acquisition
-    score_band: emerging
-    score_composite: 11.1
+    score_band: minimal
+    score_composite: 8.1
     slug: freckle-education
     source: declared
-  label: Emerging
+  label: Minimal
   open: false
 member_on_network: 3
 member_total: 3
@@ -90,7 +96,7 @@ members:
 members_unrated: []
 name: Renaissance
 overview: 'Renaissance publishes its API surface across 3 provider profiles indexed on the APIs.io network,
-  of which 3 carry a rating. The rated members span 7.9 points, from 19.0 down to 11.1.
+  of which 3 carry a rating. The rated members span 9.3 points, from 17.4 down to 8.1.
 
 
   Its highest-rated surfaces are Nearpod, Lalilo, Freckle Education.'

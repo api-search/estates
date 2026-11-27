@@ -7,24 +7,24 @@ description: Siemens is a global powerhouse in the fields of electrification, au
   infrastructure, and industry. With a focus on innovation and technology, Siemens is constantly pushing
   the boundaries to create a better future for society and the environment.
 estate_rating:
-  agent_avg: 15.7
+  agent_avg: 16.5
   agent_band: emerging
   agent_native: 0
-  agent_raw: 20.5
+  agent_raw: 20.6
   agent_ready: 2
   band: emerging
-  best: 44.7
-  composite_avg: 23.3
+  best: 42.6
+  composite_avg: 24.8
   composite_band: emerging
-  composite_raw: 27.1
+  composite_raw: 28.2
   developing: 2
   exemplar: 0
-  rating: 20.3
+  rating: 21.5
   scored: 4
-  spread: 39.9
+  spread: 37.9
   strength: 2
   strong: 0
-  worst: 4.8
+  worst: 4.7
 estate_root: null
 estate_root_name: null
 image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/siemens.png
@@ -38,27 +38,27 @@ member_bands:
   - &id001
     acquired: null
     agent_band: agent-ready
-    agent_score: 30.2
+    agent_score: 29.6
     api_count: 3
     api_count_basis: published
     immediate_parent: siemens
     name: Siemens PLM
     relationship: product
     score_band: developing
-    score_composite: 44.7
+    score_composite: 42.6
     slug: siemens-plm
     source: declared
   - &id002
     acquired: null
     agent_band: agent-ready
-    agent_score: 30.2
+    agent_score: 29.6
     api_count: 2
     api_count_basis: published
     immediate_parent: siemens
     name: Siemens Insights Hub (MindSphere)
     relationship: product
     score_band: developing
-    score_composite: 41.9
+    score_composite: 41.0
     slug: siemens-mindsphere
     source: declared
   label: Developing
@@ -70,14 +70,14 @@ member_bands:
   - &id003
     acquired: null
     agent_band: agent-aware
-    agent_score: 21.6
+    agent_score: 23.2
     api_count: 0
     api_count_basis: split
     immediate_parent: siemens
     name: Mentor Graphics
     relationship: product
     score_band: emerging
-    score_composite: 17.0
+    score_composite: 24.3
     slug: mentor-graphics
     source: declared
   label: Emerging
@@ -96,7 +96,7 @@ member_bands:
     name: Dresser-Rand Group
     relationship: product
     score_band: minimal
-    score_composite: 4.8
+    score_composite: 4.7
     slug: dresser-rand-group
     source: declared
   label: Minimal
@@ -111,7 +111,7 @@ members:
 members_unrated: []
 name: Siemens
 overview: 'Siemens publishes its API surface across 4 provider profiles indexed on the APIs.io network,
-  of which 4 carry a rating. The rated members span 39.9 points, from 44.7 down to 4.8.
+  of which 4 carry a rating. The rated members span 37.9 points, from 42.6 down to 4.7.
 
 
   Its highest-rated surfaces are Siemens PLM, Siemens Insights Hub (MindSphere), Mentor Graphics, Dresser-Rand

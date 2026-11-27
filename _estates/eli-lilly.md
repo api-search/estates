@@ -7,24 +7,24 @@ description: Eli Lilly and Company is a Fortune 500 global pharmaceutical compan
   company exposes selected machine learning models through its Lilly TuneLab platform to partner biotechs
   but does not offer general purpose, self-serve APIs.
 estate_rating:
-  agent_avg: 9.9
-  agent_band: minimal
+  agent_avg: 11.2
+  agent_band: emerging
   agent_native: 0
-  agent_raw: 0.0
+  agent_raw: 1.1
   agent_ready: 0
   band: emerging
-  best: 3.7
-  composite_avg: 17.4
+  best: 3.0
+  composite_avg: 18.9
   composite_band: emerging
-  composite_raw: 3.7
+  composite_raw: 3.0
   developing: 0
   exemplar: 0
-  rating: 14.4
+  rating: 15.8
   scored: 1
   spread: null
   strength: 0
   strong: 0
-  worst: 3.7
+  worst: 3.0
 estate_root: null
 estate_root_name: null
 image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/eli-lilly.png
@@ -38,14 +38,14 @@ member_bands:
   - &id001
     acquired: null
     agent_band: human-only
-    agent_score: 0.0
+    agent_score: 1.1
     api_count: 0
     api_count_basis: split
     immediate_parent: eli-lilly
     name: Verve Therapeutics
     relationship: acquisition
     score_band: minimal
-    score_composite: 3.7
+    score_composite: 3.0
     slug: verve-therapeutics
     source: prose
   label: Minimal

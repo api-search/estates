@@ -6,24 +6,24 @@ description: Cloud communications platform providing APIs for SMS, voice, video,
   and contact center solutions. Used by over 10 million developers globally with SDKs for Node.js, Python,
   Ruby, Java, PHP, C#, and Go.
 estate_rating:
-  agent_avg: 15.8
+  agent_avg: 16.8
   agent_band: emerging
   agent_native: 0
-  agent_raw: 22.3
+  agent_raw: 22.8
   agent_ready: 1
-  band: emerging
-  best: 87.3
-  composite_avg: 30.2
+  band: thin
+  best: 84.0
+  composite_avg: 30.7
   composite_band: thin
-  composite_raw: 46.8
+  composite_raw: 45.1
   developing: 1
   exemplar: 1
-  rating: 24.4
+  rating: 25.1
   scored: 3
-  spread: 77.9
+  spread: 75.6
   strength: 4
   strong: 0
-  worst: 9.4
+  worst: 8.4
 estate_root: null
 estate_root_name: null
 image: https://www.twilio.com/bundles/company-brand/img/logos/red/twilio-logo-red.png
@@ -37,14 +37,14 @@ member_bands:
   - &id001
     acquired: null
     agent_band: agent-ready
-    agent_score: 40.1
+    agent_score: 40.7
     api_count: 44
     api_count_basis: published
     immediate_parent: twilio
     name: SendGrid
     relationship: product
     score_band: exemplar
-    score_composite: 87.3
+    score_composite: 84.0
     slug: sendgrid
     source: parent-company-property
   label: Exemplar
@@ -56,14 +56,14 @@ member_bands:
   - &id002
     acquired: null
     agent_band: agent-aware
-    agent_score: 26.8
+    agent_score: 27.7
     api_count: 4
     api_count_basis: published
     immediate_parent: twilio
     name: Twilio Segment
     relationship: product
     score_band: developing
-    score_composite: 43.8
+    score_composite: 42.9
     slug: segment
     source: parent-company-property
   label: Developing
@@ -82,7 +82,7 @@ member_bands:
     name: Authy
     relationship: product
     score_band: minimal
-    score_composite: 9.4
+    score_composite: 8.4
     slug: authy
     source: parent-company-property
   label: Minimal
@@ -116,7 +116,7 @@ members:
 members_unrated: []
 name: Twilio
 overview: 'Twilio publishes its API surface across 4 provider profiles indexed on the APIs.io network,
-  of which 4 carry a rating. The rated members span 77.9 points, from 87.3 down to 9.4.
+  of which 4 carry a rating. The rated members span 75.6 points, from 84.0 down to 8.4.
 
 
   Its highest-rated surfaces are SendGrid, Twilio Segment, Authy, Ionic Security.'

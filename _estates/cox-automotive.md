@@ -1,5 +1,5 @@
 ---
-api_total: 2
+api_total: 4
 category: Estates
 description: 'Cox Automotive is one of the world''s largest providers of products and services spanning
   the automotive ecosystem, operating a portfolio of brands that includes Manheim (wholesale vehicle auctions
@@ -15,24 +15,24 @@ description: 'Cox Automotive is one of the world''s largest providers of product
   Access to every environment is granted after a review by a Cox Automotive account representative, with
   keys issued through the Boomi/Mashery gateway.'
 estate_rating:
-  agent_avg: 12.3
+  agent_avg: 11.9
   agent_band: emerging
   agent_native: 0
-  agent_raw: 13.0
+  agent_raw: 10.6
   agent_ready: 1
   band: emerging
-  best: 55.1
-  composite_avg: 21.8
+  best: 55.5
+  composite_avg: 21.5
   composite_band: emerging
-  composite_raw: 24.5
+  composite_raw: 20.9
   developing: 0
   exemplar: 0
-  rating: 18.0
-  scored: 3
-  spread: 51.2
+  rating: 17.7
+  scored: 5
+  spread: 52.5
   strength: 2
   strong: 1
-  worst: 3.9
+  worst: 3.0
 estate_root: null
 estate_root_name: null
 image: https://www.coxautoinc.com/wp-content/uploads/2025/09/CAI-1200x628-1.png
@@ -46,23 +46,36 @@ member_bands:
   - &id001
     acquired: null
     agent_band: agent-ready
-    agent_score: 39.1
+    agent_score: 38.4
     api_count: 2
     api_count_basis: published
     immediate_parent: cox-automotive
     name: AutoLeadStar
     relationship: acquisition
     score_band: strong
-    score_composite: 55.1
+    score_composite: 55.5
     slug: autoleadstar
     source: prose
   label: Strong
   open: true
 - band: emerging
   blurb: Early or largely undocumented
-  count: 1
+  count: 3
   items:
   - &id002
+    acquired: null
+    agent_band: agent-aware
+    agent_score: 14.5
+    api_count: 1
+    api_count_basis: split
+    immediate_parent: cox-automotive
+    name: HomeNet (Cox Automotive)
+    relationship: subsidiary
+    score_band: emerging
+    score_composite: 18.5
+    slug: homenet
+    source: prose
+  - &id003
     acquired: null
     agent_band: human-only
     agent_score: 0.0
@@ -72,8 +85,21 @@ member_bands:
     name: Xtime
     relationship: product
     score_band: emerging
-    score_composite: 14.5
+    score_composite: 15.3
     slug: xtime
+    source: prose
+  - &id004
+    acquired: null
+    agent_band: human-only
+    agent_score: 0.0
+    api_count: 1
+    api_count_basis: split
+    immediate_parent: cox-automotive
+    name: VinSolutions
+    relationship: subsidiary
+    score_band: emerging
+    score_composite: 12.2
+    slug: vinsolutions
     source: prose
   label: Emerging
   open: false
@@ -81,7 +107,7 @@ member_bands:
   blurb: Almost no public developer surface
   count: 1
   items:
-  - &id003
+  - &id005
     acquired: null
     agent_band: human-only
     agent_score: 0.0
@@ -91,24 +117,26 @@ member_bands:
     name: AutoTrader.com
     relationship: acquisition
     score_band: minimal
-    score_composite: 3.9
+    score_composite: 3.0
     slug: autotradercom
     source: prose
   label: Minimal
   open: false
-member_on_network: 3
-member_total: 3
+member_on_network: 5
+member_total: 5
 members:
 - *id001
 - *id002
 - *id003
+- *id004
+- *id005
 members_unrated: []
 name: Cox Automotive
-overview: 'Cox Automotive publishes its API surface across 3 provider profiles indexed on the APIs.io
-  network, of which 3 carry a rating. The rated members span 51.2 points, from 55.1 down to 3.9.
+overview: 'Cox Automotive publishes its API surface across 5 provider profiles indexed on the APIs.io
+  network, of which 5 carry a rating. The rated members span 52.5 points, from 55.5 down to 3.0.
 
 
-  Its highest-rated surfaces are AutoLeadStar, Xtime, AutoTrader.com.'
+  Its highest-rated surfaces are AutoLeadStar, HomeNet (Cox Automotive), Xtime, VinSolutions, AutoTrader.com.'
 parent_provider: cox-automotive
 permalink: /estates/cox-automotive/
 slug: cox-automotive

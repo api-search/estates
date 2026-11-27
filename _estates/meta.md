@@ -4,24 +4,24 @@ category: Estates
 description: Collection of Meta (Facebook) platform APIs for social networking, messaging, advertising,
   content publishing, AI, and developer tools across Facebook, Instagram, WhatsApp, Threads, and Messenger.
 estate_rating:
-  agent_avg: 21.0
+  agent_avg: 22.0
   agent_band: emerging
   agent_native: 0
-  agent_raw: 36.3
+  agent_raw: 36.6
   agent_ready: 2
   band: thin
-  best: 69.0
-  composite_avg: 36.7
+  best: 72.3
+  composite_avg: 38.3
   composite_band: thin
-  composite_raw: 64.2
+  composite_raw: 65.4
   developing: 0
   exemplar: 2
-  rating: 30.4
+  rating: 31.8
   scored: 3
-  spread: 13.4
+  spread: 16.3
   strength: 8
   strong: 1
-  worst: 55.6
+  worst: 56.0
 estate_root: null
 estate_root_name: null
 image: https://about.meta.com/brand/resources/meta/our-logo/
@@ -35,28 +35,28 @@ member_bands:
   - &id001
     acquired: null
     agent_band: agent-ready
-    agent_score: 38.9
-    api_count: 1
-    api_count_basis: published
-    immediate_parent: meta
-    name: Instagram
-    relationship: product
-    score_band: exemplar
-    score_composite: 69.0
-    slug: instagram
-    source: declared
-  - &id002
-    acquired: null
-    agent_band: agent-ready
-    agent_score: 48.0
+    agent_score: 44.4
     api_count: 3
     api_count_basis: published
     immediate_parent: meta
     name: WhatsApp
     relationship: product
     score_band: exemplar
-    score_composite: 68.0
+    score_composite: 72.3
     slug: whatsapp
+    source: declared
+  - &id002
+    acquired: null
+    agent_band: agent-ready
+    agent_score: 38.6
+    api_count: 1
+    api_count_basis: published
+    immediate_parent: meta
+    name: Instagram
+    relationship: product
+    score_band: exemplar
+    score_composite: 67.8
+    slug: instagram
     source: declared
   label: Exemplar
   open: true
@@ -67,14 +67,14 @@ member_bands:
   - &id003
     acquired: null
     agent_band: agent-aware
-    agent_score: 21.9
+    agent_score: 26.8
     api_count: 1
     api_count_basis: published
     immediate_parent: meta
     name: Giphy
     relationship: acquisition
     score_band: strong
-    score_composite: 55.6
+    score_composite: 56.0
     slug: giphy
     source: prose
   label: Strong
@@ -88,10 +88,10 @@ members:
 members_unrated: []
 name: Meta
 overview: 'Meta publishes its API surface across 3 provider profiles indexed on the APIs.io network, of
-  which 3 carry a rating. The rated members span 13.4 points, from 69.0 down to 55.6.
+  which 3 carry a rating. The rated members span 16.3 points, from 72.3 down to 56.0.
 
 
-  Its highest-rated surfaces are Instagram, WhatsApp, Giphy.'
+  Its highest-rated surfaces are WhatsApp, Instagram, Giphy.'
 parent_provider: meta
 permalink: /estates/meta/
 slug: meta

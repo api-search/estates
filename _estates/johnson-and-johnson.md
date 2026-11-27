@@ -8,21 +8,21 @@ description: Johnson & Johnson is a multinational pharmaceutical and medical dev
   health brands (Tylenol, Listerine, Neutrogena, Band-Aid) were spun out as Kenvue in 2023 and are tracked
   in a separate kenvue index.
 estate_rating:
-  agent_avg: 7.4
+  agent_avg: 8.2
   agent_band: minimal
   agent_native: 0
   agent_raw: 0.0
   agent_ready: 0
   band: emerging
-  best: 11.1
-  composite_avg: 14.4
+  best: 13.4
+  composite_avg: 15.8
   composite_band: emerging
-  composite_raw: 4.8
+  composite_raw: 5.3
   developing: 0
   exemplar: 0
-  rating: 11.6
+  rating: 12.8
   scored: 3
-  spread: 11.1
+  spread: 13.4
   strength: 0
   strong: 0
   worst: 0.0
@@ -46,7 +46,7 @@ member_bands:
     name: Abiomed
     relationship: product
     score_band: emerging
-    score_composite: 11.1
+    score_composite: 13.4
     slug: abiomed
     source: x-parent-company
   label: Emerging
@@ -65,7 +65,7 @@ member_bands:
     name: Janssen Pharmaceuticals
     relationship: product
     score_band: minimal
-    score_composite: 3.3
+    score_composite: 2.6
     slug: janssen
     source: declared
   - &id003
@@ -112,7 +112,7 @@ members:
 members_unrated: []
 name: Johnson & Johnson
 overview: 'Johnson & Johnson publishes its API surface across 4 provider profiles indexed on the APIs.io
-  network, of which 4 carry a rating. The rated members span 11.1 points, from 11.1 down to 0.0.
+  network, of which 4 carry a rating. The rated members span 13.4 points, from 13.4 down to 0.0.
 
 
   Its highest-rated surfaces are Abiomed, Janssen Pharmaceuticals, Vineti, Halda Therapeutics.'

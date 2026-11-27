@@ -5,21 +5,21 @@ description: Marathon Petroleum is one of the largest petroleum product refiners
   in the United States, with operations including refineries, pipelines, terminals, and retail outlets.
   No public developer APIs have been identified at this time.
 estate_rating:
-  agent_avg: 7.4
+  agent_avg: 8.2
   agent_band: minimal
   agent_native: 0
   agent_raw: 0.0
   agent_ready: 0
   band: emerging
-  best: 8.8
-  composite_avg: 14.4
+  best: 8.0
+  composite_avg: 15.4
   composite_band: emerging
-  composite_raw: 4.7
+  composite_raw: 4.2
   developing: 0
   exemplar: 0
-  rating: 11.6
+  rating: 12.5
   scored: 3
-  spread: 8.8
+  spread: 8.0
   strength: 0
   strong: 0
   worst: 0.0
@@ -43,7 +43,7 @@ member_bands:
     name: Tesoro
     relationship: acquisition
     score_band: minimal
-    score_composite: 8.8
+    score_composite: 8.0
     slug: tesoro
     source: declared
   - &id002
@@ -56,7 +56,7 @@ member_bands:
     name: Western Refining
     relationship: product
     score_band: minimal
-    score_composite: 5.4
+    score_composite: 4.5
     slug: western-refining
     source: parent-company-property
   - &id003
@@ -83,7 +83,7 @@ members:
 members_unrated: []
 name: Marathon Petroleum
 overview: 'Marathon Petroleum publishes its API surface across 3 provider profiles indexed on the APIs.io
-  network, of which 3 carry a rating. The rated members span 8.8 points, from 8.8 down to 0.0.
+  network, of which 3 carry a rating. The rated members span 8.0 points, from 8.0 down to 0.0.
 
 
   Its highest-rated surfaces are Tesoro, Western Refining, Northern Tier Energy.'

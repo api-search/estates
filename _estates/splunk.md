@@ -7,23 +7,23 @@ description: Splunk is a data platform that enables organizations to search, mon
   performance monitoring, and AI-driven analytics, helping enterprises turn data into actionable insights
   and operational intelligence.
 estate_rating:
-  agent_avg: 11.3
+  agent_avg: 11.9
   agent_band: emerging
   agent_native: 0
-  agent_raw: 10.6
+  agent_raw: 10.4
   agent_ready: 1
   band: emerging
-  best: 69.5
-  composite_avg: 27.0
+  best: 65.8
+  composite_avg: 27.3
   composite_band: thin
-  composite_raw: 35.4
+  composite_raw: 33.9
   developing: 1
-  exemplar: 1
-  rating: 20.7
+  exemplar: 0
+  rating: 21.1
   scored: 4
-  spread: 67.8
-  strength: 4
-  strong: 0
+  spread: 64.1
+  strength: 3
+  strong: 1
   worst: 1.7
 estate_root: cisco
 estate_root_name: Cisco
@@ -31,24 +31,24 @@ image: https://www.splunk.com/content/dam/splunk2/images/icons/favicons/favicon.
 is_subfamily: true
 layout: estate
 member_bands:
-- band: exemplar
-  blurb: Complete, well-documented, and agent-ready
+- band: strong
+  blurb: Solid coverage with minor gaps
   count: 1
   items:
   - &id001
     acquired: null
     agent_band: agent-ready
-    agent_score: 34.4
+    agent_score: 33.7
     api_count: 48
     api_count_basis: published
     immediate_parent: splunk
     name: Splunk Observability Cloud
     relationship: product
-    score_band: exemplar
-    score_composite: 69.5
+    score_band: strong
+    score_composite: 65.8
     slug: splunk-observability
     source: declared
-  label: Exemplar
+  label: Strong
   open: true
 - band: developing
   blurb: Usable, with meaningful gaps to close
@@ -57,14 +57,14 @@ member_bands:
   - &id002
     acquired: 2018
     agent_band: agent-aware
-    agent_score: 7.9
+    agent_score: 7.7
     api_count: 1
     api_count_basis: split
     immediate_parent: splunk
     name: Splunk SOAR
     relationship: acquisition
     score_band: developing
-    score_composite: 52.6
+    score_composite: 50.0
     slug: splunk-soar
     source: declared
   label: Developing
@@ -83,7 +83,7 @@ member_bands:
     name: Splunk On-Call (VictorOps)
     relationship: acquisition
     score_band: emerging
-    score_composite: 17.8
+    score_composite: 18.1
     slug: victorops
     source: declared
   label: Emerging
@@ -137,7 +137,7 @@ members:
 members_unrated: []
 name: Splunk
 overview: 'Splunk publishes its API surface across 5 provider profiles indexed on the APIs.io network,
-  of which 5 carry a rating. The rated members span 67.8 points, from 69.5 down to 1.7.
+  of which 5 carry a rating. The rated members span 64.1 points, from 65.8 down to 1.7.
 
 
   Its highest-rated surfaces are Splunk Observability Cloud, Splunk SOAR, Splunk On-Call (VictorOps),

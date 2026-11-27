@@ -3,21 +3,21 @@ api_total: 1
 category: Estates
 description: Collection of Databricks REST APIs for managing workspaces, clusters, jobs, and data operations.
 estate_rating:
-  agent_avg: 8.6
+  agent_avg: 9.3
   agent_band: minimal
   agent_native: 0
   agent_raw: 5.3
   agent_ready: 0
   band: emerging
-  best: 65.0
-  composite_avg: 19.6
+  best: 65.1
+  composite_avg: 20.4
   composite_band: emerging
-  composite_raw: 19.0
+  composite_raw: 18.8
   developing: 0
   exemplar: 0
-  rating: 15.2
+  rating: 16.0
   scored: 5
-  spread: 65.0
+  spread: 65.1
   strength: 2
   strong: 1
   worst: 0.0
@@ -34,14 +34,14 @@ member_bands:
   - &id001
     acquired: null
     agent_band: agent-aware
-    agent_score: 25.3
+    agent_score: 24.8
     api_count: 1
     api_count_basis: split
     immediate_parent: databricks
     name: Databricks Asset Bundles
     relationship: product
     score_band: strong
-    score_composite: 65.0
+    score_composite: 65.1
     slug: databricks-asset-bundles
     source: declared
   label: Strong
@@ -53,7 +53,7 @@ member_bands:
   - &id002
     acquired: 2023
     agent_band: human-only
-    agent_score: 1.3
+    agent_score: 1.9
     api_count: 0
     api_count_basis: split
     immediate_parent: databricks
@@ -79,7 +79,7 @@ member_bands:
     name: Arcion Labs
     relationship: acquisition
     score_band: minimal
-    score_composite: 5.7
+    score_composite: 5.1
     slug: arcion-labs
     source: prose
   - &id004
@@ -92,7 +92,7 @@ member_bands:
     name: Okera
     relationship: acquisition
     score_band: minimal
-    score_composite: 3.4
+    score_composite: 2.6
     slug: okera
     source: prose
   - &id005
@@ -121,7 +121,7 @@ members:
 members_unrated: []
 name: Databricks
 overview: 'Databricks publishes its API surface across 5 provider profiles indexed on the APIs.io network,
-  of which 5 carry a rating. The rated members span 65.0 points, from 65.0 down to 0.0.
+  of which 5 carry a rating. The rated members span 65.1 points, from 65.1 down to 0.0.
 
 
   Its highest-rated surfaces are Databricks Asset Bundles, MosaicML, Arcion Labs, Okera, Bit.io.'

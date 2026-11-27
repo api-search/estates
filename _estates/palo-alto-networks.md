@@ -7,21 +7,21 @@ description: Palo Alto Networks is a global cybersecurity leader providing advan
   CWPP, code security), Prisma Access and SD-WAN for SASE, Cortex XDR/XSOAR/XSIAM for security operations,
   and cloud-delivered security services including WildFire, Threat Vault, IoT Security, and DLP.
 estate_rating:
-  agent_avg: 14.3
+  agent_avg: 14.6
   agent_band: emerging
   agent_native: 0
-  agent_raw: 15.7
+  agent_raw: 15.4
   agent_ready: 1
   band: emerging
-  best: 45.7
-  composite_avg: 22.3
+  best: 44.6
+  composite_avg: 22.4
   composite_band: emerging
-  composite_raw: 23.5
+  composite_raw: 22.6
   developing: 1
   exemplar: 0
-  rating: 19.1
+  rating: 19.3
   scored: 9
-  spread: 45.7
+  spread: 44.6
   strength: 1
   strong: 0
   worst: 0.0
@@ -38,14 +38,14 @@ member_bands:
   - &id001
     acquired: null
     agent_band: agent-ready
-    agent_score: 33.4
+    agent_score: 32.8
     api_count: 2
     api_count_basis: published
     immediate_parent: palo-alto-networks
     name: Venafi
     relationship: product
     score_band: developing
-    score_composite: 45.7
+    score_composite: 44.6
     slug: venafi
     source: parent-company-property
   label: Developing
@@ -57,40 +57,40 @@ member_bands:
   - &id002
     acquired: null
     agent_band: agent-aware
-    agent_score: 18.9
+    agent_score: 18.5
     api_count: 1
     api_count_basis: published
     immediate_parent: palo-alto-networks
     name: Demisto
     relationship: product
     score_band: thin
-    score_composite: 37.9
+    score_composite: 36.8
     slug: demisto
     source: parent-company-property
   - &id003
     acquired: null
     agent_band: agent-aware
-    agent_score: 27.2
+    agent_score: 26.6
     api_count: 1
     api_count_basis: published
     immediate_parent: palo-alto-networks
     name: Koi Security
     relationship: product
     score_band: thin
-    score_composite: 36.3
+    score_composite: 34.4
     slug: koi-security
     source: parent-company-property
   - &id004
     acquired: null
     agent_band: agent-aware
-    agent_score: 22.7
+    agent_score: 22.2
     api_count: 1
     api_count_basis: published
     immediate_parent: palo-alto-networks
     name: Prisma Cloud
     relationship: product
     score_band: thin
-    score_composite: 31.1
+    score_composite: 30.4
     slug: prisma-cloud
     source: declared
   label: Thin
@@ -102,27 +102,27 @@ member_bands:
   - &id005
     acquired: null
     agent_band: agent-aware
-    agent_score: 19.6
+    agent_score: 19.2
     api_count: 1
     api_count_basis: published
     immediate_parent: palo-alto-networks
     name: Protect AI
     relationship: product
     score_band: emerging
-    score_composite: 24.3
+    score_composite: 23.4
     slug: protectai
     source: parent-company-property
   - &id006
     acquired: null
     agent_band: agent-aware
-    agent_score: 19.6
+    agent_score: 19.2
     api_count: 1
     api_count_basis: published
     immediate_parent: palo-alto-networks
     name: Panorama
     relationship: product
     score_band: emerging
-    score_composite: 23.0
+    score_composite: 22.7
     slug: panorama
     source: declared
   label: Emerging
@@ -141,7 +141,7 @@ member_bands:
     name: Prosimo
     relationship: product
     score_band: minimal
-    score_composite: 9.6
+    score_composite: 8.6
     slug: prosimo
     source: parent-company-property
   - &id008
@@ -154,7 +154,7 @@ member_bands:
     name: Expanse
     relationship: product
     score_band: minimal
-    score_composite: 3.4
+    score_composite: 2.6
     slug: expanse
     source: parent-company-property
   - &id009
@@ -235,7 +235,7 @@ members:
 members_unrated: []
 name: Palo Alto Networks
 overview: 'Palo Alto Networks publishes its API surface across 12 provider profiles indexed on the APIs.io
-  network, of which 12 carry a rating. The rated members span 45.7 points, from 45.7 down to 0.0.
+  network, of which 12 carry a rating. The rated members span 44.6 points, from 44.6 down to 0.0.
 
 
   Its highest-rated surfaces are Venafi, Demisto, Koi Security, Prisma Cloud, Protect AI.'

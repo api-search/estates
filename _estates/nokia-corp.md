@@ -15,21 +15,21 @@ description: Nokia (Nokia Oyj) is a Finnish multinational telecommunications, in
   the Bell Labs research division, and a broad open-source presence (600+ GitHub repos) including TTCN-3
   tooling (ntt), Corteca CLI, Moler test framework, and YANG models.
 estate_rating:
-  agent_avg: 10.4
+  agent_avg: 11.3
   agent_band: emerging
   agent_native: 0
-  agent_raw: 9.1
+  agent_raw: 9.8
   agent_ready: 1
   band: emerging
-  best: 41.3
-  composite_avg: 17.5
+  best: 39.5
+  composite_avg: 18.2
   composite_band: emerging
-  composite_raw: 15.3
+  composite_raw: 15.0
   developing: 1
   exemplar: 0
-  rating: 14.7
+  rating: 15.4
   scored: 6
-  spread: 41.3
+  spread: 39.5
   strength: 1
   strong: 0
   worst: 0.0
@@ -46,14 +46,14 @@ member_bands:
   - &id001
     acquired: 2024
     agent_band: agent-ready
-    agent_score: 33.2
+    agent_score: 32.6
     api_count: 6
     api_count_basis: published
     immediate_parent: nokia-corp
     name: RapidAPI
     relationship: acquisition
     score_band: developing
-    score_composite: 41.3
+    score_composite: 39.5
     slug: rapidapi
     source: declared
   label: Developing
@@ -65,14 +65,14 @@ member_bands:
   - &id002
     acquired: null
     agent_band: agent-aware
-    agent_score: 21.3
+    agent_score: 26.3
     api_count: 1
     api_count_basis: published
     immediate_parent: nokia-corp
     name: Nokia NetAct
     relationship: product
     score_band: thin
-    score_composite: 30.8
+    score_composite: 30.3
     slug: nokia-netact
     source: declared
   label: Thin
@@ -91,7 +91,7 @@ member_bands:
     name: Infinera
     relationship: acquisition
     score_band: emerging
-    score_composite: 17.2
+    score_composite: 18.1
     slug: infinera
     source: declared
   label: Emerging
@@ -110,7 +110,7 @@ member_bands:
     name: Alcatel-lucent
     relationship: acquisition
     score_band: minimal
-    score_composite: 2.5
+    score_composite: 1.8
     slug: alcatel-lucent
     source: declared
   - &id005
@@ -173,7 +173,7 @@ members:
 members_unrated: []
 name: Nokia
 overview: 'Nokia publishes its API surface across 7 provider profiles indexed on the APIs.io network,
-  of which 7 carry a rating. The rated members span 41.3 points, from 41.3 down to 0.0.
+  of which 7 carry a rating. The rated members span 39.5 points, from 39.5 down to 0.0.
 
 
   Its highest-rated surfaces are RapidAPI, Nokia NetAct, Infinera, Alcatel-lucent, Network Alchemy.'

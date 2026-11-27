@@ -10,21 +10,21 @@ description: Quest Software Inc. is a privately held IT management and cybersecu
   Support portal. Surfaced as a portfolio-lead stub and processed by the API Evangelist enrichment pipeline;
   no public, first-party developer API portal or OpenAPI surface was discoverable at enrichment time.
 estate_rating:
-  agent_avg: 8.9
+  agent_avg: 9.8
   agent_band: minimal
   agent_native: 0
   agent_raw: 1.2
   agent_ready: 0
   band: emerging
-  best: 11.6
-  composite_avg: 16.5
+  best: 10.6
+  composite_avg: 17.7
   composite_band: emerging
-  composite_raw: 7.1
+  composite_raw: 6.6
   developing: 0
   exemplar: 0
-  rating: 13.5
+  rating: 14.5
   scored: 2
-  spread: 9.0
+  spread: 8.0
   strength: 0
   strong: 0
   worst: 2.6
@@ -34,9 +34,9 @@ image: https://www.quest.com/images/rwd/logos/quest-logo.svg
 is_subfamily: false
 layout: estate
 member_bands:
-- band: emerging
-  blurb: Early or largely undocumented
-  count: 1
+- band: minimal
+  blurb: Almost no public developer surface
+  count: 2
   items:
   - &id001
     acquired: null
@@ -47,16 +47,10 @@ member_bands:
     immediate_parent: quest-software-inc
     name: Kace
     relationship: product
-    score_band: emerging
-    score_composite: 11.6
+    score_band: minimal
+    score_composite: 10.6
     slug: kace
     source: declared
-  label: Emerging
-  open: false
-- band: minimal
-  blurb: Almost no public developer surface
-  count: 1
-  items:
   - &id002
     acquired: null
     agent_band: human-only
@@ -100,7 +94,7 @@ members:
 members_unrated: []
 name: Quest Software
 overview: 'Quest Software publishes its API surface across 3 provider profiles indexed on the APIs.io
-  network, of which 3 carry a rating. The rated members span 9.0 points, from 11.6 down to 2.6.
+  network, of which 3 carry a rating. The rated members span 8.0 points, from 10.6 down to 2.6.
 
 
   Its highest-rated surfaces are Kace, Aelita Software, Scriptlogic.'

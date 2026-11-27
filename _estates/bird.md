@@ -6,24 +6,24 @@ description: Bird (formerly MessageBird) is an omnichannel customer communicatio
   than 450,000 developers, Bird provides enterprise-grade connectivity through a global carrier network
   alongside a full customer engagement and marketing automation suite.
 estate_rating:
-  agent_avg: 13.2
+  agent_avg: 14.5
   agent_band: emerging
   agent_native: 0
-  agent_raw: 15.3
+  agent_raw: 16.8
   agent_ready: 0
   band: emerging
-  best: 52.6
-  composite_avg: 25.3
+  best: 49.6
+  composite_avg: 26.1
   composite_band: thin
-  composite_raw: 33.8
+  composite_raw: 32.7
   developing: 1
   exemplar: 0
-  rating: 20.5
+  rating: 21.5
   scored: 3
-  spread: 42.4
+  spread: 39.0
   strength: 1
   strong: 0
-  worst: 10.2
+  worst: 10.6
 estate_root: null
 estate_root_name: null
 image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/bird.png
@@ -37,14 +37,14 @@ member_bands:
   - &id001
     acquired: null
     agent_band: agent-aware
-    agent_score: 25.2
+    agent_score: 24.6
     api_count: 1
     api_count_basis: split
     immediate_parent: bird
     name: Hull
     relationship: acquisition
     score_band: developing
-    score_composite: 52.6
+    score_composite: 49.6
     slug: hull
     source: prose
   label: Developing
@@ -56,14 +56,14 @@ member_bands:
   - &id002
     acquired: null
     agent_band: agent-aware
-    agent_score: 20.7
+    agent_score: 25.8
     api_count: 1
     api_count_basis: published
     immediate_parent: bird
     name: Pusher
     relationship: acquisition
     score_band: thin
-    score_composite: 38.6
+    score_composite: 38.0
     slug: pusher
     source: prose
   label: Thin
@@ -82,7 +82,7 @@ member_bands:
     name: Pusher Beams
     relationship: product
     score_band: minimal
-    score_composite: 10.2
+    score_composite: 10.6
     slug: pusher-beams
     source: declared
   label: Minimal
@@ -96,7 +96,7 @@ members:
 members_unrated: []
 name: Bird
 overview: 'Bird publishes its API surface across 3 provider profiles indexed on the APIs.io network, of
-  which 3 carry a rating. The rated members span 42.4 points, from 52.6 down to 10.2.
+  which 3 carry a rating. The rated members span 39.0 points, from 49.6 down to 10.6.
 
 
   Its highest-rated surfaces are Hull, Pusher, Pusher Beams.'
@@ -112,7 +112,7 @@ subfamilies:
   members:
   - name: Pusher Beams
     score_band: minimal
-    score_composite: 10.2
+    score_composite: 10.6
     slug: pusher-beams
   name: Pusher
   on_network: true

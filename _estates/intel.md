@@ -4,21 +4,21 @@ category: Estates
 description: Discover Intel® Trust Authority, the independent attestation service for securing your confidential
   computing workloads.
 estate_rating:
-  agent_avg: 6.5
+  agent_avg: 6.8
   agent_band: minimal
   agent_native: 0
-  agent_raw: 3.1
+  agent_raw: 2.8
   agent_ready: 0
   band: emerging
-  best: 27.7
-  composite_avg: 12.4
+  best: 27.2
+  composite_avg: 13.3
   composite_band: emerging
-  composite_raw: 7.5
+  composite_raw: 7.8
   developing: 0
   exemplar: 0
-  rating: 10.0
+  rating: 10.7
   scored: 8
-  spread: 27.7
+  spread: 27.2
   strength: 0
   strong: 0
   worst: 0.0
@@ -35,21 +35,21 @@ member_bands:
   - &id001
     acquired: null
     agent_band: agent-aware
-    agent_score: 22.0
+    agent_score: 21.4
     api_count: 1
     api_count_basis: published
     immediate_parent: intel
     name: Moovit
     relationship: acquisition
     score_band: thin
-    score_composite: 27.7
+    score_composite: 27.2
     slug: moovit
     source: prose
   label: Thin
   open: false
 - band: emerging
   blurb: Early or largely undocumented
-  count: 1
+  count: 2
   items:
   - &id002
     acquired: null
@@ -64,36 +64,36 @@ member_bands:
     score_composite: 19.3
     slug: granulate
     source: prose
-  label: Emerging
-  open: false
-- band: minimal
-  blurb: Almost no public developer surface
-  count: 6
-  items:
   - &id003
-    acquired: null
-    agent_band: human-only
-    agent_score: 2.9
-    api_count: 0
-    api_count_basis: split
-    immediate_parent: intel
-    name: Mobileye
-    relationship: acquisition
-    score_band: minimal
-    score_composite: 7.2
-    slug: mobileye
-    source: prose
-  - &id004
     acquired: null
     agent_band: human-only
     agent_score: 0.0
     api_count: 0
     api_count_basis: split
     immediate_parent: intel
+    name: Mobileye
+    relationship: acquisition
+    score_band: emerging
+    score_composite: 11.0
+    slug: mobileye
+    source: prose
+  label: Emerging
+  open: false
+- band: minimal
+  blurb: Almost no public developer surface
+  count: 5
+  items:
+  - &id004
+    acquired: null
+    agent_band: human-only
+    agent_score: 0.7
+    api_count: 0
+    api_count_basis: split
+    immediate_parent: intel
     name: Habana Labs
     relationship: acquisition
     score_band: minimal
-    score_composite: 5.6
+    score_composite: 5.1
     slug: habana-labs
     source: prose
   - &id005
@@ -164,7 +164,7 @@ members:
 members_unrated: []
 name: Intel
 overview: 'Intel publishes its API surface across 8 provider profiles indexed on the APIs.io network,
-  of which 8 carry a rating. The rated members span 27.7 points, from 27.7 down to 0.0.
+  of which 8 carry a rating. The rated members span 27.2 points, from 27.2 down to 0.0.
 
 
   Its highest-rated surfaces are Moovit, Granulate, Mobileye, Habana Labs, Aepona.'

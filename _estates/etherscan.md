@@ -7,24 +7,24 @@ description: Etherscan is the leading blockchain explorer, search, API, and anal
   API covers 60+ chains under a single account and API key, with a free tier offering 100,000 daily calls
   and paid tiers up to enterprise.
 estate_rating:
-  agent_avg: 20.2
+  agent_avg: 20.7
   agent_band: emerging
   agent_native: 0
-  agent_raw: 27.1
-  agent_ready: 2
+  agent_raw: 27.0
+  agent_ready: 1
   band: thin
-  best: 43.9
-  composite_avg: 29.1
+  best: 42.4
+  composite_avg: 29.7
   composite_band: thin
-  composite_raw: 36.5
+  composite_raw: 36.1
   developing: 2
   exemplar: 0
-  rating: 25.5
+  rating: 26.1
   scored: 6
-  spread: 16.0
+  spread: 15.9
   strength: 2
   strong: 0
-  worst: 27.9
+  worst: 26.5
 estate_root: null
 estate_root_name: null
 image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/etherscan.png
@@ -37,29 +37,29 @@ member_bands:
   items:
   - &id001
     acquired: null
-    agent_band: agent-ready
-    agent_score: 28.7
-    api_count: 1
-    api_count_basis: published
-    immediate_parent: etherscan
-    name: Optimism Etherscan
-    relationship: product
-    score_band: developing
-    score_composite: 43.9
-    slug: optimistic-etherscan
-    source: declared
-  - &id002
-    acquired: null
     agent_band: agent-aware
-    agent_score: 26.6
+    agent_score: 27.1
     api_count: 1
     api_count_basis: published
     immediate_parent: etherscan
     name: Arbiscan
     relationship: product
     score_band: developing
-    score_composite: 41.8
+    score_composite: 42.4
     slug: arbiscan
+    source: declared
+  - &id002
+    acquired: null
+    agent_band: agent-aware
+    agent_score: 28.0
+    api_count: 1
+    api_count_basis: published
+    immediate_parent: etherscan
+    name: Optimism Etherscan
+    relationship: product
+    score_band: developing
+    score_composite: 42.0
+    slug: optimistic-etherscan
     source: declared
   label: Developing
   open: false
@@ -70,53 +70,53 @@ member_bands:
   - &id003
     acquired: null
     agent_band: agent-aware
-    agent_score: 26.4
-    api_count: 1
-    api_count_basis: published
-    immediate_parent: etherscan
-    name: BscScan
-    relationship: product
-    score_band: thin
-    score_composite: 37.0
-    slug: bscscan
-    source: declared
-  - &id004
-    acquired: null
-    agent_band: agent-aware
-    agent_score: 26.4
+    agent_score: 26.9
     api_count: 1
     api_count_basis: published
     immediate_parent: etherscan
     name: Basescan
     relationship: product
     score_band: thin
-    score_composite: 36.0
+    score_composite: 35.3
     slug: basescan
+    source: declared
+  - &id004
+    acquired: null
+    agent_band: agent-aware
+    agent_score: 25.9
+    api_count: 1
+    api_count_basis: published
+    immediate_parent: etherscan
+    name: BscScan
+    relationship: product
+    score_band: thin
+    score_composite: 35.3
+    slug: bscscan
     source: declared
   - &id005
     acquired: null
     agent_band: agent-aware
-    agent_score: 22.9
+    agent_score: 23.6
     api_count: 1
     api_count_basis: published
     immediate_parent: etherscan
     name: PolygonScan
     relationship: product
     score_band: thin
-    score_composite: 32.2
+    score_composite: 35.3
     slug: polygonscan
     source: declared
   - &id006
     acquired: 2024
     agent_band: agent-ready
-    agent_score: 31.3
+    agent_score: 30.6
     api_count: 1
     api_count_basis: published
     immediate_parent: etherscan
     name: Solscan
     relationship: acquisition
     score_band: thin
-    score_composite: 27.9
+    score_composite: 26.5
     slug: solscan
     source: declared
   label: Thin
@@ -133,10 +133,10 @@ members:
 members_unrated: []
 name: Etherscan
 overview: 'Etherscan publishes its API surface across 6 provider profiles indexed on the APIs.io network,
-  of which 6 carry a rating. The rated members span 16.0 points, from 43.9 down to 27.9.
+  of which 6 carry a rating. The rated members span 15.9 points, from 42.4 down to 26.5.
 
 
-  Its highest-rated surfaces are Optimism Etherscan, Arbiscan, BscScan, Basescan, PolygonScan.'
+  Its highest-rated surfaces are Arbiscan, Optimism Etherscan, Basescan, BscScan, PolygonScan.'
 parent_provider: etherscan
 permalink: /estates/etherscan/
 slug: etherscan

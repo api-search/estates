@@ -7,21 +7,21 @@ description: Dell Technologies is a global Fortune 500 technology company that d
   servers, PowerStore storage, PowerScale, OpenManage, APEX, and related infrastructure products, enabling
   automation of IT operations and integration into enterprise tooling.
 estate_rating:
-  agent_avg: 12.2
+  agent_avg: 12.7
   agent_band: emerging
   agent_native: 0
-  agent_raw: 12.5
+  agent_raw: 12.3
   agent_ready: 1
   band: emerging
-  best: 63.1
-  composite_avg: 22.6
+  best: 65.5
+  composite_avg: 23.7
   composite_band: emerging
-  composite_raw: 24.6
+  composite_raw: 25.1
   developing: 1
   exemplar: 0
-  rating: 18.4
+  rating: 19.3
   scored: 6
-  spread: 63.1
+  spread: 65.5
   strength: 3
   strong: 1
   worst: 0.0
@@ -38,14 +38,14 @@ member_bands:
   - &id001
     acquired: null
     agent_band: agent-ready
-    agent_score: 43.3
+    agent_score: 42.4
     api_count: 17
     api_count_basis: published
     immediate_parent: dell-technologies
     name: Moogsoft
     relationship: acquisition
     score_band: strong
-    score_composite: 63.1
+    score_composite: 65.5
     slug: moogsoft
     source: prose
   label: Strong
@@ -57,14 +57,14 @@ member_bands:
   - &id002
     acquired: null
     agent_band: agent-aware
-    agent_score: 24.0
+    agent_score: 23.5
     api_count: 1
     api_count_basis: split
     immediate_parent: dell-technologies
     name: DataLoop
     relationship: acquisition
     score_band: developing
-    score_composite: 50.8
+    score_composite: 50.7
     slug: dataloop
     source: prose
   label: Developing
@@ -76,14 +76,14 @@ member_bands:
   - &id003
     acquired: null
     agent_band: agent-aware
-    agent_score: 7.9
+    agent_score: 7.7
     api_count: 2
     api_count_basis: split
     immediate_parent: dell-technologies
     name: EMC
     relationship: product
     score_band: thin
-    score_composite: 30.4
+    score_composite: 31.7
     slug: emc
     source: parent-company-property
   label: Thin
@@ -102,7 +102,7 @@ member_bands:
     name: Scaleio
     relationship: product
     score_band: minimal
-    score_composite: 3.4
+    score_composite: 2.6
     slug: scaleio
     source: parent-company-property
   - &id005
@@ -165,7 +165,7 @@ members:
 members_unrated: []
 name: Dell Technologies
 overview: 'Dell Technologies publishes its API surface across 7 provider profiles indexed on the APIs.io
-  network, of which 7 carry a rating. The rated members span 63.1 points, from 63.1 down to 0.0.
+  network, of which 7 carry a rating. The rated members span 65.5 points, from 65.5 down to 0.0.
 
 
   Its highest-rated surfaces are Moogsoft, DataLoop, EMC, Scaleio, Kashya.'
@@ -181,7 +181,7 @@ subfamilies:
   members:
   - name: Scaleio
     score_band: minimal
-    score_composite: 3.4
+    score_composite: 2.6
     slug: scaleio
   - name: Kashya
     score_band: minimal

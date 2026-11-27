@@ -11,21 +11,21 @@ description: 'Groupon is a local-commerce marketplace, founded in Chicago in 200
   API gateway runs at api.groupon.com and requires a client_id on every request. The Groupon Partner Network
   affiliate reporting APIs were permanently closed on 2022-06-15.'
 estate_rating:
-  agent_avg: 8.5
+  agent_avg: 9.4
   agent_band: minimal
   agent_native: 0
   agent_raw: 0.0
   agent_ready: 0
   band: emerging
-  best: 8.0
-  composite_avg: 15.6
+  best: 7.1
+  composite_avg: 16.8
   composite_band: emerging
-  composite_raw: 4.0
+  composite_raw: 3.5
   developing: 0
   exemplar: 0
-  rating: 12.8
+  rating: 13.8
   scored: 2
-  spread: 8.0
+  spread: 7.1
   strength: 0
   strong: 0
   worst: 0.0
@@ -49,7 +49,7 @@ member_bands:
     name: TransFS
     relationship: acquisition
     score_band: minimal
-    score_composite: 8.0
+    score_composite: 7.1
     slug: transfs
     source: prose
   - &id002
@@ -95,7 +95,7 @@ members:
 members_unrated: []
 name: Groupon
 overview: 'Groupon publishes its API surface across 3 provider profiles indexed on the APIs.io network,
-  of which 3 carry a rating. The rated members span 8.0 points, from 8.0 down to 0.0.
+  of which 3 carry a rating. The rated members span 7.1 points, from 7.1 down to 0.0.
 
 
   Its highest-rated surfaces are TransFS, Loku, Adku.'

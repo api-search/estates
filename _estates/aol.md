@@ -11,21 +11,21 @@ description: AOL is a consumer internet media and communications brand — AOL.c
   for that identity stack is hosted by Yahoo Inc., which runs a sibling deployment of the same Oath-era
   OAuth 2.0 / OIDC platform.
 estate_rating:
-  agent_avg: 7.7
+  agent_avg: 8.5
   agent_band: minimal
   agent_native: 0
   agent_raw: 0.8
   agent_ready: 0
   band: emerging
-  best: 20.3
-  composite_avg: 15.2
+  best: 21.5
+  composite_avg: 16.5
   composite_band: emerging
-  composite_raw: 6.8
+  composite_raw: 7.2
   developing: 0
   exemplar: 0
-  rating: 12.2
+  rating: 13.3
   scored: 3
-  spread: 20.3
+  spread: 21.5
   strength: 0
   strong: 0
   worst: 0.0
@@ -49,7 +49,7 @@ member_bands:
     name: TechCrunch
     relationship: product
     score_band: emerging
-    score_composite: 20.3
+    score_composite: 21.5
     slug: techcrunch
     source: parent-company-property
   label: Emerging
@@ -115,7 +115,7 @@ members:
 members_unrated: []
 name: AOL
 overview: 'AOL publishes its API surface across 4 provider profiles indexed on the APIs.io network, of
-  which 4 carry a rating. The rated members span 20.3 points, from 20.3 down to 0.0.
+  which 4 carry a rating. The rated members span 21.5 points, from 21.5 down to 0.0.
 
 
   Its highest-rated surfaces are TechCrunch, Outside.in, Thing Labs, Convertro, Inc..'

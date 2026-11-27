@@ -7,24 +7,24 @@ description: Paylocity is a cloud-based human capital management (HCM) and payro
   self-service tools. The Paylocity API uses OAuth 2.0 client credentials over api.paylocity.com to expose
   employee, payroll, deduction, earning, and onboarding data for partner integrations and customer automations.
 estate_rating:
-  agent_avg: 10.8
+  agent_avg: 12.1
   agent_band: emerging
   agent_native: 0
-  agent_raw: 9.0
-  agent_ready: 0
+  agent_raw: 10.4
+  agent_ready: 1
   band: emerging
-  best: 41.7
-  composite_avg: 19.3
+  best: 41.4
+  composite_avg: 20.1
   composite_band: emerging
-  composite_raw: 17.7
+  composite_raw: 16.9
   developing: 1
   exemplar: 0
-  rating: 15.9
+  rating: 16.9
   scored: 3
-  spread: 38.1
+  spread: 38.7
   strength: 1
   strong: 0
-  worst: 3.6
+  worst: 2.7
 estate_root: null
 estate_root_name: null
 image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/paylocity.png
@@ -37,15 +37,15 @@ member_bands:
   items:
   - &id001
     acquired: null
-    agent_band: agent-aware
-    agent_score: 26.4
+    agent_band: agent-ready
+    agent_score: 30.5
     api_count: 1
     api_count_basis: published
     immediate_parent: paylocity
     name: VidGrid
     relationship: product
     score_band: developing
-    score_composite: 41.7
+    score_composite: 41.4
     slug: vidgrid
     source: parent-company-property
   label: Developing
@@ -64,7 +64,7 @@ member_bands:
     name: Airbase
     relationship: acquisition
     score_band: minimal
-    score_composite: 7.8
+    score_composite: 6.7
     slug: airbase
     source: prose
   - &id003
@@ -77,7 +77,7 @@ member_bands:
     name: Trace
     relationship: acquisition
     score_band: minimal
-    score_composite: 3.6
+    score_composite: 2.7
     slug: trace
     source: prose
   label: Minimal
@@ -91,7 +91,7 @@ members:
 members_unrated: []
 name: Paylocity
 overview: 'Paylocity publishes its API surface across 3 provider profiles indexed on the APIs.io network,
-  of which 3 carry a rating. The rated members span 38.1 points, from 41.7 down to 3.6.
+  of which 3 carry a rating. The rated members span 38.7 points, from 41.4 down to 2.7.
 
 
   Its highest-rated surfaces are VidGrid, Airbase, Trace.'
