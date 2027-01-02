@@ -7,21 +7,21 @@ description: LinkedIn is a professional networking platform providing APIs for c
   sales navigator (CRM sync, display, analytics), compliance (message archiving), and regulatory data
   portability.
 estate_rating:
-  agent_avg: 9.1
+  agent_avg: 9.6
   agent_band: minimal
   agent_native: 0
-  agent_raw: 5.8
+  agent_raw: 6.1
   agent_ready: 1
   band: emerging
-  best: 66.9
-  composite_avg: 16.8
+  best: 66.7
+  composite_avg: 16.5
   composite_band: emerging
-  composite_raw: 12.3
+  composite_raw: 12.4
   developing: 0
   exemplar: 1
   rating: 13.7
   scored: 6
-  spread: 66.9
+  spread: 66.7
   strength: 3
   strong: 0
   worst: 0.0
@@ -38,14 +38,14 @@ member_bands:
   - &id001
     acquired: null
     agent_band: agent-ready
-    agent_score: 33.9
+    agent_score: 35.8
     api_count: 1
     api_count_basis: published
     immediate_parent: linkedin
     name: LinkedIn Marketing API
     relationship: product
     score_band: exemplar
-    score_composite: 66.9
+    score_composite: 66.7
     slug: linkedin-ads
     source: declared
   label: Exemplar
@@ -64,7 +64,7 @@ member_bands:
     name: Glint
     relationship: product
     score_band: minimal
-    score_composite: 7.1
+    score_composite: 7.4
     slug: glint
     source: parent-company-property
   - &id003
@@ -167,7 +167,7 @@ members:
 members_unrated: []
 name: LinkedIn
 overview: 'LinkedIn publishes its API surface across 8 provider profiles indexed on the APIs.io network,
-  of which 8 carry a rating. The rated members span 66.9 points, from 66.9 down to 0.0.
+  of which 8 carry a rating. The rated members span 66.7 points, from 66.7 down to 0.0.
 
 
   Its highest-rated surfaces are LinkedIn Marketing API, Glint, Cardmunch, Connected, Newsle.'

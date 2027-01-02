@@ -6,24 +6,24 @@ description: John Deere is a renowned American corporation that specializes in m
   of innovation and has become a leader in the industry. John Deere's products include tractors, combines,
   excavators, and other equipment designed to support and improve farming and construction operations.
 estate_rating:
-  agent_avg: 11.3
+  agent_avg: 11.7
   agent_band: emerging
   agent_native: 0
   agent_raw: 8.0
   agent_ready: 0
   band: emerging
-  best: 27.4
-  composite_avg: 18.2
+  best: 28.7
+  composite_avg: 18.0
   composite_band: emerging
-  composite_raw: 11.8
+  composite_raw: 12.4
   developing: 0
   exemplar: 0
-  rating: 15.4
+  rating: 15.5
   scored: 3
-  spread: 24.8
+  spread: 25.6
   strength: 0
   strong: 0
-  worst: 2.6
+  worst: 3.1
 estate_root: null
 estate_root_name: null
 image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/john-deere.png
@@ -44,7 +44,7 @@ member_bands:
     name: Sentera
     relationship: product
     score_band: thin
-    score_composite: 27.4
+    score_composite: 28.7
     slug: sentera
     source: parent-company-property
   label: Thin
@@ -63,7 +63,7 @@ member_bands:
     name: Blue River Technology
     relationship: product
     score_band: minimal
-    score_composite: 5.3
+    score_composite: 5.4
     slug: blue-river-technology
     source: x-parent-company
   - &id003
@@ -76,7 +76,7 @@ member_bands:
     name: Bear Flag Robotics
     relationship: acquisition
     score_band: minimal
-    score_composite: 2.6
+    score_composite: 3.1
     slug: bear-flag-robotics
     source: prose
   label: Minimal
@@ -90,7 +90,7 @@ members:
 members_unrated: []
 name: John Deere
 overview: 'John Deere publishes its API surface across 3 provider profiles indexed on the APIs.io network,
-  of which 3 carry a rating. The rated members span 24.8 points, from 27.4 down to 2.6.
+  of which 3 carry a rating. The rated members span 25.6 points, from 28.7 down to 3.1.
 
 
   Its highest-rated surfaces are Sentera, Blue River Technology, Bear Flag Robotics.'

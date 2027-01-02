@@ -12,24 +12,24 @@ description: 'Pearson plc is the world''s largest learning company, operating co
   What remains public is an OIDC discovery document, a live status page, a security disclosure policy,
   LTI 1.3 guidance, and three retired SIS WSDLs.'
 estate_rating:
-  agent_avg: 12.3
+  agent_avg: 13.3
   agent_band: emerging
   agent_native: 0
-  agent_raw: 10.7
+  agent_raw: 12.4
   agent_ready: 1
   band: emerging
-  best: 28.5
+  best: 29.9
   composite_avg: 19.6
   composite_band: emerging
-  composite_raw: 15.4
+  composite_raw: 16.6
   developing: 0
   exemplar: 0
-  rating: 16.7
+  rating: 17.1
   scored: 3
-  spread: 26.4
+  spread: 27.3
   strength: 0
   strong: 0
-  worst: 2.1
+  worst: 2.6
 estate_root: null
 estate_root_name: null
 image: https://www.pearson.com/media_11f626a45563a855db4c129c4851356069ff52ec8.png?width=1200&format=pjpg&optimize=medium
@@ -43,14 +43,14 @@ member_bands:
   - &id001
     acquired: null
     agent_band: agent-ready
-    agent_score: 30.4
+    agent_score: 35.3
     api_count: 1
     api_count_basis: published
     immediate_parent: pearson
     name: Credly
     relationship: acquisition
     score_band: thin
-    score_composite: 28.5
+    score_composite: 29.9
     slug: credly
     source: prose
   label: Thin
@@ -69,7 +69,7 @@ member_bands:
     name: Scott Foresman
     relationship: product
     score_band: emerging
-    score_composite: 15.5
+    score_composite: 17.3
     slug: scott-foresman
     source: prose
   label: Emerging
@@ -88,7 +88,7 @@ member_bands:
     name: Clutch Learning
     relationship: acquisition
     score_band: minimal
-    score_composite: 2.1
+    score_composite: 2.6
     slug: clutch-learning
     source: declared
   label: Minimal
@@ -102,7 +102,7 @@ members:
 members_unrated: []
 name: Pearson
 overview: 'Pearson publishes its API surface across 3 provider profiles indexed on the APIs.io network,
-  of which 3 carry a rating. The rated members span 26.4 points, from 28.5 down to 2.1.
+  of which 3 carry a rating. The rated members span 27.3 points, from 29.9 down to 2.6.
 
 
   Its highest-rated surfaces are Credly, Scott Foresman, Clutch Learning.'

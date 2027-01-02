@@ -6,21 +6,21 @@ description: Verizon is a leading telecommunications company providing wireless,
   5G edge computing, TM Forum service management, dynamic network bandwidth, and communications platform
   APIs for contact center and SMS solutions.
 estate_rating:
-  agent_avg: 9.6
-  agent_band: minimal
+  agent_avg: 10.1
+  agent_band: emerging
   agent_native: 0
-  agent_raw: 6.7
+  agent_raw: 7.0
   agent_ready: 1
   band: emerging
-  best: 48.9
-  composite_avg: 18.3
+  best: 50.6
+  composite_avg: 18.2
   composite_band: emerging
-  composite_raw: 15.2
+  composite_raw: 15.4
   developing: 1
   exemplar: 0
-  rating: 14.8
+  rating: 15.0
   scored: 6
-  spread: 48.9
+  spread: 50.6
   strength: 1
   strong: 0
   worst: 0.0
@@ -37,14 +37,14 @@ member_bands:
   - &id001
     acquired: null
     agent_band: agent-ready
-    agent_score: 35.3
+    agent_score: 37.2
     api_count: 1
     api_count_basis: published
     immediate_parent: verizon
     name: AOL
     relationship: acquisition
     score_band: developing
-    score_composite: 48.9
+    score_composite: 50.6
     slug: aol
     source: prose
   label: Developing
@@ -56,19 +56,6 @@ member_bands:
   - &id002
     acquired: null
     agent_band: human-only
-    agent_score: 2.4
-    api_count: 1
-    api_count_basis: published
-    immediate_parent: aol
-    name: TechCrunch
-    relationship: product
-    score_band: emerging
-    score_composite: 21.5
-    slug: techcrunch
-    source: parent-company-property
-  - &id003
-    acquired: null
-    agent_band: human-only
     agent_score: 2.5
     api_count: 0
     api_count_basis: split
@@ -76,9 +63,22 @@ member_bands:
     name: Starry
     relationship: acquisition
     score_band: emerging
-    score_composite: 20.8
+    score_composite: 21.2
     slug: starry
     source: prose
+  - &id003
+    acquired: null
+    agent_band: human-only
+    agent_score: 2.4
+    api_count: 1
+    api_count_basis: published
+    immediate_parent: aol
+    name: TechCrunch
+    relationship: product
+    score_band: emerging
+    score_composite: 20.7
+    slug: techcrunch
+    source: parent-company-property
   label: Emerging
   open: false
 - band: minimal
@@ -172,10 +172,10 @@ members:
 members_unrated: []
 name: Verizon
 overview: 'Verizon publishes its API surface across 8 provider profiles indexed on the APIs.io network,
-  of which 8 carry a rating. The rated members span 48.9 points, from 48.9 down to 0.0.
+  of which 8 carry a rating. The rated members span 50.6 points, from 50.6 down to 0.0.
 
 
-  Its highest-rated surfaces are AOL, TechCrunch, Starry, CloudSwitch, Outside.in.'
+  Its highest-rated surfaces are AOL, Starry, TechCrunch, CloudSwitch, Outside.in.'
 parent_provider: verizon
 permalink: /estates/verizon/
 slug: verizon
@@ -188,7 +188,7 @@ subfamilies:
   members:
   - name: TechCrunch
     score_band: emerging
-    score_composite: 21.5
+    score_composite: 20.7
     slug: techcrunch
   - name: Outside.in
     score_band: minimal

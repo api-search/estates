@@ -1,6 +1,6 @@
-count: 135
-members: 1453
-on_network: 1453
+count: 138
+members: 1480
+on_network: 1480
 estates:
 - slug: amazon
   name: Amazon
@@ -9,9 +9,9 @@ estates:
     sellers, Advertising API for campaign management, Amazon Pay for payments, Alexa
     Skills Kit for voice experiences, Amazon Appstore for mobile ap
   image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/amazon.png
-  member_total: 206
-  member_on_network: 206
-  api_total: 3527
+  member_total: 208
+  member_on_network: 208
+  api_total: 3508
   tags:
   - Amazon
   - Advertising
@@ -21,53 +21,20 @@ estates:
   - Payments
   subfamilies:
   - Amazon Web Services
-  strength: 548
-  rating: 55.0
-  rating_band: strong
-  composite_avg: 67.4
-  composite_band: strong
-  agent_avg: 36.4
-  agent_band: thin
-  spread: 83.8
-  rating_scored: 205
-  rating_exemplar: 160
-  rating_strong: 33
-  rating_developing: 2
-  rating_agent_native: 75
-  rating_agent_ready: 110
-- slug: microsoft
-  name: Microsoft
-  description: Collection of Microsoft's primary APIs and developer resources.
-  image: https://www.microsoft.com/favicon.ico
-  member_total: 203
-  member_on_network: 203
-  api_total: 1728
-  tags:
-  - Fortune 100
-  - Microsoft
-  - Software
-  - Cloud
-  subfamilies:
-  - Microsoft Azure
-  - Microsoft 365
-  - GitHub
-  - LinkedIn
-  - Microsoft Xbox
-  - Microsoft Power Platform APIs
-  strength: 339
-  rating: 41.1
+  strength: 570
+  rating: 54.4
   rating_band: developing
-  composite_avg: 52.7
-  composite_band: developing
-  agent_avg: 23.8
-  agent_band: emerging
-  spread: 85.1
-  rating_scored: 193
-  rating_exemplar: 64
-  rating_strong: 66
-  rating_developing: 15
-  rating_agent_native: 0
-  rating_agent_ready: 79
+  composite_avg: 69.9
+  composite_band: strong
+  agent_avg: 31.1
+  agent_band: thin
+  spread: 86.6
+  rating_scored: 207
+  rating_exemplar: 181
+  rating_strong: 11
+  rating_developing: 5
+  rating_agent_native: 22
+  rating_agent_ready: 132
 - slug: google
   name: Google
   description: 'Google is the parent of the Google API estate, publishing public APIs
@@ -75,9 +42,9 @@ estates:
     (Gmail, Drive, Docs, Calendar, Meet), Maps, YouTube, Ads, Analytics, Firebase
     and Android. Its APIs are documented at developers.google.com and '
   image: https://www.google.com/images/branding/googlelogo/2x/googlelogo_color_272x92dp.png
-  member_total: 179
-  member_on_network: 179
-  api_total: 865
+  member_total: 182
+  member_on_network: 182
+  api_total: 873
   tags:
   - Advertising
   - Cloud
@@ -91,20 +58,53 @@ estates:
   - Fitbit
   - Google Nest Smart Device Management
   - North
-  strength: 305
-  rating: 42.3
+  strength: 362
+  rating: 44.3
   rating_band: developing
-  composite_avg: 51.2
+  composite_avg: 53.8
   composite_band: developing
-  agent_avg: 29.0
+  agent_avg: 30.0
   agent_band: thin
-  spread: 79.7
-  rating_scored: 175
-  rating_exemplar: 45
-  rating_strong: 74
-  rating_developing: 22
-  rating_agent_native: 3
+  spread: 79.2
+  rating_scored: 178
+  rating_exemplar: 88
+  rating_strong: 43
+  rating_developing: 12
+  rating_agent_native: 4
   rating_agent_ready: 134
+- slug: microsoft
+  name: Microsoft
+  description: Collection of Microsoft's primary APIs and developer resources.
+  image: https://www.microsoft.com/favicon.ico
+  member_total: 204
+  member_on_network: 204
+  api_total: 1641
+  tags:
+  - Fortune 100
+  - Microsoft
+  - Software
+  - Cloud
+  subfamilies:
+  - Microsoft Azure
+  - Microsoft 365
+  - GitHub
+  - LinkedIn
+  - Microsoft Xbox
+  - Microsoft Power Platform APIs
+  strength: 351
+  rating: 42.2
+  rating_band: developing
+  composite_avg: 53.4
+  composite_band: developing
+  agent_avg: 25.3
+  agent_band: thin
+  spread: 85.4
+  rating_scored: 194
+  rating_exemplar: 71
+  rating_strong: 61
+  rating_developing: 16
+  rating_agent_native: 0
+  rating_agent_ready: 88
 - slug: cisco
   name: Cisco
   description: 'Cisco provides a comprehensive suite of APIs across its networking,
@@ -114,7 +114,7 @@ estates:
   image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/cisco.png
   member_total: 56
   member_on_network: 56
-  api_total: 420
+  api_total: 424
   tags:
   - Fortune 100
   - Collaboration
@@ -125,28 +125,59 @@ estates:
   subfamilies:
   - Splunk
   - Webex
-  strength: 39
-  rating: 26.8
+  strength: 53
+  rating: 30.2
   rating_band: thin
-  composite_avg: 32.1
+  composite_avg: 36.2
   composite_band: thin
-  agent_avg: 18.8
+  agent_avg: 21.1
   agent_band: emerging
-  spread: 75.4
+  spread: 78.8
   rating_scored: 51
-  rating_exemplar: 2
-  rating_strong: 12
-  rating_developing: 9
+  rating_exemplar: 4
+  rating_strong: 13
+  rating_developing: 15
   rating_agent_native: 1
-  rating_agent_ready: 16
+  rating_agent_ready: 26
+- slug: zoho
+  name: Zoho
+  description: Zoho is a comprehensive cloud software suite offering 55+ integrated
+    business applications for sales, marketing, customer service, finance, HR, collaboration,
+    and custom solutions, trusted by over 130 million users worldwide.
+  image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/apis-json-logo.jpg
+  member_total: 17
+  member_on_network: 17
+  api_total: 224
+  tags:
+  - Analytics
+  - Collaboration
+  - CRM
+  - Customer Service
+  - Email
+  - Finance
+  subfamilies: []
+  strength: 36
+  rating: 43.9
+  rating_band: developing
+  composite_avg: 53.4
+  composite_band: developing
+  agent_avg: 29.6
+  agent_band: thin
+  spread: 34.4
+  rating_scored: 17
+  rating_exemplar: 4
+  rating_strong: 11
+  rating_developing: 2
+  rating_agent_native: 0
+  rating_agent_ready: 13
 - slug: oracle
   name: Oracle
   description: Collection of Oracle's APIs and developer resources across cloud infrastructure,
     databases, AI services, SaaS applications, and platform services.
   image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/oracle.png
-  member_total: 32
-  member_on_network: 32
-  api_total: 213
+  member_total: 34
+  member_on_network: 34
+  api_total: 204
   tags:
   - Oracle
   - Cloud
@@ -157,20 +188,55 @@ estates:
   subfamilies:
   - Agile Software
   - Oracle Cloud Infrastructure
-  strength: 22
-  rating: 24.9
-  rating_band: emerging
-  composite_avg: 29.8
+  strength: 36
+  rating: 28.6
+  rating_band: thin
+  composite_avg: 35.4
   composite_band: thin
-  agent_avg: 17.5
+  agent_avg: 18.4
   agent_band: emerging
-  spread: 82.0
-  rating_scored: 31
+  spread: 80.9
+  rating_scored: 33
   rating_exemplar: 3
-  rating_strong: 0
-  rating_developing: 13
-  rating_agent_native: 1
-  rating_agent_ready: 8
+  rating_strong: 11
+  rating_developing: 5
+  rating_agent_native: 0
+  rating_agent_ready: 13
+- slug: ibm
+  name: IBM
+  description: IBM offers solutions that protect identities and sensitive access for
+    enterprise customers. Its IBM Vault® product is highlighted as a tool for identity
+    protection and regulatory compliance, and IBM hosts webinars on trust, identity,
+    and governance in the AI era. The company targets organizations se
+  image: https://www.ibm.com/brand/experience-guides/developer/b1db1ae501d522a1a4b49613fe07c9f1/01_8-bar-positive.svg
+  member_total: 43
+  member_on_network: 43
+  api_total: 266
+  tags:
+  - Database
+  - IBM
+  - API Management
+  - Artificial Intelligence
+  - Billing
+  - Cloud Computing
+  subfamilies:
+  - Red Hat
+  - Software AG
+  - DataStax
+  strength: 35
+  rating: 31.1
+  rating_band: thin
+  composite_avg: 35.9
+  composite_band: thin
+  agent_avg: 23.9
+  agent_band: emerging
+  spread: 69.1
+  rating_scored: 38
+  rating_exemplar: 2
+  rating_strong: 9
+  rating_developing: 11
+  rating_agent_native: 0
+  rating_agent_ready: 19
 - slug: salesforce
   name: Salesforce
   description: Salesforce is a cloud-based customer relationship management (CRM)
@@ -178,9 +244,9 @@ estates:
     service, marketing, commerce, analytics and AI. Its Lightning Platform exposes
     REST, SOAP, Bulk 2.0, Streaming, GraphQL, Metadata, Tooling and gRPC Pu
   image: https://www.salesforce.com/content/dam/sfdc-docs/www/logos/logo-salesforce.svg
-  member_total: 33
-  member_on_network: 33
-  api_total: 68
+  member_total: 32
+  member_on_network: 32
+  api_total: 111
   tags:
   - Fortune 500
   - Artificial Intelligence
@@ -192,56 +258,51 @@ estates:
   - Informatica
   - Demandware
   - Slack
-  strength: 19
-  rating: 21.0
-  rating_band: emerging
-  composite_avg: 25.3
+  strength: 26
+  rating: 25.8
+  rating_band: thin
+  composite_avg: 31.0
   composite_band: thin
-  agent_avg: 14.5
+  agent_avg: 18.1
   agent_band: emerging
-  spread: 74.4
-  rating_scored: 32
-  rating_exemplar: 2
-  rating_strong: 4
-  rating_developing: 5
-  rating_agent_native: 1
-  rating_agent_ready: 8
-- slug: ibm
-  name: IBM
-  description: IBM offers solutions that protect identities and sensitive access for
-    enterprise customers. Its IBM Vault® product is highlighted as a tool for identity
-    protection and regulatory compliance, and IBM hosts webinars on trust, identity,
-    and governance in the AI era. The company targets organizations se
-  image: https://www.ibm.com/brand/experience-guides/developer/b1db1ae501d522a1a4b49613fe07c9f1/01_8-bar-positive.svg
-  member_total: 42
-  member_on_network: 42
-  api_total: 60
-  tags:
-  - Database
-  - IBM
-  - API Management
-  - Artificial Intelligence
-  - Billing
-  - Cloud Computing
-  subfamilies:
-  - Red Hat
-  - Apptio
-  - DataStax
-  - Software AG
-  strength: 16
-  rating: 20.8
-  rating_band: emerging
-  composite_avg: 26.2
-  composite_band: thin
-  agent_avg: 12.7
-  agent_band: emerging
-  spread: 67.3
-  rating_scored: 37
-  rating_exemplar: 1
-  rating_strong: 2
-  rating_developing: 9
+  spread: 81.2
+  rating_scored: 31
+  rating_exemplar: 4
+  rating_strong: 6
+  rating_developing: 2
   rating_agent_native: 0
-  rating_agent_ready: 4
+  rating_agent_ready: 11
+- slug: sap
+  name: SAP
+  description: Collection of SAP's enterprise APIs for business applications and cloud
+    services.
+  image: ''
+  member_total: 23
+  member_on_network: 23
+  api_total: 82
+  tags:
+  - SAP
+  - Artificial Intelligence
+  - BTP
+  - Business Applications
+  - Cloud
+  - Data Management
+  subfamilies:
+  - SAP SuccessFactors
+  strength: 17
+  rating: 32.2
+  rating_band: thin
+  composite_avg: 35.4
+  composite_band: thin
+  agent_avg: 27.3
+  agent_band: thin
+  spread: 65.4
+  rating_scored: 23
+  rating_exemplar: 0
+  rating_strong: 2
+  rating_developing: 13
+  rating_agent_native: 0
+  rating_agent_ready: 13
 - slug: atlassian
   name: Atlassian
   description: Atlassian is a software company that develops collaboration, productivity,
@@ -249,9 +310,9 @@ estates:
     are designed to enhance teamwork, streamline workflows, and support project tracking
     across a wide range of industries.
   image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/atlassian.png
-  member_total: 10
-  member_on_network: 10
-  api_total: 27
+  member_total: 11
+  member_on_network: 11
+  api_total: 30
   tags:
   - Code
   - Collaboration
@@ -261,52 +322,21 @@ estates:
   - Atlassian
   subfamilies:
   - Bitbucket
-  strength: 14
-  rating: 32.5
+  - Optic
+  strength: 16
+  rating: 34.1
   rating_band: thin
-  composite_avg: 38.5
-  composite_band: thin
-  agent_avg: 23.5
+  composite_avg: 40.5
+  composite_band: developing
+  agent_avg: 24.4
   agent_band: emerging
-  spread: 82.4
-  rating_scored: 10
+  spread: 94.9
+  rating_scored: 11
   rating_exemplar: 4
-  rating_strong: 0
+  rating_strong: 1
   rating_developing: 2
   rating_agent_native: 0
   rating_agent_ready: 5
-- slug: sap
-  name: SAP
-  description: Collection of SAP's enterprise APIs for business applications and cloud
-    services.
-  image: ''
-  member_total: 25
-  member_on_network: 25
-  api_total: 93
-  tags:
-  - SAP
-  - Artificial Intelligence
-  - BTP
-  - Business Applications
-  - Cloud
-  - Data Management
-  subfamilies:
-  - Ariba
-  - SAP SuccessFactors
-  strength: 13
-  rating: 27.4
-  rating_band: thin
-  composite_avg: 32.8
-  composite_band: thin
-  agent_avg: 19.4
-  agent_band: emerging
-  spread: 69.3
-  rating_scored: 25
-  rating_exemplar: 1
-  rating_strong: 1
-  rating_developing: 8
-  rating_agent_native: 0
-  rating_agent_ready: 6
 - slug: cvent
   name: Cvent
   description: Cvent is a leading meetings, events, and hospitality technology provider
@@ -326,19 +356,19 @@ estates:
   - Event Marketing
   subfamilies: []
   strength: 10
-  rating: 30.1
+  rating: 29.7
   rating_band: thin
-  composite_avg: 36.1
+  composite_avg: 35.6
   composite_band: thin
-  agent_avg: 21.0
+  agent_avg: 20.9
   agent_band: emerging
-  spread: 67.2
+  spread: 64.2
   rating_scored: 8
   rating_exemplar: 2
   rating_strong: 2
   rating_developing: 0
   rating_agent_native: 0
-  rating_agent_ready: 3
+  rating_agent_ready: 4
 - slug: smartbear
   name: SmartBear
   description: SmartBear is a software company that provides AI-powered tools for
@@ -348,7 +378,7 @@ estates:
   image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/smartbear.png
   member_total: 9
   member_on_network: 9
-  api_total: 14
+  api_total: 15
   tags:
   - API Design
   - API Documentation
@@ -360,50 +390,19 @@ estates:
   - Stoplight
   - swagger
   strength: 10
-  rating: 27.5
+  rating: 28.6
   rating_band: thin
-  composite_avg: 34.7
+  composite_avg: 35.3
   composite_band: thin
-  agent_avg: 16.8
+  agent_avg: 18.5
   agent_band: emerging
-  spread: 64.4
+  spread: 64.7
   rating_scored: 8
   rating_exemplar: 2
   rating_strong: 1
   rating_developing: 2
   rating_agent_native: 0
-  rating_agent_ready: 2
-- slug: zoho
-  name: Zoho
-  description: Zoho is a comprehensive cloud software suite offering 55+ integrated
-    business applications for sales, marketing, customer service, finance, HR, collaboration,
-    and custom solutions, trusted by over 130 million users worldwide.
-  image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/apis-json-logo.jpg
-  member_total: 18
-  member_on_network: 18
-  api_total: 186
-  tags:
-  - Analytics
-  - Collaboration
-  - CRM
-  - Customer Service
-  - Email
-  - Finance
-  subfamilies: []
-  strength: 9
-  rating: 30.0
-  rating_band: thin
-  composite_avg: 35.4
-  composite_band: thin
-  agent_avg: 21.8
-  agent_band: emerging
-  spread: 65.8
-  rating_scored: 18
-  rating_exemplar: 1
-  rating_strong: 1
-  rating_developing: 4
-  rating_agent_native: 0
-  rating_agent_ready: 6
+  rating_agent_ready: 3
 - slug: meta
   name: Meta
   description: Collection of Meta (Facebook) platform APIs for social networking,
@@ -422,51 +421,19 @@ estates:
   - Social
   subfamilies: []
   strength: 8
-  rating: 31.8
+  rating: 33.0
   rating_band: thin
-  composite_avg: 38.3
+  composite_avg: 39.2
   composite_band: thin
-  agent_avg: 22.0
+  agent_avg: 23.8
   agent_band: emerging
-  spread: 16.3
+  spread: 9.9
   rating_scored: 3
   rating_exemplar: 2
   rating_strong: 1
   rating_developing: 0
   rating_agent_native: 0
-  rating_agent_ready: 2
-- slug: wso2
-  name: WSO2
-  description: WSO2 API Manager is an open-source API management platform supporting
-    REST, SOAP, and GraphQL with flexible hybrid deployment. It provides a unified
-    control plane for managing APIs, AI models, and agents across on-premises, hybrid,
-    and cloud environments. WSO2 is recognized as a Leader in the Forres
-  image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/wso2.png
-  member_total: 3
-  member_on_network: 3
-  api_total: 5
-  tags:
-  - API Management
-  - Gateways
-  - Open Source
-  - API Lifecycle
-  - GraphQL
-  - SOAP
-  subfamilies: []
-  strength: 6
-  rating: 30.3
-  rating_band: thin
-  composite_avg: 36.6
-  composite_band: thin
-  agent_avg: 20.9
-  agent_band: emerging
-  spread: 17.5
-  rating_scored: 3
-  rating_exemplar: 1
-  rating_strong: 1
-  rating_developing: 1
-  rating_agent_native: 1
-  rating_agent_ready: 1
+  rating_agent_ready: 3
 - slug: elastic
   name: Elastic
   description: Elastic is a software company that builds search-powered solutions
@@ -485,20 +452,85 @@ estates:
   - Visualization
   - Cloud
   subfamilies: []
-  strength: 6
-  rating: 29.3
+  strength: 7
+  rating: 29.4
   rating_band: thin
   composite_avg: 35.5
   composite_band: thin
-  agent_avg: 19.9
+  agent_avg: 20.3
   agent_band: emerging
-  spread: 60.6
+  spread: 60.0
   rating_scored: 5
-  rating_exemplar: 1
-  rating_strong: 1
+  rating_exemplar: 2
+  rating_strong: 0
   rating_developing: 1
   rating_agent_native: 0
   rating_agent_ready: 2
+- slug: qlik
+  name: Qlik
+  description: APIs for Qlik's analytics and data integration platform.
+  image: https://www.qlik.com/us/-/media/images/qlik/global/qlik-logo.png
+  member_total: 9
+  member_on_network: 9
+  api_total: 129
+  tags:
+  - Security
+  - Access Control
+  - Machine Learning
+  - Artificial Intelligence
+  subfamilies:
+  - Talend
+  strength: 7
+  rating: 24.4
+  rating_band: emerging
+  composite_avg: 30.0
+  composite_band: thin
+  agent_avg: 16.0
+  agent_band: emerging
+  spread: 71.0
+  rating_scored: 8
+  rating_exemplar: 1
+  rating_strong: 1
+  rating_developing: 2
+  rating_agent_native: 0
+  rating_agent_ready: 3
+- slug: broadcom
+  name: Broadcom
+  description: Broadcom is a global technology company that specializes in the design
+    and manufacturing of semiconductors and other hardware components for a wide range
+    of industries. They provide a diverse portfolio of products for the enterprise,
+    data center, networking, telecommunications, and consumer electron
+  image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/broadcom.png
+  member_total: 34
+  member_on_network: 34
+  api_total: 288
+  tags:
+  - Cloud Infrastructure
+  - Gateways
+  - Management
+  - Networks
+  - Observability
+  - Virtualization
+  subfamilies:
+  - VMware
+  - Symantec
+  - Avago Technologies
+  - CA Technologies (Broadcom)
+  - AppNeta
+  strength: 7
+  rating: 14.0
+  rating_band: emerging
+  composite_avg: 17.4
+  composite_band: emerging
+  agent_avg: 9.0
+  agent_band: minimal
+  spread: 61.6
+  rating_scored: 31
+  rating_exemplar: 0
+  rating_strong: 2
+  rating_developing: 3
+  rating_agent_native: 1
+  rating_agent_ready: 1
 - slug: datadog
   name: Datadog
   description: Datadog is a monitoring and analytics platform that helps organizations
@@ -518,56 +550,28 @@ estates:
   - Platform
   subfamilies: []
   strength: 6
-  rating: 27.6
+  rating: 28.2
   rating_band: thin
   composite_avg: 33.0
   composite_band: thin
-  agent_avg: 19.5
+  agent_avg: 21.0
   agent_band: emerging
-  spread: 81.0
+  spread: 80.9
   rating_scored: 5
   rating_exemplar: 1
   rating_strong: 1
   rating_developing: 1
   rating_agent_native: 0
-  rating_agent_ready: 1
-- slug: qlik
-  name: Qlik
-  description: APIs for Qlik's analytics and data integration platform.
-  image: https://www.qlik.com/us/-/media/images/qlik/global/qlik-logo.png
-  member_total: 9
-  member_on_network: 9
-  api_total: 129
-  tags:
-  - Security
-  - Access Control
-  - Machine Learning
-  - Artificial Intelligence
-  subfamilies:
-  - Talend
-  strength: 6
-  rating: 25.0
-  rating_band: thin
-  composite_avg: 30.4
-  composite_band: thin
-  agent_avg: 16.8
-  agent_band: emerging
-  spread: 70.7
-  rating_scored: 8
-  rating_exemplar: 1
-  rating_strong: 1
-  rating_developing: 1
-  rating_agent_native: 0
-  rating_agent_ready: 3
+  rating_agent_ready: 2
 - slug: zendesk
   name: Zendesk
   description: Zendesk provides customer service and engagement software that helps
     businesses manage support tickets, automate workflows, and offer multi-channel
     supportincluding email, chat, social media, and phonethrough a unified platform.
   image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/zendesk.png
-  member_total: 3
-  member_on_network: 3
-  api_total: 5
+  member_total: 4
+  member_on_network: 4
+  api_total: 6
   tags:
   - Chat
   - CRM
@@ -576,24 +580,58 @@ estates:
   - Support
   - T1
   subfamilies: []
-  strength: 5
-  rating: 28.4
+  strength: 6
+  rating: 28.0
   rating_band: thin
-  composite_avg: 35.2
+  composite_avg: 34.9
   composite_band: thin
-  agent_avg: 18.3
+  agent_avg: 17.7
   agent_band: emerging
-  spread: 34.8
-  rating_scored: 3
+  spread: 51.5
+  rating_scored: 4
   rating_exemplar: 1
   rating_strong: 1
-  rating_developing: 0
+  rating_developing: 1
   rating_agent_native: 0
-  rating_agent_ready: 1
+  rating_agent_ready: 2
+- slug: apilayer
+  name: APILayer
+  description: APILayer is an API marketplace and hub, an Idera, Inc. brand headquartered
+    in Vienna, Austria, that publishes and operates a portfolio of self-service REST
+    data APIs alongside a gateway marketplace of third-party APIs. The house products
+    cover IP geolocation (IPstack, ipapi), foreign exchange (Fixer
+  image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/apilayer.png
+  member_total: 3
+  member_on_network: 3
+  api_total: 4
+  tags:
+  - API Marketplace
+  - API Catalog
+  - API Discovery
+  - Developer Tools
+  - SaaS APIs
+  - Geolocation
+  subfamilies: []
+  strength: 5
+  rating: 28.1
+  rating_band: thin
+  composite_avg: 32.7
+  composite_band: thin
+  agent_avg: 21.3
+  agent_band: emerging
+  spread: 15.0
+  rating_scored: 3
+  rating_exemplar: 0
+  rating_strong: 2
+  rating_developing: 1
+  rating_agent_native: 0
+  rating_agent_ready: 3
 - slug: workday
   name: Workday
-  description: Collection of Workday REST and SOAP APIs for human capital management,
-    financial management, enterprise planning, analytics, and platform extensibility.
+  description: Workday provides a comprehensive suite of cloud‑based enterprise applications
+    covering human capital management, financial management, planning, analytics,
+    and platform extensibility. Its APIs enable programmatic access to core HR, payroll,
+    procurement, adaptive planning, and custom extensions, supp
   image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/workday.png
   member_total: 9
   member_on_network: 9
@@ -606,19 +644,83 @@ estates:
   - Software-as-a-Service
   subfamilies: []
   strength: 5
-  rating: 26.4
+  rating: 27.2
   rating_band: thin
-  composite_avg: 30.6
+  composite_avg: 31.7
   composite_band: thin
-  agent_avg: 20.0
+  agent_avg: 20.4
   agent_band: emerging
-  spread: 46.1
+  spread: 57.1
   rating_scored: 9
+  rating_exemplar: 0
+  rating_strong: 1
+  rating_developing: 3
+  rating_agent_native: 0
+  rating_agent_ready: 4
+- slug: bloomberg
+  name: Bloomberg
+  description: Bloomberg delivers business and markets news, data, analysis, and video
+    to the world, featuring stories from Businessweek and Bloomberg News. Bloomberg
+    provides a suite of developer APIs including BLPAPI, Server API, and the Hypermedia
+    API for programmatic access to market data, analytics, and enter
+  image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/bloomberg.png
+  member_total: 33
+  member_on_network: 33
+  api_total: 89
+  tags:
+  - Analytics
+  - Business Intelligence
+  - Data License
+  - Enterprise
+  - Execution Management
+  - Financial Services
+  subfamilies: []
+  strength: 5
+  rating: 23.7
+  rating_band: emerging
+  composite_avg: 27.9
+  composite_band: thin
+  agent_avg: 17.4
+  agent_band: emerging
+  spread: 45.2
+  rating_scored: 33
   rating_exemplar: 0
   rating_strong: 0
   rating_developing: 5
   rating_agent_native: 0
-  rating_agent_ready: 4
+  rating_agent_ready: 5
+- slug: adobe
+  name: Adobe
+  description: Adobe provides APIs and developer resources for its creative, document,
+    and experience cloud platforms. Developers can integrate with PDF services, Creative
+    Cloud, generative AI (Firefly), analytics, e-commerce, e-signatures, and many
+    other Adobe products and services.
+  image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/adobe.png
+  member_total: 7
+  member_on_network: 7
+  api_total: 4
+  tags:
+  - E-Signature
+  - Adobe
+  - Fortune 1000
+  - Analytics
+  - Creative Cloud
+  - Digital Asset Management
+  subfamilies: []
+  strength: 5
+  rating: 23.7
+  rating_band: emerging
+  composite_avg: 27.6
+  composite_band: thin
+  agent_avg: 17.8
+  agent_band: emerging
+  spread: 63.4
+  rating_scored: 5
+  rating_exemplar: 1
+  rating_strong: 1
+  rating_developing: 0
+  rating_agent_native: 0
+  rating_agent_ready: 2
 - slug: autodesk
   name: Autodesk
   description: Autodesk is a global leader in design, engineering, and entertainment
@@ -639,13 +741,13 @@ estates:
   subfamilies:
   - Autodesk Construction Cloud
   strength: 5
-  rating: 21.4
+  rating: 21.6
   rating_band: emerging
-  composite_avg: 26.6
+  composite_avg: 26.8
   composite_band: thin
-  agent_avg: 13.7
+  agent_avg: 13.9
   agent_band: emerging
-  spread: 69.0
+  spread: 72.1
   rating_scored: 12
   rating_exemplar: 1
   rating_strong: 0
@@ -671,11 +773,11 @@ estates:
   - Analytics
   subfamilies: []
   strength: 5
-  rating: 20.4
+  rating: 20.7
   rating_band: emerging
-  composite_avg: 24.2
+  composite_avg: 24.0
   composite_band: emerging
-  agent_avg: 14.8
+  agent_avg: 15.7
   agent_band: emerging
   spread: 67.7
   rating_scored: 6
@@ -691,9 +793,9 @@ estates:
     HPE GreenLake serving as the unified edge-to-cloud platform delivering infrastructure
     as a service. The HPE GreenLake developer platform exposes OpenA
   image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/hpe.png
-  member_total: 17
-  member_on_network: 17
-  api_total: 13
+  member_total: 19
+  member_on_network: 19
+  api_total: 14
   tags:
   - Cloud
   - Edge to Cloud
@@ -704,88 +806,82 @@ estates:
   subfamilies:
   - Juniper Networks
   strength: 5
-  rating: 16.8
+  rating: 15.8
   rating_band: emerging
-  composite_avg: 20.0
+  composite_avg: 18.5
   composite_band: emerging
-  agent_avg: 11.9
+  agent_avg: 11.7
   agent_band: emerging
-  spread: 61.2
-  rating_scored: 16
+  spread: 60.6
+  rating_scored: 18
   rating_exemplar: 0
   rating_strong: 2
   rating_developing: 1
   rating_agent_native: 0
   rating_agent_ready: 3
-- slug: broadcom
-  name: Broadcom
-  description: Broadcom is a global technology company that specializes in the design
-    and manufacturing of semiconductors and other hardware components for a wide range
-    of industries. They provide a diverse portfolio of products for the enterprise,
-    data center, networking, telecommunications, and consumer electron
-  image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/broadcom.png
-  member_total: 32
-  member_on_network: 32
-  api_total: 26
+- slug: etherscan
+  name: Etherscan
+  description: Etherscan is the leading blockchain explorer, search, API, and analytics
+    platform for Ethereum and other EVM-compatible chains. It allows users to easily
+    access and explore blockchain data, including transaction histories, smart contracts,
+    token balances, and network activity. Etherscan's unified V2
+  image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/etherscan.png
+  member_total: 6
+  member_on_network: 6
+  api_total: 6
   tags:
-  - Cloud Infrastructure
-  - Gateways
-  - Management
-  - Networks
-  - Observability
-  - Virtualization
-  subfamilies:
-  - VMware
-  - Symantec
-  - Avago Technologies
-  - CA Technologies (Broadcom)
-  - AppNeta
-  strength: 5
-  rating: 11.5
-  rating_band: emerging
-  composite_avg: 14.5
-  composite_band: emerging
-  agent_avg: 7.1
-  agent_band: minimal
-  spread: 59.7
-  rating_scored: 29
-  rating_exemplar: 0
-  rating_strong: 1
-  rating_developing: 3
-  rating_agent_native: 0
-  rating_agent_ready: 1
-- slug: apilayer
-  name: APILayer
-  description: APILayer is an API marketplace and hub, an Idera, Inc. brand headquartered
-    in Vienna, Austria, that publishes and operates a portfolio of self-service REST
-    data APIs alongside a gateway marketplace of third-party APIs. The house products
-    cover IP geolocation (IPstack, ipapi), foreign exchange (Fixer
-  image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/apilayer.png
-  member_total: 3
-  member_on_network: 3
-  api_total: 4
-  tags:
-  - API Marketplace
-  - API Catalog
-  - API Discovery
-  - Developer Tools
-  - SaaS APIs
-  - Geolocation
+  - Blockchain
+  - Cryptocurrency
+  - Ethereum
+  - EVM
+  - Web3
   subfamilies: []
   strength: 4
-  rating: 27.6
+  rating: 29.2
   rating_band: thin
-  composite_avg: 32.9
+  composite_avg: 33.2
   composite_band: thin
-  agent_avg: 19.7
+  agent_avg: 23.3
   agent_band: emerging
   spread: 12.8
-  rating_scored: 3
+  rating_scored: 6
   rating_exemplar: 0
-  rating_strong: 1
-  rating_developing: 2
+  rating_strong: 0
+  rating_developing: 4
   rating_agent_native: 0
-  rating_agent_ready: 3
+  rating_agent_ready: 4
+- slug: kong
+  name: Kong
+  description: Kong is the AI Connectivity Company. Its platform spans Kong Gateway
+    (the open-source API gateway built on NGINX and Lua), Kong Konnect (the SaaS control
+    plane), Kong AI Gateway (LLM, MCP, and agent-to-agent traffic governance with
+    semantic caching, token budgeting, and prompt firewalls), Kong Agent
+  image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/kong.png
+  member_total: 4
+  member_on_network: 4
+  api_total: 24
+  tags:
+  - Kong
+  - API Gateway
+  - AI Gateway
+  - AI Connectivity
+  - Agent Gateway
+  - Event Gateway
+  subfamilies: []
+  strength: 4
+  rating: 28.2
+  rating_band: thin
+  composite_avg: 33.4
+  composite_band: thin
+  agent_avg: 20.4
+  agent_band: emerging
+  spread: 29.0
+  rating_scored: 4
+  rating_exemplar: 0
+  rating_strong: 2
+  rating_developing: 0
+  rating_agent_native: 1
+  rating_agent_ready: 1
 - slug: stripe
   name: Stripe
   description: Online payment processing for internet businesses. Stripe is a suite
@@ -803,13 +899,13 @@ estates:
   - Stripe
   subfamilies: []
   strength: 4
-  rating: 26.3
+  rating: 26.4
   rating_band: thin
-  composite_avg: 30.6
+  composite_avg: 30.4
   composite_band: thin
-  agent_avg: 19.8
+  agent_avg: 20.3
   agent_band: emerging
-  spread: 56.4
+  spread: 58.6
   rating_scored: 5
   rating_exemplar: 0
   rating_strong: 1
@@ -835,80 +931,81 @@ estates:
   - Messaging
   subfamilies: []
   strength: 4
-  rating: 25.1
+  rating: 25.2
   rating_band: thin
-  composite_avg: 30.7
+  composite_avg: 30.5
   composite_band: thin
-  agent_avg: 16.8
+  agent_avg: 17.2
   agent_band: emerging
-  spread: 75.6
+  spread: 75.5
   rating_scored: 3
   rating_exemplar: 1
   rating_strong: 0
   rating_developing: 1
   rating_agent_native: 0
   rating_agent_ready: 1
-- slug: adobe
-  name: Adobe
-  description: Adobe provides APIs and developer resources for its creative, document,
-    and experience cloud platforms. Developers can integrate with PDF services, Creative
-    Cloud, generative AI (Firefly), analytics, e-commerce, e-signatures, and many
-    other Adobe products and services.
-  image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/adobe.png
+- slug: freshworks
+  name: Freshworks
+  description: Freshworks is a software company that develops cloud-based business
+    software including customer support, IT service management, sales force automation,
+    marketing automation, and HR applications.
+  image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/freshworks.png
   member_total: 7
   member_on_network: 7
-  api_total: 4
+  api_total: 7
   tags:
-  - E-Signature
-  - Adobe
-  - Fortune 1000
   - Analytics
-  - Creative Cloud
-  - Digital Asset Management
-  subfamilies: []
+  - Campaigns
+  - Email Marketing
+  - Marketing
+  - Marketing Automation
+  - Freshworks
+  subfamilies:
+  - FireHydrant
   strength: 4
-  rating: 23.5
+  rating: 24.3
   rating_band: emerging
-  composite_avg: 27.4
+  composite_avg: 27.6
   composite_band: thin
-  agent_avg: 17.7
+  agent_avg: 19.3
   agent_band: emerging
-  spread: 61.6
-  rating_scored: 5
-  rating_exemplar: 0
-  rating_strong: 2
-  rating_developing: 0
+  spread: 69.1
+  rating_scored: 7
+  rating_exemplar: 1
+  rating_strong: 0
+  rating_developing: 1
   rating_agent_native: 0
   rating_agent_ready: 2
-- slug: fis
-  name: FIS Global
-  description: FIS (Fidelity National Information Services) is a global leader in
-    financial technology providing APIs for core banking, payments, wealth management,
-    and capital markets through the CodeConnect API marketplace. APIs connect financial
-    institutions, fintechs, and enterprises to FIS banking and payment
-  image: https://codeconnect.fisglobal.com/assets/FIS_codeConnect_logo_white.svg
-  member_total: 4
-  member_on_network: 4
-  api_total: 21
+- slug: progress-software
+  name: Progress Software
+  description: 'Progress Software Corporation (NASDAQ: PRGS) is a Burlington, Massachusetts
+    enterprise software company that builds and acquires infrastructure and digital-experience
+    products. Its portfolio spans application development and data (OpenEdge, MarkLogic,
+    Semaphore, DataDirect, Corticon, Nuclia agentic '
+  image: https://www.progress.com/images/default-source/default-album/progress-album/images-album/social-image.png
+  member_total: 3
+  member_on_network: 3
+  api_total: 27
   tags:
-  - Banking
-  - Core Banking
-  - Financial Services
-  - Payments
-  - Fintech
+  - Company
+  - Enterprise Software
+  - Managed File Transfer
+  - Infrastructure Automation
+  - Network Monitoring
+  - Content Management
   subfamilies: []
   strength: 4
-  rating: 22.4
+  rating: 23.8
   rating_band: emerging
-  composite_avg: 27.0
+  composite_avg: 28.4
   composite_band: thin
-  agent_avg: 15.5
+  agent_avg: 17.0
   agent_band: emerging
-  spread: 54.6
-  rating_scored: 4
-  rating_exemplar: 0
-  rating_strong: 2
-  rating_developing: 0
+  spread: 64.1
+  rating_scored: 3
+  rating_exemplar: 1
+  rating_strong: 0
+  rating_developing: 1
   rating_agent_native: 0
   rating_agent_ready: 2
 - slug: dropbox
@@ -928,83 +1025,48 @@ estates:
   - File Sharing
   subfamilies: []
   strength: 4
-  rating: 18.6
+  rating: 18.5
   rating_band: emerging
-  composite_avg: 21.3
+  composite_avg: 20.9
   composite_band: emerging
-  agent_avg: 14.6
+  agent_avg: 14.8
   agent_band: emerging
-  spread: 71.1
+  spread: 70.7
   rating_scored: 6
   rating_exemplar: 1
   rating_strong: 0
   rating_developing: 1
   rating_agent_native: 0
   rating_agent_ready: 2
-- slug: bloomberg
-  name: Bloomberg
-  description: Bloomberg delivers business and markets news, data, analysis, and video
-    to the world, featuring stories from Businessweek and Bloomberg News. Bloomberg
-    provides a suite of developer APIs including BLPAPI, Server API, and the Hypermedia
-    API for programmatic access to market data, analytics, and enter
-  image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/bloomberg.png
-  member_total: 34
-  member_on_network: 34
-  api_total: 98
+- slug: apple
+  name: Apple
+  description: Collection of Apple's public APIs and developer resources.
+  image: https://www.apple.com/ac/structured-data/images/knowledge_graph_logo.png
+  member_total: 13
+  member_on_network: 13
+  api_total: 3
   tags:
-  - Analytics
-  - Business Intelligence
-  - Data License
-  - Enterprise
-  - Execution Management
-  - Financial Services
+  - Apple
+  - Developers
+  - iOS
+  - macOS
+  - Mobile
+  - Technology
   subfamilies: []
   strength: 4
-  rating: 16.5
+  rating: 11.3
   rating_band: emerging
-  composite_avg: 23.1
+  composite_avg: 14.1
   composite_band: emerging
-  agent_avg: 6.7
+  agent_avg: 7.1
   agent_band: minimal
-  spread: 40.1
-  rating_scored: 34
-  rating_exemplar: 0
-  rating_strong: 0
-  rating_developing: 4
-  rating_agent_native: 0
-  rating_agent_ready: 2
-- slug: freshworks
-  name: Freshworks
-  description: Freshworks is a software company that develops cloud-based business
-    software including customer support, IT service management, sales force automation,
-    marketing automation, and HR applications.
-  image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/freshworks.png
-  member_total: 7
-  member_on_network: 7
-  api_total: 7
-  tags:
-  - Analytics
-  - Campaigns
-  - Email Marketing
-  - Marketing
-  - Marketing Automation
-  - Freshworks
-  subfamilies:
-  - FireHydrant
-  strength: 3
-  rating: 24.1
-  rating_band: emerging
-  composite_avg: 27.4
-  composite_band: thin
-  agent_avg: 19.2
-  agent_band: emerging
-  spread: 71.5
-  rating_scored: 7
+  spread: 69.7
+  rating_scored: 12
   rating_exemplar: 1
   rating_strong: 0
-  rating_developing: 0
+  rating_developing: 1
   rating_agent_native: 0
-  rating_agent_ready: 2
+  rating_agent_ready: 0
 - slug: visma
   name: Visma
   description: Visma is a Nordic business-software group headquartered in Oslo, Norway,
@@ -1024,13 +1086,13 @@ estates:
   - Human Resources
   subfamilies: []
   strength: 3
-  rating: 23.4
+  rating: 24.4
   rating_band: emerging
-  composite_avg: 27.4
+  composite_avg: 27.3
   composite_band: thin
-  agent_avg: 17.5
+  agent_avg: 20.0
   agent_band: emerging
-  spread: 55.7
+  spread: 56.7
   rating_scored: 3
   rating_exemplar: 0
   rating_strong: 1
@@ -1058,11 +1120,43 @@ estates:
   strength: 3
   rating: 22.1
   rating_band: emerging
-  composite_avg: 27.4
+  composite_avg: 27.1
   composite_band: thin
-  agent_avg: 14.2
+  agent_avg: 14.6
   agent_band: emerging
-  spread: 47.4
+  spread: 48.2
+  rating_scored: 3
+  rating_exemplar: 1
+  rating_strong: 0
+  rating_developing: 0
+  rating_agent_native: 0
+  rating_agent_ready: 1
+- slug: instructure
+  name: Instructure
+  description: 'Instructure is an EdTech company best known for Canvas LMS, a widely
+    adopted learning management system used by thousands of educational institutions
+    and organizations worldwide. The platform provides a comprehensive REST API and
+    GraphQL API enabling developers to programmatically access and manage '
+  image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/instructure.png
+  member_total: 3
+  member_on_network: 3
+  api_total: 146
+  tags:
+  - Enrollment
+  - Instructure
+  - EdTech
+  - Education
+  - LMS
+  - Canvas
+  subfamilies: []
+  strength: 3
+  rating: 21.5
+  rating_band: emerging
+  composite_avg: 26.9
+  composite_band: thin
+  agent_avg: 13.4
+  agent_band: emerging
+  spread: 64.6
   rating_scored: 3
   rating_exemplar: 1
   rating_strong: 0
@@ -1088,83 +1182,19 @@ estates:
   - Apache Flink
   subfamilies: []
   strength: 3
-  rating: 21.3
+  rating: 21.4
   rating_band: emerging
-  composite_avg: 25.1
-  composite_band: thin
-  agent_avg: 15.6
+  composite_avg: 24.7
+  composite_band: emerging
+  agent_avg: 16.5
   agent_band: emerging
-  spread: 82.1
+  spread: 79.7
   rating_scored: 4
   rating_exemplar: 1
   rating_strong: 0
   rating_developing: 0
   rating_agent_native: 0
   rating_agent_ready: 1
-- slug: instructure
-  name: Instructure
-  description: 'Instructure is an EdTech company best known for Canvas LMS, a widely
-    adopted learning management system used by thousands of educational institutions
-    and organizations worldwide. The platform provides a comprehensive REST API and
-    GraphQL API enabling developers to programmatically access and manage '
-  image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/instructure.png
-  member_total: 3
-  member_on_network: 3
-  api_total: 146
-  tags:
-  - Enrollment
-  - Instructure
-  - EdTech
-  - Education
-  - LMS
-  - Canvas
-  subfamilies: []
-  strength: 3
-  rating: 21.3
-  rating_band: emerging
-  composite_avg: 27.2
-  composite_band: thin
-  agent_avg: 12.5
-  agent_band: emerging
-  spread: 64.6
-  rating_scored: 3
-  rating_exemplar: 1
-  rating_strong: 0
-  rating_developing: 0
-  rating_agent_native: 0
-  rating_agent_ready: 1
-- slug: bill
-  name: BILL
-  description: BILL (formerly Bill.com) is a cloud-based financial operations platform
-    for small and midsize businesses that automates accounts payable, accounts receivable,
-    and spend & expense management. The BILL API Platform exposes these workflows
-    through the BILL v3 REST API and embeddable BILL Elements UI co
-  image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/bill.png
-  member_total: 3
-  member_on_network: 3
-  api_total: 2
-  tags:
-  - Accounts Payable
-  - Accounts Receivable
-  - Spend Management
-  - Expense Management
-  - Payments
-  - Bill Pay
-  subfamilies: []
-  strength: 3
-  rating: 21.1
-  rating_band: emerging
-  composite_avg: 24.9
-  composite_band: emerging
-  agent_avg: 15.4
-  agent_band: emerging
-  spread: 64.8
-  rating_scored: 3
-  rating_exemplar: 1
-  rating_strong: 0
-  rating_developing: 0
-  rating_agent_native: 1
-  rating_agent_ready: 0
 - slug: dell-technologies
   name: Dell Technologies
   description: Dell Technologies is a global Fortune 500 technology company that designs,
@@ -1185,13 +1215,13 @@ estates:
   subfamilies:
   - EMC
   strength: 3
-  rating: 19.3
+  rating: 19.4
   rating_band: emerging
-  composite_avg: 23.7
+  composite_avg: 23.3
   composite_band: emerging
-  agent_avg: 12.7
+  agent_avg: 13.5
   agent_band: emerging
-  spread: 65.5
+  spread: 62.7
   rating_scored: 6
   rating_exemplar: 0
   rating_strong: 1
@@ -1205,9 +1235,9 @@ estates:
     MFA, Universal Directory, Lifecycle Management, Identity Governance, Privileged
     Access, Device Access, Identity Threat Protection, Identity Securi
   image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/okta.png
-  member_total: 3
-  member_on_network: 3
-  api_total: 6
+  member_total: 4
+  member_on_network: 4
+  api_total: 7
   tags:
   - SSO
   - Okta
@@ -1217,111 +1247,82 @@ estates:
   - Authentication
   subfamilies: []
   strength: 3
-  rating: 19.0
+  rating: 18.2
   rating_band: emerging
-  composite_avg: 22.8
+  composite_avg: 21.6
   composite_band: emerging
-  agent_avg: 13.2
+  agent_avg: 13.1
   agent_band: emerging
-  spread: 71.8
-  rating_scored: 3
+  spread: 85.0
+  rating_scored: 4
   rating_exemplar: 1
   rating_strong: 0
   rating_developing: 0
   rating_agent_native: 0
   rating_agent_ready: 1
-- slug: apple
-  name: Apple
-  description: Collection of Apple's public APIs and developer resources.
-  image: https://www.apple.com/ac/structured-data/images/knowledge_graph_logo.png
-  member_total: 13
-  member_on_network: 13
-  api_total: 3
+- slug: hg-insights
+  name: HG Insights
+  description: HG Insights provides contextual intelligence and data-driven insights
+    for B2B technology markets. Their platform aggregates extensive technographic,
+    firmographic, and intent data to help go‑to‑market teams identify, prioritize,
+    and engage target accounts. HG Insights offers products such as CI Platf
+  image: https://hginsights.com/wp-content/uploads/2026/10/Screenshot-2026-10-06-at-6.41.47-AM.png
+  member_total: 3
+  member_on_network: 3
+  api_total: 4
   tags:
-  - Apple
-  - Developers
-  - iOS
-  - macOS
-  - Mobile
-  - Technology
-  subfamilies: []
-  strength: 3
-  rating: 10.8
-  rating_band: emerging
-  composite_avg: 13.7
-  composite_band: emerging
-  agent_avg: 6.5
-  agent_band: minimal
-  spread: 67.9
-  rating_scored: 12
-  rating_exemplar: 1
-  rating_strong: 0
-  rating_developing: 0
-  rating_agent_native: 0
-  rating_agent_ready: 0
-- slug: etherscan
-  name: Etherscan
-  description: Etherscan is the leading blockchain explorer, search, API, and analytics
-    platform for Ethereum and other EVM-compatible chains. It allows users to easily
-    access and explore blockchain data, including transaction histories, smart contracts,
-    token balances, and network activity. Etherscan's unified V2
-  image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/etherscan.png
-  member_total: 6
-  member_on_network: 6
-  api_total: 6
-  tags:
-  - Blockchain
-  - Cryptocurrency
-  - Ethereum
-  - EVM
-  - Web3
+  - Company
+  - B2B
+  - Data
+  - Intelligence
+  - Marketing
   subfamilies: []
   strength: 2
-  rating: 26.1
+  rating: 25.6
   rating_band: thin
-  composite_avg: 29.7
+  composite_avg: 30.7
   composite_band: thin
-  agent_avg: 20.7
+  agent_avg: 17.9
   agent_band: emerging
-  spread: 15.9
-  rating_scored: 6
+  spread: 22.0
+  rating_scored: 3
   rating_exemplar: 0
   rating_strong: 0
   rating_developing: 2
   rating_agent_native: 0
-  rating_agent_ready: 1
-- slug: kong
-  name: Kong
-  description: Kong is the AI Connectivity Company. Its platform spans Kong Gateway
-    (the open-source API gateway built on NGINX and Lua), Kong Konnect (the SaaS control
-    plane), Kong AI Gateway (LLM, MCP, and agent-to-agent traffic governance with
-    semantic caching, token budgeting, and prompt firewalls), Kong Agent
-  image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/kong.png
-  member_total: 3
-  member_on_network: 3
-  api_total: 23
+  rating_agent_ready: 2
+- slug: uber
+  name: Uber
+  description: Uber is a global technology platform offering transportation, food
+    delivery, and logistics services. Its developer platform provides APIs for integrating
+    ride requests, food ordering, on-demand delivery, voucher programs, and business
+    travel management into third-party applications. APIs use OAuth 2
+  image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/uber.png
+  member_total: 4
+  member_on_network: 4
+  api_total: 4
   tags:
-  - Kong
-  - API Gateway
-  - AI Gateway
-  - AI Connectivity
-  - Agent Gateway
-  - Event Gateway
+  - Ride Hailing
+  - Taxis
+  - Transportation
+  - Food Delivery
+  - Delivery
+  - Logistics
   subfamilies: []
   strength: 2
-  rating: 23.6
-  rating_band: emerging
-  composite_avg: 29.6
+  rating: 25.0
+  rating_band: thin
+  composite_avg: 27.0
   composite_band: thin
-  agent_avg: 14.5
+  agent_avg: 21.9
   agent_band: emerging
-  spread: 25.5
-  rating_scored: 3
+  spread: 48.4
+  rating_scored: 4
   rating_exemplar: 0
   rating_strong: 1
   rating_developing: 0
   rating_agent_native: 0
-  rating_agent_ready: 0
+  rating_agent_ready: 3
 - slug: ptc
   name: PTC
   description: PTC is a global leader in product lifecycle management and industrial
@@ -1341,19 +1342,52 @@ estates:
   - CAD
   subfamilies: []
   strength: 2
-  rating: 23.6
+  rating: 23.1
   rating_band: emerging
-  composite_avg: 27.8
+  composite_avg: 27.5
   composite_band: thin
-  agent_avg: 17.4
+  agent_avg: 16.5
   agent_band: emerging
-  spread: 47.3
+  spread: 47.2
   rating_scored: 3
   rating_exemplar: 0
   rating_strong: 1
   rating_developing: 0
   rating_agent_native: 0
   rating_agent_ready: 2
+- slug: bird
+  name: Bird
+  description: Bird (formerly MessageBird) is an omnichannel customer communications
+    platform offering REST APIs for email, SMS, WhatsApp, RCS, push notifications,
+    voice, and data management. Trusted by more than 450,000 developers, Bird provides
+    enterprise-grade connectivity through a global carrier network along
+  image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/bird.png
+  member_total: 3
+  member_on_network: 3
+  api_total: 3
+  tags:
+  - Communications
+  - SMS
+  - Email
+  - WhatsApp
+  - Voice
+  - Messaging
+  subfamilies:
+  - Pusher
+  strength: 2
+  rating: 22.6
+  rating_band: emerging
+  composite_avg: 27.4
+  composite_band: thin
+  agent_avg: 15.5
+  agent_band: emerging
+  spread: 41.9
+  rating_scored: 3
+  rating_exemplar: 0
+  rating_strong: 0
+  rating_developing: 2
+  rating_agent_native: 0
+  rating_agent_ready: 1
 - slug: checkpoint
   name: Check Point
   description: Check Point Software Technologies is a global cybersecurity vendor
@@ -1361,8 +1395,8 @@ estates:
     CloudGuard, and Harmony product families. Check Point exposes a wide range of
     REST APIs for security automation, including the Smart-1 Management API
   image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/checkpoint.png
-  member_total: 4
-  member_on_network: 4
+  member_total: 5
+  member_on_network: 5
   api_total: 25
   tags:
   - Cloud Security
@@ -1373,77 +1407,44 @@ estates:
   - Mobile Security
   subfamilies: []
   strength: 2
-  rating: 22.2
+  rating: 22.4
   rating_band: emerging
-  composite_avg: 25.8
+  composite_avg: 25.5
   composite_band: thin
-  agent_avg: 16.9
+  agent_avg: 17.8
   agent_band: emerging
-  spread: 44.2
-  rating_scored: 4
+  spread: 44.5
+  rating_scored: 5
   rating_exemplar: 0
   rating_strong: 0
   rating_developing: 2
   rating_agent_native: 0
-  rating_agent_ready: 2
-- slug: progress-software
-  name: Progress Software
-  description: 'Progress Software Corporation (NASDAQ: PRGS) is a Burlington, Massachusetts
-    enterprise software company that builds and acquires infrastructure and digital-experience
-    products. Its portfolio spans application development and data (OpenEdge, MarkLogic,
-    Semaphore, DataDirect, Corticon, Nuclia agentic '
-  image: https://www.progress.com/images/default-source/default-album/progress-album/images-album/social-image.png
-  member_total: 3
-  member_on_network: 3
-  api_total: 25
-  tags:
-  - Company
-  - Enterprise Software
-  - Managed File Transfer
-  - Infrastructure Automation
-  - Network Monitoring
-  - Content Management
-  subfamilies: []
-  strength: 2
-  rating: 22.2
-  rating_band: emerging
-  composite_avg: 27.6
-  composite_band: thin
-  agent_avg: 14.2
-  agent_band: emerging
-  spread: 58.1
-  rating_scored: 3
-  rating_exemplar: 0
-  rating_strong: 1
-  rating_developing: 0
-  rating_agent_native: 0
-  rating_agent_ready: 0
-- slug: siemens
-  name: Siemens
-  description: Siemens is a global powerhouse in the fields of electrification, automation
-    and digitalization. The company offers a broad portfolio of products, solutions
-    and services that enable customers to increase their efficiency and sustainability.
-    Siemens operates in a variety of sectors including energy, h
-  image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/siemens.png
+  rating_agent_ready: 1
+- slug: fis
+  name: FIS Global
+  description: FIS (Fidelity National Information Services) is a global leader in
+    financial technology providing APIs for core banking, payments, wealth management,
+    and capital markets through the CodeConnect API marketplace. APIs connect financial
+    institutions, fintechs, and enterprises to FIS banking and payment
+  image: https://codeconnect.fisglobal.com/assets/FIS_codeConnect_logo_white.svg
   member_total: 4
   member_on_network: 4
-  api_total: 5
+  api_total: 21
   tags:
-  - Automation
-  - Electrification
-  - Industry
-  - Manufacturing
-  - Building Automation
-  - Industrial IoT
+  - Banking
+  - Core Banking
+  - Financial Services
+  - Payments
+  - Fintech
   subfamilies: []
   strength: 2
   rating: 21.5
   rating_band: emerging
-  composite_avg: 24.8
-  composite_band: emerging
-  agent_avg: 16.5
+  composite_avg: 25.3
+  composite_band: thin
+  agent_avg: 15.8
   agent_band: emerging
-  spread: 37.9
+  spread: 47.2
   rating_scored: 4
   rating_exemplar: 0
   rating_strong: 0
@@ -1469,46 +1470,14 @@ estates:
   - Endpoint Security
   subfamilies: []
   strength: 2
-  rating: 21.4
+  rating: 21.5
   rating_band: emerging
-  composite_avg: 26.4
+  composite_avg: 25.9
   composite_band: thin
-  agent_avg: 13.8
+  agent_avg: 14.8
   agent_band: emerging
-  spread: 50.2
+  spread: 52.4
   rating_scored: 4
-  rating_exemplar: 0
-  rating_strong: 1
-  rating_developing: 0
-  rating_agent_native: 0
-  rating_agent_ready: 1
-- slug: tiktok
-  name: TikTok
-  description: TikTok is a short-form social video platform offering developers REST
-    APIs for advertising, e-commerce, content discovery, and platform integrations.
-    Key products include the TikTok API for Business (advertising and campaign management),
-    TikTok Shop API (seller product and order management), and the
-  image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/tiktok.png
-  member_total: 3
-  member_on_network: 3
-  api_total: 2
-  tags:
-  - TikTok
-  - Advertising
-  - Commerce
-  - Content
-  - E-Commerce
-  - Social Media
-  subfamilies: []
-  strength: 2
-  rating: 20.7
-  rating_band: emerging
-  composite_avg: 24.3
-  composite_band: emerging
-  agent_avg: 15.3
-  agent_band: emerging
-  spread: 46.6
-  rating_scored: 3
   rating_exemplar: 0
   rating_strong: 1
   rating_developing: 0
@@ -1523,7 +1492,7 @@ estates:
   image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/visa.png
   member_total: 4
   member_on_network: 4
-  api_total: 3
+  api_total: 4
   tags:
   - Visa
   - Account
@@ -1533,14 +1502,111 @@ estates:
   - Digital Wallet
   subfamilies: []
   strength: 2
-  rating: 19.7
+  rating: 20.9
   rating_band: emerging
-  composite_avg: 23.3
+  composite_avg: 23.6
   composite_band: emerging
-  agent_avg: 14.3
+  agent_avg: 16.8
   agent_band: emerging
-  spread: 61.3
+  spread: 61.6
   rating_scored: 4
+  rating_exemplar: 0
+  rating_strong: 1
+  rating_developing: 0
+  rating_agent_native: 0
+  rating_agent_ready: 2
+- slug: lexisnexis
+  name: LexisNexis
+  description: LexisNexis is a global provider of legal, regulatory, and business
+    information and analytics. Through the LexisNexis Developer Portal and LexisNexis
+    Risk Solutions, partners can integrate access to legal research, fraud detection,
+    identity verification, and risk assessment capabilities into their ap
+  image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/lexisnexis.png
+  member_total: 6
+  member_on_network: 6
+  api_total: 25
+  tags:
+  - Legal
+  - Risk Management
+  - Identity Verification
+  - Fraud Prevention
+  - Compliance
+  - Analytics
+  subfamilies:
+  - LexisNexis Risk Solutions
+  strength: 2
+  rating: 20.2
+  rating_band: emerging
+  composite_avg: 23.6
+  composite_band: emerging
+  agent_avg: 15.0
+  agent_band: emerging
+  spread: 48.6
+  rating_scored: 6
+  rating_exemplar: 0
+  rating_strong: 0
+  rating_developing: 2
+  rating_agent_native: 0
+  rating_agent_ready: 2
+- slug: intuit
+  name: Intuit
+  description: Intuit Inc. is the global financial technology platform behind TurboTax,
+    Credit Karma, QuickBooks and Mailchimp. Through the Intuit Developer portal it
+    publishes APIs for QuickBooks Online accounting (customers, invoices, items, payments,
+    sales tax, custom fields, projects), QuickBooks Payments, Pay
+  image: https://www.intuit.com/oidam/intuit/ic/en_us/images/h-z/intuit-twitter-card-logo-icom-20220825-800x418.jpg
+  member_total: 4
+  member_on_network: 4
+  api_total: 3
+  tags:
+  - Accounting
+  - Custom Fields
+  - Finance
+  - Financial Services
+  - Invoicing
+  - Payments
+  subfamilies: []
+  strength: 2
+  rating: 19.8
+  rating_band: emerging
+  composite_avg: 23.6
+  composite_band: emerging
+  agent_avg: 14.0
+  agent_band: emerging
+  spread: 57.5
+  rating_scored: 4
+  rating_exemplar: 0
+  rating_strong: 1
+  rating_developing: 0
+  rating_agent_native: 0
+  rating_agent_ready: 1
+- slug: tiktok
+  name: TikTok
+  description: TikTok is the world’s leading destination for short-form mobile videos,
+    empowering creators and audiences to share moments that matter. The platform offers
+    developers a suite of REST APIs covering advertising, e-commerce, content discovery,
+    and data portability. Key products include the TikTok API f
+  image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/tiktok.png
+  member_total: 3
+  member_on_network: 3
+  api_total: 2
+  tags:
+  - TikTok
+  - Advertising
+  - Commerce
+  - Content
+  - E-Commerce
+  - Social Media
+  subfamilies: []
+  strength: 2
+  rating: 19.8
+  rating_band: emerging
+  composite_avg: 22.7
+  composite_band: emerging
+  agent_avg: 15.4
+  agent_band: emerging
+  spread: 53.4
+  rating_scored: 3
   rating_exemplar: 0
   rating_strong: 1
   rating_developing: 0
@@ -1555,7 +1621,7 @@ estates:
   image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/costar.png
   member_total: 4
   member_on_network: 4
-  api_total: 4
+  api_total: 5
   tags:
   - Commercial Real Estate
   - Residential Real Estate
@@ -1565,46 +1631,14 @@ estates:
   - Listings
   subfamilies: []
   strength: 2
-  rating: 19.4
+  rating: 19.6
   rating_band: emerging
-  composite_avg: 24.3
+  composite_avg: 24.2
   composite_band: emerging
-  agent_avg: 12.1
+  agent_avg: 12.6
   agent_band: emerging
-  spread: 46.6
+  spread: 46.2
   rating_scored: 4
-  rating_exemplar: 0
-  rating_strong: 1
-  rating_developing: 0
-  rating_agent_native: 0
-  rating_agent_ready: 1
-- slug: intuit
-  name: Intuit
-  description: Intuit Inc. is the global financial technology platform behind TurboTax,
-    Credit Karma, QuickBooks and Mailchimp. Through the Intuit Developer portal it
-    publishes APIs for QuickBooks Online accounting (customers, invoices, items, payments,
-    sales tax, custom fields, projects), QuickBooks Payments, Pay
-  image: https://www.intuit.com/oidam/intuit/ic/en_us/images/h-z/intuit-twitter-card-logo-icom-20220825-800x418.jpg
-  member_total: 3
-  member_on_network: 3
-  api_total: 2
-  tags:
-  - Accounting
-  - Custom Fields
-  - Finance
-  - Financial Services
-  - Invoicing
-  - Payments
-  subfamilies: []
-  strength: 2
-  rating: 19.4
-  rating_band: emerging
-  composite_avg: 23.4
-  composite_band: emerging
-  agent_avg: 13.3
-  agent_band: emerging
-  spread: 57.2
-  rating_scored: 3
   rating_exemplar: 0
   rating_strong: 1
   rating_developing: 0
@@ -1627,51 +1661,19 @@ estates:
   - ITSM
   subfamilies: []
   strength: 2
-  rating: 18.0
+  rating: 18.3
   rating_band: emerging
-  composite_avg: 21.1
+  composite_avg: 21.3
   composite_band: emerging
-  agent_avg: 13.4
+  agent_avg: 13.8
   agent_band: emerging
-  spread: 55.8
+  spread: 55.9
   rating_scored: 7
   rating_exemplar: 0
   rating_strong: 1
   rating_developing: 0
   rating_agent_native: 0
   rating_agent_ready: 2
-- slug: solarwinds
-  name: SolarWinds
-  description: SolarWinds provides a comprehensive suite of APIs enabling programmatic
-    access to its IT infrastructure management, monitoring, and observability solutions.
-    These APIs cover database performance analysis, network performance monitoring,
-    web help desk, IP address management, network configuration man
-  image: https://www.solarwinds.com/sites/all/themes/solarwinds_theme/logo.png
-  member_total: 3
-  member_on_network: 3
-  api_total: 2
-  tags:
-  - Application Monitoring
-  - Database Monitoring
-  - Infrastructure
-  - IP Address Management
-  - IT Management
-  - ITSM
-  subfamilies: []
-  strength: 2
-  rating: 17.8
-  rating_band: emerging
-  composite_avg: 21.2
-  composite_band: emerging
-  agent_avg: 12.6
-  agent_band: emerging
-  spread: 59.4
-  rating_scored: 3
-  rating_exemplar: 0
-  rating_strong: 1
-  rating_developing: 0
-  rating_agent_native: 0
-  rating_agent_ready: 1
 - slug: cox-automotive
   name: Cox Automotive
   description: Cox Automotive is one of the world's largest providers of products
@@ -1693,12 +1695,44 @@ estates:
   strength: 2
   rating: 17.7
   rating_band: emerging
-  composite_avg: 21.5
+  composite_avg: 21.3
   composite_band: emerging
-  agent_avg: 11.9
+  agent_avg: 12.2
   agent_band: emerging
-  spread: 52.5
+  spread: 53.4
   rating_scored: 5
+  rating_exemplar: 0
+  rating_strong: 1
+  rating_developing: 0
+  rating_agent_native: 0
+  rating_agent_ready: 1
+- slug: solarwinds
+  name: SolarWinds
+  description: SolarWinds provides a comprehensive suite of APIs enabling programmatic
+    access to its IT infrastructure management, monitoring, and observability solutions.
+    These APIs cover database performance analysis, network performance monitoring,
+    web help desk, IP address management, network configuration man
+  image: https://www.solarwinds.com/sites/all/themes/solarwinds_theme/logo.png
+  member_total: 3
+  member_on_network: 3
+  api_total: 2
+  tags:
+  - Application Monitoring
+  - Database Monitoring
+  - Infrastructure
+  - IP Address Management
+  - IT Management
+  - ITSM
+  subfamilies: []
+  strength: 2
+  rating: 17.7
+  rating_band: emerging
+  composite_avg: 20.9
+  composite_band: emerging
+  agent_avg: 13.0
+  agent_band: emerging
+  spread: 59.7
+  rating_scored: 3
   rating_exemplar: 0
   rating_strong: 1
   rating_developing: 0
@@ -1725,11 +1759,11 @@ estates:
   strength: 2
   rating: 17.1
   rating_band: emerging
-  composite_avg: 21.3
+  composite_avg: 21.1
   composite_band: emerging
-  agent_avg: 10.7
+  agent_avg: 11.2
   agent_band: emerging
-  spread: 53.8
+  spread: 54.2
   rating_scored: 4
   rating_exemplar: 0
   rating_strong: 1
@@ -1753,13 +1787,13 @@ estates:
   - Big Data
   subfamilies: []
   strength: 2
-  rating: 16.0
+  rating: 16.1
   rating_band: emerging
   composite_avg: 20.4
   composite_band: emerging
-  agent_avg: 9.3
+  agent_avg: 9.7
   agent_band: minimal
-  spread: 65.1
+  spread: 66.3
   rating_scored: 5
   rating_exemplar: 0
   rating_strong: 1
@@ -1784,112 +1818,45 @@ estates:
   - WAF
   subfamilies: []
   strength: 2
-  rating: 14.0
+  rating: 14.5
   rating_band: emerging
-  composite_avg: 16.8
+  composite_avg: 17.1
   composite_band: emerging
-  agent_avg: 9.9
-  agent_band: minimal
-  spread: 40.1
+  agent_avg: 10.5
+  agent_band: emerging
+  spread: 42.5
   rating_scored: 11
   rating_exemplar: 0
   rating_strong: 0
   rating_developing: 2
   rating_agent_native: 0
   rating_agent_ready: 1
-- slug: lexisnexis
-  name: LexisNexis
-  description: LexisNexis is a global provider of legal, regulatory, and business
-    information and analytics. Through the LexisNexis Developer Portal and LexisNexis
-    Risk Solutions, partners can integrate access to legal research, fraud detection,
-    identity verification, and risk assessment capabilities into their ap
-  image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/lexisnexis.png
-  member_total: 5
-  member_on_network: 5
-  api_total: 24
-  tags:
-  - Legal
-  - Risk Management
-  - Identity Verification
-  - Fraud Prevention
-  - Compliance
-  - Analytics
-  subfamilies:
-  - LexisNexis Risk Solutions
-  strength: 1
-  rating: 21.9
-  rating_band: emerging
-  composite_avg: 25.8
-  composite_band: thin
-  agent_avg: 16.0
-  agent_band: emerging
-  spread: 50.5
-  rating_scored: 5
-  rating_exemplar: 0
-  rating_strong: 0
-  rating_developing: 1
-  rating_agent_native: 0
-  rating_agent_ready: 2
-- slug: uber
-  name: Uber
-  description: Uber is a global technology platform offering transportation, food
-    delivery, and logistics services. Its developer platform provides APIs for integrating
-    ride requests, food ordering, on-demand delivery, voucher programs, and business
-    travel management into third-party applications. APIs use OAuth 2
-  image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/uber.png
-  member_total: 4
-  member_on_network: 4
-  api_total: 4
-  tags:
-  - Ride Hailing
-  - Taxis
-  - Transportation
-  - Food Delivery
-  - Delivery
-  - Logistics
-  subfamilies: []
-  strength: 1
-  rating: 21.8
-  rating_band: emerging
-  composite_avg: 24.4
-  composite_band: emerging
-  agent_avg: 17.8
-  agent_band: emerging
-  spread: 37.1
-  rating_scored: 4
-  rating_exemplar: 0
-  rating_strong: 0
-  rating_developing: 1
-  rating_agent_native: 0
-  rating_agent_ready: 2
-- slug: bird
-  name: Bird
-  description: Bird (formerly MessageBird) is an omnichannel customer communications
-    platform offering REST APIs for email, SMS, WhatsApp, RCS, push notifications,
-    voice, and data management. Trusted by more than 450,000 developers, Bird provides
-    enterprise-grade connectivity through a global carrier network along
-  image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/bird.png
+- slug: mongodb
+  name: MongoDB
+  description: MongoDB provides a document‑model database platform that can be deployed
+    on any cloud or on‑premises infrastructure. It offers services such as MongoDB
+    Atlas for multi‑cloud data management, vector search, real‑time operational workloads,
+    and tools like Compass for GUI access. The platform is used b
+  image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/mongodb.png
   member_total: 3
   member_on_network: 3
-  api_total: 3
+  api_total: 2
   tags:
-  - Communications
-  - SMS
-  - Email
-  - WhatsApp
-  - Voice
-  - Messaging
-  subfamilies:
-  - Pusher
+  - Cloud Database
+  - Database
+  - Document Database
+  - NoSQL
+  - MongoDB
+  subfamilies: []
   strength: 1
-  rating: 21.5
+  rating: 21.6
   rating_band: emerging
-  composite_avg: 26.1
-  composite_band: thin
-  agent_avg: 14.5
+  composite_avg: 24.7
+  composite_band: emerging
+  agent_avg: 16.9
   agent_band: emerging
-  spread: 39.0
-  rating_scored: 3
+  spread: 13.2
+  rating_scored: 2
   rating_exemplar: 0
   rating_strong: 0
   rating_developing: 1
@@ -1914,77 +1881,45 @@ estates:
   - Integration
   subfamilies: []
   strength: 1
-  rating: 20.5
+  rating: 21.0
   rating_band: emerging
-  composite_avg: 24.3
+  composite_avg: 24.7
   composite_band: emerging
-  agent_avg: 14.7
+  agent_avg: 15.5
   agent_band: emerging
-  spread: 51.4
+  spread: 50.3
   rating_scored: 3
   rating_exemplar: 0
   rating_strong: 0
   rating_developing: 1
   rating_agent_native: 0
   rating_agent_ready: 1
-- slug: palo-alto-networks
-  name: Palo Alto Networks
-  description: Palo Alto Networks is a global cybersecurity leader providing advanced
-    security platforms and services across network security, cloud security, and security
-    operations. Its developer platform at pan.dev offers REST and XML APIs for PAN-OS
-    firewalls, Strata Cloud Manager, Prisma Cloud (CSPM, CWPP, co
-  image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/palo-alto-networks.png
-  member_total: 12
-  member_on_network: 12
-  api_total: 7
-  tags:
-  - Cloud Security
-  - Cybersecurity
-  - Firewall
-  - Network Security
-  - SASE
-  - SOAR
-  subfamilies: []
-  strength: 1
-  rating: 19.3
-  rating_band: emerging
-  composite_avg: 22.4
-  composite_band: emerging
-  agent_avg: 14.6
-  agent_band: emerging
-  spread: 44.6
-  rating_scored: 9
-  rating_exemplar: 0
-  rating_strong: 0
-  rating_developing: 1
-  rating_agent_native: 0
-  rating_agent_ready: 1
-- slug: argus
-  name: ARGUS
-  description: ARGUS is the industry-standard suite of commercial real estate software
-    solutions by Altus Group. The ARGUS platform includes ARGUS Enterprise (property
-    valuation and cash flow forecasting), ARGUS Developer (development feasibility
-    and project management), ARGUS Intelligence Platform (portfolio anal
-  image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/argus.png
+- slug: noaa-gov
+  name: NOAA — National Oceanic and Atmospheric Administration
+  description: The National Oceanic and Atmospheric Administration (NOAA) is the United
+    States scientific and regulatory agency within the Department of Commerce charged
+    with monitoring oceanic and atmospheric conditions, charting the seas, conducting
+    deep-sea exploration, managing fishing and protection of marine
+  image: https://www.noaa.gov/themes/custom/noaa_components/logo.svg
   member_total: 3
   member_on_network: 3
-  api_total: 3
+  api_total: 10
   tags:
-  - Altus Group
-  - Asset Management
-  - Commercial Real Estate
-  - Fund Management
-  - Portfolio Management
-  - Real Estate Software
+  - Weather
+  - Climate
+  - Ocean
+  - Space Weather
+  - Government
+  - Open Data
   subfamilies: []
   strength: 1
-  rating: 18.9
+  rating: 20.6
   rating_band: emerging
-  composite_avg: 22.8
+  composite_avg: 24.3
   composite_band: emerging
-  agent_avg: 13.1
+  agent_avg: 15.0
   agent_band: emerging
-  spread: 32.4
+  spread: 33.6
   rating_scored: 3
   rating_exemplar: 0
   rating_strong: 0
@@ -2010,19 +1945,115 @@ estates:
   - Performance Testing
   subfamilies: []
   strength: 1
-  rating: 18.9
+  rating: 19.9
   rating_band: emerging
   composite_avg: 23.4
   composite_band: emerging
-  agent_avg: 12.1
+  agent_avg: 14.7
   agent_band: emerging
-  spread: 33.7
+  spread: 35.1
   rating_scored: 3
   rating_exemplar: 0
   rating_strong: 0
   rating_developing: 1
   rating_agent_native: 0
-  rating_agent_ready: 0
+  rating_agent_ready: 1
+- slug: palo-alto-networks
+  name: Palo Alto Networks
+  description: Palo Alto Networks is a global cybersecurity leader providing advanced
+    security platforms and services across network security, cloud security, and security
+    operations. Its developer platform at pan.dev offers REST and XML APIs for PAN-OS
+    firewalls, Strata Cloud Manager, Prisma Cloud (CSPM, CWPP, co
+  image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/palo-alto-networks.png
+  member_total: 13
+  member_on_network: 13
+  api_total: 8
+  tags:
+  - Cloud Security
+  - Cybersecurity
+  - Firewall
+  - Network Security
+  - SASE
+  - SOAR
+  subfamilies: []
+  strength: 1
+  rating: 19.8
+  rating_band: emerging
+  composite_avg: 22.6
+  composite_band: emerging
+  agent_avg: 15.6
+  agent_band: emerging
+  spread: 45.2
+  rating_scored: 10
+  rating_exemplar: 0
+  rating_strong: 0
+  rating_developing: 1
+  rating_agent_native: 0
+  rating_agent_ready: 1
+- slug: paylocity
+  name: Paylocity
+  description: Paylocity is a cloud-based human capital management (HCM) and payroll
+    software provider serving small and mid-sized US employers with payroll, benefits
+    administration, talent management, time and labor tracking, and workforce analytics.
+    The platform powers HR back-office operations along with employ
+  image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/paylocity.png
+  member_total: 3
+  member_on_network: 3
+  api_total: 11
+  tags:
+  - Human Resources
+  - Payroll
+  - HCM
+  - Benefits
+  - Workforce Management
+  - Time Tracking
+  subfamilies: []
+  strength: 1
+  rating: 19.8
+  rating_band: emerging
+  composite_avg: 23.2
+  composite_band: emerging
+  agent_avg: 14.6
+  agent_band: emerging
+  spread: 38.3
+  rating_scored: 3
+  rating_exemplar: 0
+  rating_strong: 0
+  rating_developing: 1
+  rating_agent_native: 0
+  rating_agent_ready: 1
+- slug: lightspeed
+  name: Lightspeed Commerce
+  description: Omnichannel commerce platform with REST APIs for retail and restaurant
+    POS, inventory management, loyalty programs, and e-commerce integrations. Lightspeed
+    serves retailers and restaurateurs with cloud-based point-of-sale systems, enabling
+    custom integrations through APIs for sales, inventory, custo
+  image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/lightspeed.png
+  member_total: 3
+  member_on_network: 3
+  api_total: 3
+  tags:
+  - Commerce
+  - Point-of-Sale
+  - Retail
+  - Restaurant
+  - Inventory
+  - Loyalty
+  subfamilies: []
+  strength: 1
+  rating: 19.2
+  rating_band: emerging
+  composite_avg: 22.0
+  composite_band: emerging
+  agent_avg: 15.0
+  agent_band: emerging
+  spread: 47.3
+  rating_scored: 3
+  rating_exemplar: 0
+  rating_strong: 0
+  rating_developing: 1
+  rating_agent_native: 0
+  rating_agent_ready: 1
 - slug: uniphore
   name: Uniphore
   description: 'Uniphore is an enterprise AI company — "The Business AI Company" —
@@ -2042,19 +2073,19 @@ estates:
   - Contact Center
   subfamilies: []
   strength: 1
-  rating: 18.9
+  rating: 18.8
   rating_band: emerging
-  composite_avg: 23.5
+  composite_avg: 22.8
   composite_band: emerging
-  agent_avg: 12.1
+  agent_avg: 12.7
   agent_band: emerging
-  spread: 44.6
+  spread: 41.5
   rating_scored: 3
   rating_exemplar: 0
   rating_strong: 0
   rating_developing: 1
   rating_agent_native: 0
-  rating_agent_ready: 0
+  rating_agent_ready: 1
 - slug: postman
   name: Postman
   description: 'Postman is the world''s leading API platform, used by 35+ million
@@ -2074,13 +2105,13 @@ estates:
   - AI Agent Builder
   subfamilies: []
   strength: 1
-  rating: 18.1
+  rating: 18.2
   rating_band: emerging
-  composite_avg: 21.8
+  composite_avg: 21.6
   composite_band: emerging
-  agent_avg: 12.6
+  agent_avg: 13.0
   agent_band: emerging
-  spread: 50.3
+  spread: 51.3
   rating_scored: 6
   rating_exemplar: 0
   rating_strong: 0
@@ -2103,11 +2134,74 @@ estates:
   strength: 1
   rating: 18.1
   rating_band: emerging
-  composite_avg: 22.1
+  composite_avg: 21.9
   composite_band: emerging
-  agent_avg: 12.2
+  agent_avg: 12.5
   agent_band: emerging
-  spread: 32.3
+  spread: 31.8
+  rating_scored: 3
+  rating_exemplar: 0
+  rating_strong: 0
+  rating_developing: 1
+  rating_agent_native: 0
+  rating_agent_ready: 0
+- slug: perforce
+  name: Perforce
+  description: Perforce Software provides enterprise DevOps tools that enable organizations
+    to manage code, digital assets, testing, data, and infrastructure at scale. Its
+    product portfolio includes the P4 version control platform, IP lifecycle management,
+    autonomous testing, data automation, and infrastructure au
+  image: https://www.perforce.com/sites/default/files/perforce-logo.png
+  member_total: 3
+  member_on_network: 3
+  api_total: 2
+  tags:
+  - Version Control
+  - Project Management
+  - Automation
+  - DevOps
+  - REST API
+  subfamilies: []
+  strength: 1
+  rating: 18.0
+  rating_band: emerging
+  composite_avg: 21.4
+  composite_band: emerging
+  agent_avg: 12.9
+  agent_band: emerging
+  spread: 46.8
+  rating_scored: 3
+  rating_exemplar: 0
+  rating_strong: 0
+  rating_developing: 1
+  rating_agent_native: 0
+  rating_agent_ready: 1
+- slug: life360
+  name: Life360
+  description: Life360 is a family safety platform built around a location-sharing
+    mobile app for iOS and Android, offering real-time member location, Place Alerts,
+    location history, driving safety scores and trip history, crash detection, SOS
+    alerts and emergency dispatch, plus digital safety features such as ide
+  image: https://www.life360.com/svgs/life360-logo-dark.svg
+  member_total: 3
+  member_on_network: 3
+  api_total: 2
+  tags:
+  - Company
+  - Consumer
+  - Family Safety
+  - Location
+  - GPS Tracking
+  - Bluetooth Trackers
+  subfamilies: []
+  strength: 1
+  rating: 17.9
+  rating_band: emerging
+  composite_avg: 22.9
+  composite_band: emerging
+  agent_avg: 10.3
+  agent_band: emerging
+  spread: 35.3
   rating_scored: 3
   rating_exemplar: 0
   rating_strong: 0
@@ -2135,75 +2229,11 @@ estates:
   strength: 1
   rating: 17.7
   rating_band: emerging
-  composite_avg: 21.7
+  composite_avg: 21.3
   composite_band: emerging
-  agent_avg: 11.6
+  agent_avg: 12.3
   agent_band: emerging
-  spread: 50.6
-  rating_scored: 3
-  rating_exemplar: 0
-  rating_strong: 0
-  rating_developing: 1
-  rating_agent_native: 0
-  rating_agent_ready: 0
-- slug: life360
-  name: Life360
-  description: Life360 is a family safety platform built around a location-sharing
-    mobile app for iOS and Android, offering real-time member location, Place Alerts,
-    location history, driving safety scores and trip history, crash detection, SOS
-    alerts and emergency dispatch, plus digital safety features such as ide
-  image: https://www.life360.com/svgs/life360-logo-dark.svg
-  member_total: 3
-  member_on_network: 3
-  api_total: 2
-  tags:
-  - Company
-  - Consumer
-  - Family Safety
-  - Location
-  - GPS Tracking
-  - Bluetooth Trackers
-  subfamilies: []
-  strength: 1
-  rating: 17.6
-  rating_band: emerging
-  composite_avg: 23.0
-  composite_band: emerging
-  agent_avg: 9.6
-  agent_band: minimal
-  spread: 35.7
-  rating_scored: 3
-  rating_exemplar: 0
-  rating_strong: 0
-  rating_developing: 1
-  rating_agent_native: 0
-  rating_agent_ready: 0
-- slug: paylocity
-  name: Paylocity
-  description: Paylocity is a cloud-based human capital management (HCM) and payroll
-    software provider serving small and mid-sized US employers with payroll, benefits
-    administration, talent management, time and labor tracking, and workforce analytics.
-    The platform powers HR back-office operations along with employ
-  image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/paylocity.png
-  member_total: 3
-  member_on_network: 3
-  api_total: 10
-  tags:
-  - Human Resources
-  - Payroll
-  - HCM
-  - Benefits
-  - Workforce Management
-  - Time Tracking
-  subfamilies: []
-  strength: 1
-  rating: 16.9
-  rating_band: emerging
-  composite_avg: 20.1
-  composite_band: emerging
-  agent_avg: 12.1
-  agent_band: emerging
-  spread: 38.7
+  spread: 49.8
   rating_scored: 3
   rating_exemplar: 0
   rating_strong: 0
@@ -2229,52 +2259,52 @@ estates:
   - Economic Data
   subfamilies: []
   strength: 1
-  rating: 16.8
+  rating: 17.0
   rating_band: emerging
-  composite_avg: 19.6
+  composite_avg: 19.8
   composite_band: emerging
-  agent_avg: 12.5
+  agent_avg: 12.9
   agent_band: emerging
-  spread: 38.7
+  spread: 42.5
   rating_scored: 3
   rating_exemplar: 0
   rating_strong: 0
   rating_developing: 1
   rating_agent_native: 0
   rating_agent_ready: 1
-- slug: nokia-corp
-  name: Nokia
-  description: Nokia (Nokia Oyj) is a Finnish multinational telecommunications, information
-    technology, and consumer electronics corporation headquartered in Espoo, Finland.
-    Nokia is a leading vendor of carrier-grade network equipment for communication
-    service providers (CSPs), webscalers, and enterprises across m
-  image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/nokia-corp.png
-  member_total: 7
-  member_on_network: 7
-  api_total: 8
+- slug: walmart
+  name: Walmart
+  description: Walmart is a multinational retail corporation that operates a chain
+    of hypermarkets, discount department stores, and grocery stores. The company is
+    known for offering a wide range of products at competitive prices, attracting
+    customers from all walks of life. Walmart also provides various convenienc
+  image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/walmart.png
+  member_total: 6
+  member_on_network: 6
+  api_total: 2
   tags:
-  - Telecommunications
-  - 5G
-  - 6G
-  - Mobile Network
-  - Network Infrastructure
-  - IP Networks
+  - Walmart
+  - Commerce
+  - Retail
+  - Fortune 100
+  - Marketplace
+  - E-Commerce
   subfamilies:
-  - Alcatel-lucent
+  - Flipkart
   strength: 1
-  rating: 15.4
+  rating: 15.7
   rating_band: emerging
-  composite_avg: 18.2
+  composite_avg: 19.3
   composite_band: emerging
-  agent_avg: 11.3
+  agent_avg: 10.3
   agent_band: emerging
-  spread: 39.5
+  spread: 54.1
   rating_scored: 6
   rating_exemplar: 0
   rating_strong: 0
   rating_developing: 1
   rating_agent_native: 0
-  rating_agent_ready: 1
+  rating_agent_ready: 0
 - slug: berkshire-hathaway
   name: Berkshire Hathaway
   description: 'Berkshire Hathaway is a multinational conglomerate holding company
@@ -2294,13 +2324,13 @@ estates:
   - Investment
   subfamilies: []
   strength: 1
-  rating: 14.9
+  rating: 15.2
   rating_band: emerging
   composite_avg: 18.1
   composite_band: emerging
-  agent_avg: 10.1
+  agent_avg: 10.8
   agent_band: emerging
-  spread: 47.3
+  spread: 48.6
   rating_scored: 5
   rating_exemplar: 0
   rating_strong: 0
@@ -2327,14 +2357,47 @@ estates:
   subfamilies:
   - AOL
   strength: 1
-  rating: 14.8
+  rating: 15.0
   rating_band: emerging
-  composite_avg: 18.3
+  composite_avg: 18.2
   composite_band: emerging
-  agent_avg: 9.6
-  agent_band: minimal
-  spread: 48.9
+  agent_avg: 10.1
+  agent_band: emerging
+  spread: 50.6
   rating_scored: 6
+  rating_exemplar: 0
+  rating_strong: 0
+  rating_developing: 1
+  rating_agent_native: 0
+  rating_agent_ready: 1
+- slug: nokia-corp
+  name: Nokia
+  description: Nokia (Nokia Oyj) is a Finnish multinational telecommunications, information
+    technology, and consumer electronics corporation headquartered in Espoo, Finland.
+    Nokia is a leading vendor of carrier-grade network equipment for communication
+    service providers (CSPs), webscalers, and enterprises across m
+  image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/nokia-corp.png
+  member_total: 8
+  member_on_network: 8
+  api_total: 10
+  tags:
+  - Telecommunications
+  - 5G
+  - 6G
+  - Mobile Network
+  - Network Infrastructure
+  - IP Networks
+  subfamilies:
+  - Alcatel-lucent
+  strength: 1
+  rating: 14.5
+  rating_band: emerging
+  composite_avg: 17.1
+  composite_band: emerging
+  agent_avg: 10.7
+  agent_band: emerging
+  spread: 46.4
+  rating_scored: 7
   rating_exemplar: 0
   rating_strong: 0
   rating_developing: 1
@@ -2349,7 +2412,7 @@ estates:
   image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/tripadvisor.png
   member_total: 5
   member_on_network: 5
-  api_total: 7
+  api_total: 8
   tags:
   - Attractions
   - Hotels
@@ -2360,13 +2423,13 @@ estates:
   subfamilies:
   - TheFork
   strength: 1
-  rating: 13.3
+  rating: 14.0
   rating_band: emerging
-  composite_avg: 15.6
+  composite_avg: 16.2
   composite_band: emerging
-  agent_avg: 9.8
-  agent_band: minimal
-  spread: 40.8
+  agent_avg: 10.7
+  agent_band: emerging
+  spread: 49.3
   rating_scored: 5
   rating_exemplar: 0
   rating_strong: 0
@@ -2382,7 +2445,7 @@ estates:
   image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/nvidia.png
   member_total: 10
   member_on_network: 10
-  api_total: 3
+  api_total: 4
   tags:
   - GPU
   - Artificial Intelligence
@@ -2392,19 +2455,19 @@ estates:
   - Fortune 1000
   subfamilies: []
   strength: 1
-  rating: 10.5
+  rating: 12.2
   rating_band: emerging
-  composite_avg: 12.7
+  composite_avg: 14.3
   composite_band: emerging
-  agent_avg: 7.2
+  agent_avg: 9.1
   agent_band: minimal
-  spread: 44.4
+  spread: 46.4
   rating_scored: 10
   rating_exemplar: 0
   rating_strong: 0
   rating_developing: 1
   rating_agent_native: 0
-  rating_agent_ready: 0
+  rating_agent_ready: 1
 - slug: harness
   name: Harness
   description: Harness is an AI-powered software delivery platform that automates
@@ -2424,13 +2487,13 @@ estates:
   - CI/CD
   subfamilies: []
   strength: 0
-  rating: 23.8
+  rating: 24.2
   rating_band: emerging
-  composite_avg: 27.7
+  composite_avg: 27.8
   composite_band: thin
-  agent_avg: 17.9
+  agent_avg: 18.7
   agent_band: emerging
-  spread: 5.3
+  spread: 5.2
   rating_scored: 4
   rating_exemplar: 0
   rating_strong: 0
@@ -2446,7 +2509,7 @@ estates:
   image: ''
   member_total: 6
   member_on_network: 6
-  api_total: 9
+  api_total: 10
   tags:
   - Spring Framework
   - Artificial Intelligence
@@ -2456,13 +2519,13 @@ estates:
   - Java
   subfamilies: []
   strength: 0
-  rating: 22.5
+  rating: 23.3
   rating_band: emerging
-  composite_avg: 28.0
+  composite_avg: 28.5
   composite_band: thin
-  agent_avg: 14.2
+  agent_avg: 15.6
   agent_band: emerging
-  spread: 8.0
+  spread: 8.4
   rating_scored: 6
   rating_exemplar: 0
   rating_strong: 0
@@ -2488,50 +2551,19 @@ estates:
   - SMS
   subfamilies: []
   strength: 0
-  rating: 21.4
+  rating: 21.7
   rating_band: emerging
   composite_avg: 25.0
   composite_band: thin
-  agent_avg: 16.0
+  agent_avg: 16.8
   agent_band: emerging
-  spread: 8.7
+  spread: 8.3
   rating_scored: 3
   rating_exemplar: 0
   rating_strong: 0
   rating_developing: 0
   rating_agent_native: 0
-  rating_agent_ready: 0
-- slug: mongodb
-  name: MongoDB
-  description: MongoDB provides a document‑model database platform that can be deployed
-    on any cloud or on‑premises infrastructure. It offers services such as MongoDB
-    Atlas for multi‑cloud data management, vector search, real‑time operational workloads,
-    and tools like Compass for GUI access. The platform is used b
-  image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/mongodb.png
-  member_total: 3
-  member_on_network: 3
-  api_total: 2
-  tags:
-  - Cloud Database
-  - Database
-  - Document Database
-  - NoSQL
-  - MongoDB
-  subfamilies: []
-  strength: 0
-  rating: 21.0
-  rating_band: emerging
-  composite_avg: 24.6
-  composite_band: emerging
-  agent_avg: 15.7
-  agent_band: emerging
-  spread: 13.7
-  rating_scored: 2
-  rating_exemplar: 0
-  rating_strong: 0
-  rating_developing: 0
-  rating_agent_native: 0
-  rating_agent_ready: 0
+  rating_agent_ready: 1
 - slug: ukg
   name: UKG
   description: UKG (Ultimate Kronos Group) is an enterprise human capital management
@@ -2551,45 +2583,13 @@ estates:
   - Benefits
   subfamilies: []
   strength: 0
-  rating: 19.8
+  rating: 20.0
   rating_band: emerging
-  composite_avg: 21.8
+  composite_avg: 22.2
   composite_band: emerging
   agent_avg: 16.8
   agent_band: emerging
-  spread: 9.6
-  rating_scored: 3
-  rating_exemplar: 0
-  rating_strong: 0
-  rating_developing: 0
-  rating_agent_native: 0
-  rating_agent_ready: 0
-- slug: noaa-gov
-  name: NOAA — National Oceanic and Atmospheric Administration
-  description: The National Oceanic and Atmospheric Administration (NOAA) is the United
-    States scientific and regulatory agency within the Department of Commerce charged
-    with monitoring oceanic and atmospheric conditions, charting the seas, conducting
-    deep-sea exploration, managing fishing and protection of marine
-  image: https://www.noaa.gov/themes/custom/noaa_components/logo.svg
-  member_total: 3
-  member_on_network: 3
-  api_total: 9
-  tags:
-  - Weather
-  - Climate
-  - Ocean
-  - Space Weather
-  - Government
-  - Open Data
-  subfamilies: []
-  strength: 0
-  rating: 19.5
-  rating_band: emerging
-  composite_avg: 23.3
-  composite_band: emerging
-  agent_avg: 13.7
-  agent_band: emerging
-  spread: 24.4
+  spread: 12.0
   rating_scored: 3
   rating_exemplar: 0
   rating_strong: 0
@@ -2598,8 +2598,10 @@ estates:
   rating_agent_ready: 0
 - slug: cloudflare
   name: Cloudflare
-  description: Cloudflare is a global network designed to make everything you connect
-    to the Internet secure, private, fast, and reliable.
+  description: Cloudflare is a connectivity cloud company whose global network makes
+    everything connected to the Internet secure, private, fast, and reliable. It offers
+    CDN, DNS, DDoS protection, WAF, and Zero Trust (Cloudflare One) security services
+    alongside a developer platform for building on its edge, includi
   image: https://www.cloudflare.com/preview.png
   member_total: 5
   member_on_network: 5
@@ -2613,19 +2615,51 @@ estates:
   - Containers
   subfamilies: []
   strength: 0
-  rating: 18.9
+  rating: 19.9
   rating_band: emerging
-  composite_avg: 22.3
+  composite_avg: 22.4
   composite_band: emerging
-  agent_avg: 13.9
+  agent_avg: 16.2
   agent_band: emerging
-  spread: 32.9
+  spread: 34.5
   rating_scored: 5
   rating_exemplar: 0
   rating_strong: 0
   rating_developing: 0
   rating_agent_native: 0
   rating_agent_ready: 1
+- slug: siemens
+  name: Siemens
+  description: Siemens is a global powerhouse in the fields of electrification, automation
+    and digitalization. The company offers a broad portfolio of products, solutions
+    and services that enable customers to increase their efficiency and sustainability.
+    Siemens operates in a variety of sectors including energy, h
+  image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/siemens.png
+  member_total: 5
+  member_on_network: 5
+  api_total: 5
+  tags:
+  - Automation
+  - Electrification
+  - Industry
+  - Manufacturing
+  - Building Automation
+  - Industrial IoT
+  subfamilies: []
+  strength: 0
+  rating: 18.5
+  rating_band: emerging
+  composite_avg: 21.8
+  composite_band: emerging
+  agent_avg: 13.5
+  agent_band: emerging
+  spread: 34.1
+  rating_scored: 5
+  rating_exemplar: 0
+  rating_strong: 0
+  rating_developing: 0
+  rating_agent_native: 0
+  rating_agent_ready: 2
 - slug: crowdstrike
   name: CrowdStrike
   description: 'CrowdStrike is a US cybersecurity company and Fortune 1000 constituent
@@ -2645,13 +2679,13 @@ estates:
   - Identity Protection
   subfamilies: []
   strength: 0
-  rating: 18.2
+  rating: 18.1
   rating_band: emerging
-  composite_avg: 23.6
+  composite_avg: 23.0
   composite_band: emerging
-  agent_avg: 10.1
+  agent_avg: 10.8
   agent_band: emerging
-  spread: 1.7
+  spread: 2.1
   rating_scored: 2
   rating_exemplar: 0
   rating_strong: 0
@@ -2659,7 +2693,7 @@ estates:
   rating_agent_native: 0
   rating_agent_ready: 0
 - slug: sage
-  name: Sage
+  name: Sage Group plc
   description: Sage provides cloud-based ERP, accounting, payroll, and HR software
     for businesses worldwide. The Sage Developer program provides APIs for integrating
     with Sage products including Sage Accounting (Business Cloud), Sage Intacct, Sage
@@ -2677,13 +2711,13 @@ estates:
   - Human Resources
   subfamilies: []
   strength: 0
-  rating: 17.5
+  rating: 17.8
   rating_band: emerging
-  composite_avg: 21.7
+  composite_avg: 21.9
   composite_band: emerging
-  agent_avg: 11.3
+  agent_avg: 11.6
   agent_band: emerging
-  spread: 32.3
+  spread: 33.2
   rating_scored: 6
   rating_exemplar: 0
   rating_strong: 0
@@ -2709,13 +2743,13 @@ estates:
   - EdTech
   subfamilies: []
   strength: 0
-  rating: 16.7
+  rating: 17.1
   rating_band: emerging
   composite_avg: 19.6
   composite_band: emerging
-  agent_avg: 12.3
+  agent_avg: 13.3
   agent_band: emerging
-  spread: 26.4
+  spread: 27.3
   rating_scored: 3
   rating_exemplar: 0
   rating_strong: 0
@@ -2743,11 +2777,11 @@ estates:
   strength: 0
   rating: 16.1
   rating_band: emerging
-  composite_avg: 19.0
+  composite_avg: 18.7
   composite_band: emerging
-  agent_avg: 11.8
+  agent_avg: 12.2
   agent_band: emerging
-  spread: 32.0
+  spread: 31.3
   rating_scored: 3
   rating_exemplar: 0
   rating_strong: 0
@@ -2773,13 +2807,13 @@ estates:
   - Consulting
   subfamilies: []
   strength: 0
-  rating: 16.0
+  rating: 16.1
   rating_band: emerging
-  composite_avg: 20.3
+  composite_avg: 20.1
   composite_band: emerging
-  agent_avg: 9.5
-  agent_band: minimal
-  spread: 18.5
+  agent_avg: 10.0
+  agent_band: emerging
+  spread: 18.9
   rating_scored: 3
   rating_exemplar: 0
   rating_strong: 0
@@ -2804,9 +2838,9 @@ estates:
   strength: 0
   rating: 15.8
   rating_band: emerging
-  composite_avg: 18.9
+  composite_avg: 18.4
   composite_band: emerging
-  agent_avg: 11.2
+  agent_avg: 11.8
   agent_band: emerging
   spread: null
   rating_scored: 1
@@ -2821,9 +2855,9 @@ estates:
     graphics cards, and adaptive computing solutions. Competes in data center, gaming,
     and embedded markets with its Ryzen, EPYC, and Radeon product lines.
   image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/amd.png
-  member_total: 3
-  member_on_network: 3
-  api_total: 1
+  member_total: 4
+  member_on_network: 4
+  api_total: 2
   tags:
   - Semiconductors
   - Technology
@@ -2833,11 +2867,74 @@ estates:
   strength: 0
   rating: 15.7
   rating_band: emerging
-  composite_avg: 19.0
+  composite_avg: 18.5
   composite_band: emerging
-  agent_avg: 10.8
+  agent_avg: 11.4
   agent_band: emerging
-  spread: 22.0
+  spread: 24.8
+  rating_scored: 4
+  rating_exemplar: 0
+  rating_strong: 0
+  rating_developing: 0
+  rating_agent_native: 0
+  rating_agent_ready: 0
+- slug: match-group
+  name: Match Group
+  description: Match Group is a leading provider of digital technologies designed
+    to help people make meaningful connections. The company operates a portfolio of
+    dating apps and brands including Tinder, Hinge, Match, Meetic, OkCupid, Pairs,
+    Plenty Of Fish, Azar, Hakuna, and others. Match Group does not publish a u
+  image: https://www.mtch.com/favicon.ico
+  member_total: 3
+  member_on_network: 3
+  api_total: 1
+  tags:
+  - Dating
+  - Consumer Internet
+  - Social
+  - Mobile App
+  - Subscription
+  subfamilies: []
+  strength: 0
+  rating: 15.6
+  rating_band: emerging
+  composite_avg: 18.1
+  composite_band: emerging
+  agent_avg: 11.9
+  agent_band: emerging
+  spread: 34.5
+  rating_scored: 3
+  rating_exemplar: 0
+  rating_strong: 0
+  rating_developing: 0
+  rating_agent_native: 0
+  rating_agent_ready: 0
+- slug: john-deere
+  name: John Deere
+  description: 'John Deere is a renowned American corporation that specializes in
+    manufacturing agricultural, construction, and forestry machinery. The company,
+    founded in 1837 by John Deere, has a long history of innovation and has become
+    a leader in the industry. John Deere''s products include tractors, combines, '
+  image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/john-deere.png
+  member_total: 3
+  member_on_network: 3
+  api_total: 1
+  tags:
+  - Agriculture
+  - Combines
+  - Construction
+  - Excavators
+  - Forestry
+  - Machinery
+  subfamilies: []
+  strength: 0
+  rating: 15.5
+  rating_band: emerging
+  composite_avg: 18.0
+  composite_band: emerging
+  agent_avg: 11.7
+  agent_band: emerging
+  spread: 25.6
   rating_scored: 3
   rating_exemplar: 0
   rating_strong: 0
@@ -2865,43 +2962,11 @@ estates:
   strength: 0
   rating: 15.4
   rating_band: emerging
-  composite_avg: 19.4
+  composite_avg: 19.2
   composite_band: emerging
-  agent_avg: 9.4
+  agent_avg: 9.8
   agent_band: minimal
-  spread: 34.6
-  rating_scored: 3
-  rating_exemplar: 0
-  rating_strong: 0
-  rating_developing: 0
-  rating_agent_native: 0
-  rating_agent_ready: 0
-- slug: john-deere
-  name: John Deere
-  description: 'John Deere is a renowned American corporation that specializes in
-    manufacturing agricultural, construction, and forestry machinery. The company,
-    founded in 1837 by John Deere, has a long history of innovation and has become
-    a leader in the industry. John Deere''s products include tractors, combines, '
-  image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/john-deere.png
-  member_total: 3
-  member_on_network: 3
-  api_total: 1
-  tags:
-  - Agriculture
-  - Combines
-  - Construction
-  - Excavators
-  - Forestry
-  - Machinery
-  subfamilies: []
-  strength: 0
-  rating: 15.4
-  rating_band: emerging
-  composite_avg: 18.2
-  composite_band: emerging
-  agent_avg: 11.3
-  agent_band: emerging
-  spread: 24.8
+  spread: 34.4
   rating_scored: 3
   rating_exemplar: 0
   rating_strong: 0
@@ -2929,44 +2994,12 @@ estates:
   strength: 0
   rating: 15.3
   rating_band: emerging
-  composite_avg: 17.9
-  composite_band: emerging
-  agent_avg: 11.5
-  agent_band: emerging
-  spread: 13.3
-  rating_scored: 3
-  rating_exemplar: 0
-  rating_strong: 0
-  rating_developing: 0
-  rating_agent_native: 0
-  rating_agent_ready: 0
-- slug: akamai
-  name: Akamai
-  description: Akamai is a global content delivery network (CDN), cloud services,
-    and cybersecurity company that helps organizations deliver fast, reliable, and
-    secure digital experiences. Akamai's intelligent edge platform spans over 4,000
-    locations in 130+ countries, enabling customers to accelerate content deli
-  image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/akamai.png
-  member_total: 7
-  member_on_network: 7
-  api_total: 6
-  tags:
-  - CDN
-  - Cloud
-  - Edge Computing
-  - Networks
-  - Platform
-  - Security
-  subfamilies: []
-  strength: 0
-  rating: 14.9
-  rating_band: emerging
   composite_avg: 17.6
   composite_band: emerging
-  agent_avg: 10.8
+  agent_avg: 11.9
   agent_band: emerging
-  spread: 37.6
-  rating_scored: 6
+  spread: 13.1
+  rating_scored: 3
   rating_exemplar: 0
   rating_strong: 0
   rating_developing: 0
@@ -2991,14 +3024,78 @@ estates:
   - Security Awareness Training
   subfamilies: []
   strength: 0
-  rating: 14.8
+  rating: 14.9
   rating_band: emerging
   composite_avg: 17.7
   composite_band: emerging
-  agent_avg: 10.4
+  agent_avg: 10.7
   agent_band: emerging
-  spread: 30.3
+  spread: 31.3
   rating_scored: 4
+  rating_exemplar: 0
+  rating_strong: 0
+  rating_developing: 0
+  rating_agent_native: 0
+  rating_agent_ready: 0
+- slug: onetrust
+  name: OneTrust
+  description: OneTrust is an enterprise trust, privacy, and AI-governance platform.
+    Its developer portal publishes 37 downloadable OpenAPI definitions covering roughly
+    631 operations across Universal Consent & Preference Management, Cookie Consent
+    / CMP, Consent Receipts, Data Subject Request (DSR) Automation, As
+  image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/onetrust.png
+  member_total: 3
+  member_on_network: 3
+  api_total: 2
+  tags:
+  - Privacy
+  - GRC
+  - Compliance
+  - Consent
+  - Third-Party Risk Management
+  - AI Governance
+  subfamilies: []
+  strength: 0
+  rating: 14.7
+  rating_band: emerging
+  composite_avg: 18.5
+  composite_band: emerging
+  agent_avg: 9.1
+  agent_band: minimal
+  spread: 25.0
+  rating_scored: 3
+  rating_exemplar: 0
+  rating_strong: 0
+  rating_developing: 0
+  rating_agent_native: 0
+  rating_agent_ready: 0
+- slug: enghouse
+  name: Enghouse
+  description: 'Enghouse Systems Limited (TSX: ENGH) is a publicly traded Canadian
+    enterprise software and services company headquartered in Markham, Ontario and
+    founded in 1984. It builds mission-critical, communications-focused software delivered
+    on-premise and via the cloud, organized into two segments: the Inte'
+  image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/enghouse.png
+  member_total: 3
+  member_on_network: 3
+  api_total: 2
+  tags:
+  - Company
+  - Software
+  - Contact Center
+  - Customer Experience
+  - Telecommunications
+  - Video Conferencing
+  subfamilies: []
+  strength: 0
+  rating: 14.6
+  rating_band: emerging
+  composite_avg: 18.3
+  composite_band: emerging
+  agent_avg: 9.1
+  agent_band: minimal
+  spread: 25.9
+  rating_scored: 3
   rating_exemplar: 0
   rating_strong: 0
   rating_developing: 0
@@ -3023,13 +3120,13 @@ estates:
   - Diagnostics
   subfamilies: []
   strength: 0
-  rating: 14.7
+  rating: 14.5
   rating_band: emerging
-  composite_avg: 18.7
+  composite_avg: 18.2
   composite_band: emerging
-  agent_avg: 8.6
+  agent_avg: 9.0
   agent_band: minimal
-  spread: 18.1
+  spread: 17.4
   rating_scored: 3
   rating_exemplar: 0
   rating_strong: 0
@@ -3055,19 +3152,51 @@ estates:
   - Spotify
   subfamilies: []
   strength: 0
-  rating: 14.6
+  rating: 14.4
   rating_band: emerging
-  composite_avg: 17.0
+  composite_avg: 16.5
   composite_band: emerging
-  agent_avg: 11.0
+  agent_avg: 11.3
   agent_band: emerging
-  spread: 33.6
+  spread: 31.9
   rating_scored: 4
   rating_exemplar: 0
   rating_strong: 0
   rating_developing: 0
   rating_agent_native: 0
   rating_agent_ready: 1
+- slug: renaissance
+  name: Renaissance
+  description: 'Renaissance Learning, Inc. is a pre-K–12 education technology company
+    whose assessment, practice and analytics products — Star Assessments, Accelerated
+    Reader, Freckle, myON, Lalilo, Flocabulary, Nearpod, FastBridge, DnA, eduCLIMBER,
+    eSchoolData, SchoolCity and the Renaissance Growth Platform — are '
+  image: https://www.renaissance.com/wp-content/uploads/2023/04/renaissance-logo-facebook.png
+  member_total: 3
+  member_on_network: 3
+  api_total: 0
+  tags:
+  - Education
+  - EdTech
+  - K-12
+  - Assessment
+  - Learning Analytics
+  - Student Data
+  subfamilies: []
+  strength: 0
+  rating: 14.3
+  rating_band: emerging
+  composite_avg: 18.1
+  composite_band: emerging
+  agent_avg: 8.7
+  agent_band: minimal
+  spread: 8.4
+  rating_scored: 3
+  rating_exemplar: 0
+  rating_strong: 0
+  rating_developing: 0
+  rating_agent_native: 0
+  rating_agent_ready: 0
 - slug: abstract-api
   name: Abstract API
   description: 'Abstract API is a platform that offers a wide range of API services
@@ -3087,77 +3216,45 @@ estates:
   - Exchange Rates
   subfamilies: []
   strength: 0
-  rating: 14.6
+  rating: 14.2
   rating_band: emerging
-  composite_avg: 17.0
+  composite_avg: 16.5
   composite_band: emerging
-  agent_avg: 10.9
+  agent_avg: 10.7
   agent_band: emerging
-  spread: 22.6
+  spread: 23.5
   rating_scored: 4
   rating_exemplar: 0
   rating_strong: 0
   rating_developing: 0
   rating_agent_native: 0
-  rating_agent_ready: 1
-- slug: enghouse
-  name: Enghouse
-  description: 'Enghouse Systems Limited (TSX: ENGH) is a publicly traded Canadian
-    enterprise software and services company headquartered in Markham, Ontario and
-    founded in 1984. It builds mission-critical, communications-focused software delivered
-    on-premise and via the cloud, organized into two segments: the Inte'
-  image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/enghouse.png
-  member_total: 3
-  member_on_network: 3
-  api_total: 2
-  tags:
-  - Company
-  - Software
-  - Contact Center
-  - Customer Experience
-  - Telecommunications
-  - Video Conferencing
-  subfamilies: []
-  strength: 0
-  rating: 14.5
-  rating_band: emerging
-  composite_avg: 18.5
-  composite_band: emerging
-  agent_avg: 8.6
-  agent_band: minimal
-  spread: 26.0
-  rating_scored: 3
-  rating_exemplar: 0
-  rating_strong: 0
-  rating_developing: 0
-  rating_agent_native: 0
   rating_agent_ready: 0
-- slug: onetrust
-  name: OneTrust
-  description: OneTrust is an enterprise trust, privacy, and AI-governance platform.
-    Its developer portal publishes 37 downloadable OpenAPI definitions covering roughly
-    631 operations across Universal Consent & Preference Management, Cookie Consent
-    / CMP, Consent Receipts, Data Subject Request (DSR) Automation, As
-  image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/onetrust.png
+- slug: paypal
+  name: PayPal
+  description: PayPal is a global online payment system that lets individuals and
+    businesses send and receive money electronically. PayPal exposes a broad surface
+    of REST APIs covering payments, orders, subscriptions, invoicing, payouts, disputes,
+    payment tokens, shipping tracking, transaction reporting, partner r
+  image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/paypal.png
   member_total: 3
   member_on_network: 3
-  api_total: 2
+  api_total: 0
   tags:
-  - Privacy
-  - GRC
-  - Compliance
-  - Consent
-  - Third-Party Risk Management
-  - AI Governance
+  - PayPal
+  - Billing
+  - Commerce
+  - Disputes
+  - Invoices
+  - Order
   subfamilies: []
   strength: 0
-  rating: 14.5
+  rating: 14.1
   rating_band: emerging
-  composite_avg: 18.5
+  composite_avg: 17.7
   composite_band: emerging
-  agent_avg: 8.6
+  agent_avg: 8.8
   agent_band: minimal
-  spread: 22.1
+  spread: 30.8
   rating_scored: 3
   rating_exemplar: 0
   rating_strong: 0
@@ -3183,79 +3280,14 @@ estates:
   - Cybersecurity
   subfamilies: []
   strength: 0
-  rating: 14.5
-  rating_band: emerging
-  composite_avg: 17.7
-  composite_band: emerging
-  agent_avg: 9.8
-  agent_band: minimal
-  spread: 8.0
-  rating_scored: 2
-  rating_exemplar: 0
-  rating_strong: 0
-  rating_developing: 0
-  rating_agent_native: 0
-  rating_agent_ready: 0
-- slug: renaissance
-  name: Renaissance
-  description: 'Renaissance Learning, Inc. is a pre-K–12 education technology company
-    whose assessment, practice and analytics products — Star Assessments, Accelerated
-    Reader, Freckle, myON, Lalilo, Flocabulary, Nearpod, FastBridge, DnA, eduCLIMBER,
-    eSchoolData, SchoolCity and the Renaissance Growth Platform — are '
-  image: https://www.renaissance.com/wp-content/uploads/2023/04/renaissance-logo-facebook.png
-  member_total: 3
-  member_on_network: 3
-  api_total: 0
-  tags:
-  - Education
-  - EdTech
-  - K-12
-  - Assessment
-  - Learning Analytics
-  - Student Data
-  subfamilies: []
-  strength: 0
-  rating: 14.4
-  rating_band: emerging
-  composite_avg: 18.6
-  composite_band: emerging
-  agent_avg: 8.2
-  agent_band: minimal
-  spread: 9.3
-  rating_scored: 3
-  rating_exemplar: 0
-  rating_strong: 0
-  rating_developing: 0
-  rating_agent_native: 0
-  rating_agent_ready: 0
-- slug: walmart
-  name: Walmart
-  description: Walmart is a multinational retail corporation that operates a chain
-    of hypermarkets, discount department stores, and grocery stores. The company is
-    known for offering a wide range of products at competitive prices, attracting
-    customers from all walks of life. Walmart also provides various convenienc
-  image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/walmart.png
-  member_total: 6
-  member_on_network: 6
-  api_total: 2
-  tags:
-  - Walmart
-  - Commerce
-  - Retail
-  - Fortune 100
-  - Marketplace
-  - E-Commerce
-  subfamilies:
-  - Flipkart
-  strength: 0
   rating: 14.1
   rating_band: emerging
-  composite_avg: 17.1
+  composite_avg: 16.6
   composite_band: emerging
-  agent_avg: 9.7
-  agent_band: minimal
-  spread: 35.9
-  rating_scored: 6
+  agent_avg: 10.3
+  agent_band: emerging
+  spread: 4.0
+  rating_scored: 2
   rating_exemplar: 0
   rating_strong: 0
   rating_developing: 0
@@ -3280,45 +3312,13 @@ estates:
   - PropTech
   subfamilies: []
   strength: 0
-  rating: 14.1
+  rating: 14.0
   rating_band: emerging
-  composite_avg: 17.1
+  composite_avg: 16.7
   composite_band: emerging
-  agent_avg: 9.5
-  agent_band: minimal
-  spread: 4.2
-  rating_scored: 2
-  rating_exemplar: 0
-  rating_strong: 0
-  rating_developing: 0
-  rating_agent_native: 0
-  rating_agent_ready: 0
-- slug: groupon
-  name: Groupon
-  description: Groupon is a local-commerce marketplace, founded in Chicago in 2008,
-    where people discover and book discounted experiences, services, goods and travel
-    — things to do, food and drink, beauty and spas, health and fitness, home and
-    auto services, retail goods, getaways and retailer coupons. Its develop
-  image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/groupon.png
-  member_total: 3
-  member_on_network: 3
-  api_total: 0
-  tags:
-  - Fortune 1000
-  - Local Commerce
-  - Marketplace
-  - E-Commerce
-  - Deals
-  - Booking
-  subfamilies: []
-  strength: 0
-  rating: 13.8
-  rating_band: emerging
-  composite_avg: 16.8
-  composite_band: emerging
-  agent_avg: 9.4
-  agent_band: minimal
-  spread: 7.1
+  agent_avg: 10.0
+  agent_band: emerging
+  spread: 4.0
   rating_scored: 2
   rating_exemplar: 0
   rating_strong: 0
@@ -3345,140 +3345,45 @@ estates:
   subfamilies:
   - United Technologies
   strength: 0
-  rating: 13.7
+  rating: 13.9
   rating_band: emerging
-  composite_avg: 16.2
+  composite_avg: 16.4
   composite_band: emerging
-  agent_avg: 9.9
-  agent_band: minimal
-  spread: 31.7
+  agent_avg: 10.2
+  agent_band: emerging
+  spread: 32.4
   rating_scored: 7
   rating_exemplar: 0
   rating_strong: 0
   rating_developing: 0
   rating_agent_native: 0
   rating_agent_ready: 0
-- slug: american-express
-  name: American Express
-  description: American Express is a globally integrated payments company and card
-    network that offers charge and credit cards, merchant acquiring, corporate payments,
-    travel, and Membership Rewards loyalty. Its developer platform at developer.americanexpress.com
-    publishes a partner-oriented catalog of REST APIs s
-  image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/american-express.png
-  member_total: 3
-  member_on_network: 3
-  api_total: 3
-  tags:
-  - Credit Cards
-  - Financial Services
-  - Payments
-  - Card Network
-  - Tokenization
-  - Fraud Prevention
-  subfamilies: []
-  strength: 0
-  rating: 13.7
-  rating_band: emerging
-  composite_avg: 17.2
-  composite_band: emerging
-  agent_avg: 8.5
-  agent_band: minimal
-  spread: 6.2
-  rating_scored: 3
-  rating_exemplar: 0
-  rating_strong: 0
-  rating_developing: 0
-  rating_agent_native: 0
-  rating_agent_ready: 0
-- slug: everyday-health
-  name: Everyday Health
-  description: 'Everyday Health is a consumer health media brand founded in 2002 and
-    the flagship property of Everyday Health Group, a division of Ziff Davis (NASDAQ:
-    ZD). The group operates a portfolio of consumer, pregnancy-and-parenting and healthcare-professional
-    brands — Everyday Health, BabyCenter, What to Ex'
-  image: https://images.everydayhealth.com/react-component-images/everyday-health-01.png
+- slug: groupon
+  name: Groupon
+  description: Groupon is a local-commerce marketplace, founded in Chicago in 2008,
+    where people discover and book discounted experiences, services, goods and travel
+    — things to do, food and drink, beauty and spas, health and fitness, home and
+    auto services, retail goods, getaways and retailer coupons. Its develop
+  image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/groupon.png
   member_total: 3
   member_on_network: 3
   api_total: 0
   tags:
-  - Company
-  - Health
-  - Consumer Health
-  - Media
-  - Publishing
-  - Content
+  - Fortune 1000
+  - Local Commerce
+  - Marketplace
+  - E-Commerce
+  - Deals
+  - Booking
   subfamilies: []
   strength: 0
-  rating: 13.7
-  rating_band: emerging
-  composite_avg: 17.3
-  composite_band: emerging
-  agent_avg: 8.2
-  agent_band: minimal
-  spread: 10.3
-  rating_scored: 3
-  rating_exemplar: 0
-  rating_strong: 0
-  rating_developing: 0
-  rating_agent_native: 0
-  rating_agent_ready: 0
-- slug: coinbase
-  name: Coinbase
-  description: Coinbase is a leading cryptocurrency platform providing trading, custody,
-    and payment infrastructure for individuals, businesses, and institutions. The
-    Coinbase Developer Platform (CDP) exposes a wide product surface across retail
-    trading (Advanced Trade), professional and institutional trading (Exc
-  image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/coinbase.png
-  member_total: 3
-  member_on_network: 3
-  api_total: 0
-  tags:
-  - Blockchain
-  - Cryptocurrency
-  - Custody
-  - Exchange
-  - On-Ramp
-  - Payments
-  subfamilies: []
-  strength: 0
-  rating: 13.6
+  rating: 13.8
   rating_band: emerging
   composite_avg: 16.4
   composite_band: emerging
-  agent_avg: 9.5
+  agent_avg: 9.9
   agent_band: minimal
-  spread: 0.7
-  rating_scored: 2
-  rating_exemplar: 0
-  rating_strong: 0
-  rating_developing: 0
-  rating_agent_native: 0
-  rating_agent_ready: 0
-- slug: gilead-sciences
-  name: Gilead Sciences
-  description: Gilead Sciences is a research-based biopharmaceutical company that
-    discovers, develops, and commercializes innovative therapeutics in areas of unmet
-    medical need including HIV, viral hepatitis, oncology, and inflammatory diseases.
-  image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/gilead-sciences.png
-  member_total: 3
-  member_on_network: 3
-  api_total: 0
-  tags:
-  - Pharmaceuticals
-  - Biotechnology
-  - Healthcare
-  - Life Sciences
-  - Clinical Trials
-  - Open Source
-  subfamilies: []
-  strength: 0
-  rating: 13.5
-  rating_band: emerging
-  composite_avg: 16.3
-  composite_band: emerging
-  agent_avg: 9.4
-  agent_band: minimal
-  spread: 3.5
+  spread: 7.3
   rating_scored: 2
   rating_exemplar: 0
   rating_strong: 0
@@ -3505,19 +3410,209 @@ estates:
   subfamilies:
   - WellCare Health Plans
   strength: 0
-  rating: 13.3
+  rating: 13.7
   rating_band: emerging
-  composite_avg: 15.8
+  composite_avg: 15.9
   composite_band: emerging
-  agent_avg: 9.5
-  agent_band: minimal
-  spread: 31.0
+  agent_avg: 10.3
+  agent_band: emerging
+  spread: 33.3
   rating_scored: 5
   rating_exemplar: 0
   rating_strong: 0
   rating_developing: 0
   rating_agent_native: 0
   rating_agent_ready: 1
+- slug: coinbase
+  name: Coinbase
+  description: Coinbase is a leading cryptocurrency platform providing trading, custody,
+    and payment infrastructure for individuals, businesses, and institutions. The
+    Coinbase Developer Platform (CDP) exposes a wide product surface across retail
+    trading (Advanced Trade), professional and institutional trading (Exc
+  image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/coinbase.png
+  member_total: 3
+  member_on_network: 3
+  api_total: 0
+  tags:
+  - Blockchain
+  - Cryptocurrency
+  - Custody
+  - Exchange
+  - On-Ramp
+  - Payments
+  subfamilies: []
+  strength: 0
+  rating: 13.7
+  rating_band: emerging
+  composite_avg: 16.1
+  composite_band: emerging
+  agent_avg: 10.0
+  agent_band: emerging
+  spread: 0.7
+  rating_scored: 2
+  rating_exemplar: 0
+  rating_strong: 0
+  rating_developing: 0
+  rating_agent_native: 0
+  rating_agent_ready: 0
+- slug: everyday-health
+  name: Everyday Health
+  description: 'Everyday Health is a consumer health media brand founded in 2002 and
+    the flagship property of Everyday Health Group, a division of Ziff Davis (NASDAQ:
+    ZD). The group operates a portfolio of consumer, pregnancy-and-parenting and healthcare-professional
+    brands — Everyday Health, BabyCenter, What to Ex'
+  image: https://images.everydayhealth.com/react-component-images/everyday-health-01.png
+  member_total: 3
+  member_on_network: 3
+  api_total: 0
+  tags:
+  - Company
+  - Health
+  - Consumer Health
+  - Media
+  - Publishing
+  - Content
+  subfamilies: []
+  strength: 0
+  rating: 13.7
+  rating_band: emerging
+  composite_avg: 17.0
+  composite_band: emerging
+  agent_avg: 8.7
+  agent_band: minimal
+  spread: 10.3
+  rating_scored: 3
+  rating_exemplar: 0
+  rating_strong: 0
+  rating_developing: 0
+  rating_agent_native: 0
+  rating_agent_ready: 0
+- slug: gilead-sciences
+  name: Gilead Sciences
+  description: Gilead Sciences is a research-based biopharmaceutical company that
+    discovers, develops, and commercializes innovative therapeutics in areas of unmet
+    medical need including HIV, viral hepatitis, oncology, and inflammatory diseases.
+  image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/gilead-sciences.png
+  member_total: 3
+  member_on_network: 3
+  api_total: 0
+  tags:
+  - Pharmaceuticals
+  - Biotechnology
+  - Healthcare
+  - Life Sciences
+  - Clinical Trials
+  - Open Source
+  subfamilies: []
+  strength: 0
+  rating: 13.4
+  rating_band: emerging
+  composite_avg: 15.8
+  composite_band: emerging
+  agent_avg: 9.9
+  agent_band: minimal
+  spread: 3.7
+  rating_scored: 2
+  rating_exemplar: 0
+  rating_strong: 0
+  rating_developing: 0
+  rating_agent_native: 0
+  rating_agent_ready: 0
+- slug: akamai
+  name: Akamai
+  description: Akamai is a global content delivery network (CDN), cloud services,
+    and cybersecurity company that helps organizations deliver fast, reliable, and
+    secure digital experiences. Akamai's intelligent edge platform spans over 4,000
+    locations in 130+ countries, enabling customers to accelerate content deli
+  image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/akamai.png
+  member_total: 6
+  member_on_network: 6
+  api_total: 5
+  tags:
+  - CDN
+  - Cloud
+  - Edge Computing
+  - Networks
+  - Platform
+  - Security
+  subfamilies: []
+  strength: 0
+  rating: 13.3
+  rating_band: emerging
+  composite_avg: 15.5
+  composite_band: emerging
+  agent_avg: 10.0
+  agent_band: emerging
+  spread: 32.6
+  rating_scored: 5
+  rating_exemplar: 0
+  rating_strong: 0
+  rating_developing: 0
+  rating_agent_native: 0
+  rating_agent_ready: 1
+- slug: fortinet
+  name: Fortinet
+  description: Fortinet is a global leader in cybersecurity solutions and services,
+    offering a broad portfolio that includes next‑generation firewalls, secure SD‑WAN,
+    AI‑driven threat intelligence, and cloud security platforms. Its APIs enable programmatic
+    access to FortiOS, FortiGuard services, and management too
+  image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/fortinet.png
+  member_total: 3
+  member_on_network: 3
+  api_total: 0
+  tags:
+  - Cybersecurity
+  - Networking
+  - Firewall
+  - Cloud Security
+  - Artificial Intelligence
+  subfamilies: []
+  strength: 0
+  rating: 13.1
+  rating_band: emerging
+  composite_avg: 15.3
+  composite_band: emerging
+  agent_avg: 9.9
+  agent_band: minimal
+  spread: 0.0
+  rating_scored: 2
+  rating_exemplar: 0
+  rating_strong: 0
+  rating_developing: 0
+  rating_agent_native: 0
+  rating_agent_ready: 0
+- slug: gsk
+  name: GSK
+  description: GSK plc (formerly GlaxoSmithKline, rebranded in May 2022) is a global
+    biopharma headquartered in the United Kingdom and dual-listed on the London Stock
+    Exchange and NYSE under the ticker GSK. Following the July 2022 spin-off of its
+    consumer-health business as Haleon, GSK is now a focused biopharma o
+  image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/gsk.png
+  member_total: 3
+  member_on_network: 3
+  api_total: 0
+  tags:
+  - Pharmaceuticals
+  - Biotechnology
+  - Vaccines
+  - HIV
+  - Oncology
+  - Healthcare
+  subfamilies: []
+  strength: 0
+  rating: 12.9
+  rating_band: emerging
+  composite_avg: 15.7
+  composite_band: emerging
+  agent_avg: 8.8
+  agent_band: minimal
+  spread: 4.4
+  rating_scored: 3
+  rating_exemplar: 0
+  rating_strong: 0
+  rating_developing: 0
+  rating_agent_native: 0
+  rating_agent_ready: 0
 - slug: johnson-and-johnson
   name: Johnson & Johnson
   description: Johnson & Johnson is a multinational pharmaceutical and medical devices
@@ -3539,11 +3634,11 @@ estates:
   strength: 0
   rating: 12.8
   rating_band: emerging
-  composite_avg: 15.8
+  composite_avg: 15.5
   composite_band: emerging
-  agent_avg: 8.2
+  agent_avg: 8.7
   agent_band: minimal
-  spread: 13.4
+  spread: 13.8
   rating_scored: 3
   rating_exemplar: 0
   rating_strong: 0
@@ -3569,11 +3664,11 @@ estates:
   strength: 0
   rating: 12.8
   rating_band: emerging
-  composite_avg: 15.8
+  composite_avg: 15.5
   composite_band: emerging
-  agent_avg: 8.2
+  agent_avg: 8.7
   agent_band: minimal
-  spread: 5.5
+  spread: 5.4
   rating_scored: 3
   rating_exemplar: 0
   rating_strong: 0
@@ -3601,11 +3696,11 @@ estates:
   strength: 0
   rating: 12.7
   rating_band: emerging
-  composite_avg: 15.7
+  composite_avg: 15.4
   composite_band: emerging
-  agent_avg: 8.2
+  agent_avg: 8.7
   agent_band: minimal
-  spread: 7.1
+  spread: 7.0
   rating_scored: 3
   rating_exemplar: 0
   rating_strong: 0
@@ -3614,10 +3709,10 @@ estates:
   rating_agent_ready: 0
 - slug: airbnb
   name: Airbnb
-  description: Airbnb is the world's leading home-sharing and short-term rental marketplace,
-    connecting hosts who offer accommodations and experiences with guests worldwide.
-    The Airbnb developer platform provides connectivity partners — property management
-    systems, channel managers, and experience operators — with
+  description: Airbnb is a global online marketplace that connects hosts offering
+    unique homes, apartments, and experiences with travelers seeking accommodations
+    worldwide. Through its developer platform, approved partners such as property
+    management systems, channel managers, and experience providers can integrat
   image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/airbnb.png
   member_total: 4
   member_on_network: 4
@@ -3632,43 +3727,12 @@ estates:
   strength: 0
   rating: 12.6
   rating_band: emerging
-  composite_avg: 16.0
+  composite_avg: 15.6
   composite_band: emerging
-  agent_avg: 7.6
+  agent_avg: 8.0
   agent_band: minimal
   spread: 33.6
   rating_scored: 4
-  rating_exemplar: 0
-  rating_strong: 0
-  rating_developing: 0
-  rating_agent_native: 0
-  rating_agent_ready: 0
-- slug: match-group
-  name: Match Group
-  description: Match Group is a leading provider of digital technologies designed
-    to help people make meaningful connections. The company operates a portfolio of
-    dating apps and brands including Tinder, Hinge, Match, Meetic, OkCupid, Pairs,
-    Plenty Of Fish, Azar, Hakuna, and others. Match Group does not publish a u
-  image: https://www.mtch.com/favicon.ico
-  member_total: 3
-  member_on_network: 3
-  api_total: 0
-  tags:
-  - Dating
-  - Consumer Internet
-  - Social
-  - Mobile App
-  - Subscription
-  subfamilies: []
-  strength: 0
-  rating: 12.6
-  rating_band: emerging
-  composite_avg: 15.6
-  composite_band: emerging
-  agent_avg: 8.2
-  agent_band: minimal
-  spread: 11.4
-  rating_scored: 3
   rating_exemplar: 0
   rating_strong: 0
   rating_developing: 0
@@ -3696,43 +3760,11 @@ estates:
   strength: 0
   rating: 12.6
   rating_band: emerging
-  composite_avg: 15.5
+  composite_avg: 15.2
   composite_band: emerging
-  agent_avg: 8.2
+  agent_avg: 8.7
   agent_band: minimal
-  spread: 8.8
-  rating_scored: 3
-  rating_exemplar: 0
-  rating_strong: 0
-  rating_developing: 0
-  rating_agent_native: 0
-  rating_agent_ready: 0
-- slug: cloudmersive
-  name: Cloudmersive
-  description: Cloudmersive, LLC (Pleasanton, California) sells a portfolio of stateless
-    utility APIs — virus and multi-threat scanning, content disarm and reconstruction
-    (CDR), spam, phishing and fraud detection, data loss prevention (DLP), document
-    and data conversion (320 operations), Document AI, OCR, image re
-  image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/cloudmersive.png
-  member_total: 3
-  member_on_network: 3
-  api_total: 4
-  tags:
-  - Barcodes
-  - Conversion
-  - Documents
-  - Image Recognition
-  - Natural-Language
-  - OCR
-  subfamilies: []
-  strength: 0
-  rating: 12.5
-  rating_band: emerging
-  composite_avg: 15.4
-  composite_band: emerging
-  agent_avg: 8.2
-  agent_band: minimal
-  spread: 0.0
+  spread: 9.0
   rating_scored: 3
   rating_exemplar: 0
   rating_strong: 0
@@ -3761,11 +3793,43 @@ estates:
   strength: 0
   rating: 12.5
   rating_band: emerging
-  composite_avg: 15.4
+  composite_avg: 15.1
   composite_band: emerging
-  agent_avg: 8.2
+  agent_avg: 8.7
   agent_band: minimal
-  spread: 8.0
+  spread: 8.5
+  rating_scored: 3
+  rating_exemplar: 0
+  rating_strong: 0
+  rating_developing: 0
+  rating_agent_native: 0
+  rating_agent_ready: 0
+- slug: cloudmersive
+  name: Cloudmersive
+  description: Cloudmersive, LLC (Pleasanton, California) sells a portfolio of stateless
+    utility APIs — virus and multi-threat scanning, content disarm and reconstruction
+    (CDR), spam, phishing and fraud detection, data loss prevention (DLP), document
+    and data conversion (320 operations), Document AI, OCR, image re
+  image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/cloudmersive.png
+  member_total: 3
+  member_on_network: 3
+  api_total: 4
+  tags:
+  - Barcodes
+  - Conversion
+  - Documents
+  - Image Recognition
+  - Natural-Language
+  - OCR
+  subfamilies: []
+  strength: 0
+  rating: 12.4
+  rating_band: emerging
+  composite_avg: 14.8
+  composite_band: emerging
+  agent_avg: 8.7
+  agent_band: minimal
+  spread: 0.0
   rating_scored: 3
   rating_exemplar: 0
   rating_strong: 0
@@ -3791,13 +3855,13 @@ estates:
   - Local Commerce
   subfamilies: []
   strength: 0
-  rating: 12.3
+  rating: 12.4
   rating_band: emerging
-  composite_avg: 15.1
+  composite_avg: 14.8
   composite_band: emerging
-  agent_avg: 8.2
+  agent_avg: 8.7
   agent_band: minimal
-  spread: 3.0
+  spread: 3.1
   rating_scored: 3
   rating_exemplar: 0
   rating_strong: 0
@@ -3821,13 +3885,13 @@ estates:
   - Mortgage
   subfamilies: []
   strength: 0
-  rating: 12.3
+  rating: 12.4
   rating_band: emerging
-  composite_avg: 15.1
+  composite_avg: 14.8
   composite_band: emerging
-  agent_avg: 8.2
+  agent_avg: 8.7
   agent_band: minimal
-  spread: 7.9
+  spread: 8.4
   rating_scored: 3
   rating_exemplar: 0
   rating_strong: 0
@@ -3849,43 +3913,107 @@ estates:
   strength: 0
   rating: 12.2
   rating_band: emerging
-  composite_avg: 14.8
+  composite_avg: 14.5
   composite_band: emerging
-  agent_avg: 8.2
+  agent_avg: 8.7
   agent_band: minimal
-  spread: 0.9
+  spread: 1.0
   rating_scored: 3
   rating_exemplar: 0
   rating_strong: 0
   rating_developing: 0
   rating_agent_native: 0
   rating_agent_ready: 0
-- slug: philips
-  name: Philips
-  description: 'A Dutch multinational health technology company focused on diagnostic
-    imaging, patient monitoring, image-guided therapy, ultrasound, sleep and respiratory
-    care, and connected care solutions. Philips transitioned from a diversified electronics
-    conglomerate to a dedicated healthcare technology leader '
-  image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/philips.png
+- slug: boston-scientific
+  name: Boston Scientific
+  description: 'Boston Scientific is a global medical device manufacturer that develops,
+    manufactures, and markets devices used in interventional medical specialties including
+    interventional cardiology, cardiac rhythm management, electrophysiology, urology,
+    pelvic health, endoscopy, neuromodulation, and peripheral '
+  image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/boston-scientific.png
   member_total: 3
   member_on_network: 3
   api_total: 0
   tags:
-  - Healthcare
   - Medical Devices
-  - Connected Care
-  - Patient Monitoring
-  - HealthSuite
-  - HSDP
+  - Digital Health
+  - Cardiology
+  - Urology
+  - Endoscopy
+  - Neuromodulation
   subfamilies: []
   strength: 0
-  rating: 12.2
+  rating: 12.1
   rating_band: emerging
-  composite_avg: 14.9
+  composite_avg: 14.4
   composite_band: emerging
-  agent_avg: 8.2
+  agent_avg: 8.7
   agent_band: minimal
-  spread: 0.0
+  spread: 2.1
+  rating_scored: 3
+  rating_exemplar: 0
+  rating_strong: 0
+  rating_developing: 0
+  rating_agent_native: 0
+  rating_agent_ready: 0
+- slug: fiserv
+  name: Fiserv
+  description: Fiserv provides commerce, billing and payments solutions for large
+    merchants and corporates, all‑in‑one systems for small businesses, and integrated
+    digital banking platforms for banks, credit unions and large financial institutions.
+    It also offers embedded finance and payment connectivity for finte
+  image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/fiserv.png
+  member_total: 4
+  member_on_network: 4
+  api_total: 0
+  tags:
+  - Banking
+  - Finance
+  - Payments
+  - Wealth Management
+  - Fortune 500
+  - Payment Processing
+  subfamilies: []
+  strength: 0
+  rating: 11.9
+  rating_band: emerging
+  composite_avg: 14.1
+  composite_band: emerging
+  agent_avg: 8.7
+  agent_band: minimal
+  spread: 5.8
+  rating_scored: 3
+  rating_exemplar: 0
+  rating_strong: 0
+  rating_developing: 0
+  rating_agent_native: 0
+  rating_agent_ready: 0
+- slug: marvell-technology
+  name: Marvell Technology
+  description: Marvell Technology, Inc. is a Fortune 500 fabless semiconductor company
+    headquartered in Santa Clara, California. The company designs and develops data
+    infrastructure semiconductor solutions including custom ASICs, data processing
+    units, Ethernet controllers, optical and copper PHYs, switches, and s
+  image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/marvell-technology.png
+  member_total: 5
+  member_on_network: 5
+  api_total: 0
+  tags:
+  - Fortune 500
+  - Semiconductors
+  - Data Infrastructure
+  - Networking
+  - ASIC
+  subfamilies:
+  - Inphi
+  strength: 0
+  rating: 11.8
+  rating_band: emerging
+  composite_avg: 13.8
+  composite_band: emerging
+  agent_avg: 8.7
+  agent_band: minimal
+  spread: 2.9
   rating_scored: 3
   rating_exemplar: 0
   rating_strong: 0
@@ -3913,76 +4041,12 @@ estates:
   strength: 0
   rating: 11.8
   rating_band: emerging
-  composite_avg: 14.2
+  composite_avg: 13.8
   composite_band: emerging
-  agent_avg: 8.2
+  agent_avg: 8.7
   agent_band: minimal
-  spread: 3.2
+  spread: 3.5
   rating_scored: 3
-  rating_exemplar: 0
-  rating_strong: 0
-  rating_developing: 0
-  rating_agent_native: 0
-  rating_agent_ready: 0
-- slug: marvell-technology
-  name: Marvell Technology
-  description: Marvell Technology, Inc. is a Fortune 500 fabless semiconductor company
-    headquartered in Santa Clara, California. The company designs and develops data
-    infrastructure semiconductor solutions including custom ASICs, data processing
-    units, Ethernet controllers, optical and copper PHYs, switches, and s
-  image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/marvell-technology.png
-  member_total: 5
-  member_on_network: 5
-  api_total: 0
-  tags:
-  - Fortune 500
-  - Semiconductors
-  - Data Infrastructure
-  - Networking
-  - ASIC
-  subfamilies:
-  - Inphi
-  strength: 0
-  rating: 11.7
-  rating_band: emerging
-  composite_avg: 14.1
-  composite_band: emerging
-  agent_avg: 8.2
-  agent_band: minimal
-  spread: 2.6
-  rating_scored: 3
-  rating_exemplar: 0
-  rating_strong: 0
-  rating_developing: 0
-  rating_agent_native: 0
-  rating_agent_ready: 0
-- slug: fiserv
-  name: Fiserv
-  description: Fiserv is a global provider of financial services technology solutions,
-    offering a wide range of products and services to help clients in the banking,
-    payments, and wealth management industries.
-  image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/fiserv.png
-  member_total: 6
-  member_on_network: 6
-  api_total: 2
-  tags:
-  - Banking
-  - Finance
-  - Payments
-  - Wealth Management
-  - Fortune 500
-  - Payment Processing
-  subfamilies:
-  - First Data (Fiserv)
-  strength: 0
-  rating: 11.6
-  rating_band: emerging
-  composite_avg: 14.4
-  composite_band: emerging
-  agent_avg: 7.3
-  agent_band: minimal
-  spread: 15.8
-  rating_scored: 5
   rating_exemplar: 0
   rating_strong: 0
   rating_developing: 0
@@ -4002,77 +4066,13 @@ estates:
   - Medical Devices
   subfamilies: []
   strength: 0
-  rating: 11.6
-  rating_band: emerging
-  composite_avg: 14.5
-  composite_band: emerging
-  agent_avg: 7.3
-  agent_band: minimal
-  spread: 8.3
-  rating_scored: 4
-  rating_exemplar: 0
-  rating_strong: 0
-  rating_developing: 0
-  rating_agent_native: 0
-  rating_agent_ready: 0
-- slug: smarty
-  name: Smarty
-  description: Smarty (formerly SmartyStreets) is an address intelligence company
-    that provides REST APIs for US and international address verification, validation,
-    geocoding, and autocomplete at high volume. The platform supports over 210 million
-    US addresses including 20 million non-USPS addresses, delivering up
-  image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/smarty.png
-  member_total: 4
-  member_on_network: 4
-  api_total: 4
-  tags:
-  - Address Verification
-  - Geocoding
-  - Address Autocomplete
-  - ZIP Code
-  - Address Intelligence
-  - Location Data
-  subfamilies: []
-  strength: 0
-  rating: 11.6
-  rating_band: emerging
-  composite_avg: 14.4
-  composite_band: emerging
-  agent_avg: 7.3
-  agent_band: minimal
-  spread: 0.0
-  rating_scored: 4
-  rating_exemplar: 0
-  rating_strong: 0
-  rating_developing: 0
-  rating_agent_native: 0
-  rating_agent_ready: 0
-- slug: openai
-  name: OpenAI
-  description: 'OpenAI publishes a single unversioned REST API at https://api.openai.com/v1
-    covering text and reasoning (Responses, Chat Completions), embeddings, images,
-    audio and speech, video, moderation, file storage, vector stores and file search,
-    containers, batch inference at half price, fine-tuning, evals, '
-  image: https://openai.com/favicon.ico
-  member_total: 4
-  member_on_network: 4
-  api_total: 2
-  tags:
-  - LLM
-  - OpenAI
-  - Artificial Intelligence
-  - Generative AI
-  - Chatbots
-  - Foundation Models
-  subfamilies: []
-  strength: 0
-  rating: 11.5
+  rating: 11.7
   rating_band: emerging
   composite_avg: 14.3
   composite_band: emerging
-  agent_avg: 7.4
+  agent_avg: 7.7
   agent_band: minimal
-  spread: 16.0
+  spread: 8.6
   rating_scored: 4
   rating_exemplar: 0
   rating_strong: 0
@@ -4098,14 +4098,167 @@ estates:
   - Social Media
   subfamilies: []
   strength: 0
-  rating: 11.3
+  rating: 11.5
+  rating_band: emerging
+  composite_avg: 13.7
+  composite_band: emerging
+  agent_avg: 8.3
+  agent_band: minimal
+  spread: 37.0
+  rating_scored: 8
+  rating_exemplar: 0
+  rating_strong: 0
+  rating_developing: 0
+  rating_agent_native: 0
+  rating_agent_ready: 0
+- slug: intel
+  name: Intel
+  description: Discover Intel® Trust Authority, the independent attestation service
+    for securing your confidential computing workloads.
+  image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/intel.png
+  member_total: 8
+  member_on_network: 8
+  api_total: 1
+  tags:
+  - Fortune 100
+  subfamilies: []
+  strength: 0
+  rating: 11.5
+  rating_band: emerging
+  composite_avg: 13.3
+  composite_band: emerging
+  agent_avg: 8.9
+  agent_band: minimal
+  spread: 30.3
+  rating_scored: 8
+  rating_exemplar: 0
+  rating_strong: 0
+  rating_developing: 0
+  rating_agent_native: 0
+  rating_agent_ready: 1
+- slug: openai
+  name: OpenAI
+  description: 'OpenAI publishes a single unversioned REST API at https://api.openai.com/v1
+    covering text and reasoning (Responses, Chat Completions), embeddings, images,
+    audio and speech, video, moderation, file storage, vector stores and file search,
+    containers, batch inference at half price, fine-tuning, evals, '
+  image: https://openai.com/favicon.ico
+  member_total: 4
+  member_on_network: 4
+  api_total: 2
+  tags:
+  - LLM
+  - OpenAI
+  - Artificial Intelligence
+  - Generative AI
+  - Chatbots
+  - Foundation Models
+  subfamilies: []
+  strength: 0
+  rating: 11.5
   rating_band: emerging
   composite_avg: 14.0
   composite_band: emerging
-  agent_avg: 7.2
+  agent_avg: 7.8
   agent_band: minimal
-  spread: 37.2
-  rating_scored: 8
+  spread: 16.4
+  rating_scored: 4
+  rating_exemplar: 0
+  rating_strong: 0
+  rating_developing: 0
+  rating_agent_native: 0
+  rating_agent_ready: 0
+- slug: smarty
+  name: Smarty
+  description: Smarty (formerly SmartyStreets) is an address intelligence company
+    that provides REST APIs for US and international address verification, validation,
+    geocoding, and autocomplete at high volume. The platform supports over 210 million
+    US addresses including 20 million non-USPS addresses, delivering up
+  image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/smarty.png
+  member_total: 4
+  member_on_network: 4
+  api_total: 4
+  tags:
+  - Address Verification
+  - Geocoding
+  - Address Autocomplete
+  - ZIP Code
+  - Address Intelligence
+  - Location Data
+  subfamilies: []
+  strength: 0
+  rating: 11.5
+  rating_band: emerging
+  composite_avg: 14.0
+  composite_band: emerging
+  agent_avg: 7.7
+  agent_band: minimal
+  spread: 0.0
+  rating_scored: 4
+  rating_exemplar: 0
+  rating_strong: 0
+  rating_developing: 0
+  rating_agent_native: 0
+  rating_agent_ready: 0
+- slug: chevron
+  name: Chevron
+  description: Chevron Corporation is one of the world's largest integrated energy
+    companies, with operations across upstream exploration and production, downstream
+    refining and marketing, and the production and transportation of crude oil, natural
+    gas, refined fuels, lubricants, petrochemicals, and renewable fuel
+  image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/chevron.png
+  member_total: 4
+  member_on_network: 4
+  api_total: 0
+  tags:
+  - Caltex
+  - Chemicals
+  - Crude Oil
+  - Downstream
+  - Energy
+  - Fortune 500
+  subfamilies: []
+  strength: 0
+  rating: 11.3
+  rating_band: emerging
+  composite_avg: 13.7
+  composite_band: emerging
+  agent_avg: 7.7
+  agent_band: minimal
+  spread: 5.6
+  rating_scored: 4
+  rating_exemplar: 0
+  rating_strong: 0
+  rating_developing: 0
+  rating_agent_native: 0
+  rating_agent_ready: 0
+- slug: philips
+  name: Philips
+  description: 'A Dutch multinational health technology company focused on diagnostic
+    imaging, patient monitoring, image-guided therapy, ultrasound, sleep and respiratory
+    care, and connected care solutions. Philips transitioned from a diversified electronics
+    conglomerate to a dedicated healthcare technology leader '
+  image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/philips.png
+  member_total: 5
+  member_on_network: 5
+  api_total: 0
+  tags:
+  - Healthcare
+  - Medical Devices
+  - Connected Care
+  - Patient Monitoring
+  - Health Suite
+  - HSDP
+  subfamilies: []
+  strength: 0
+  rating: 11.2
+  rating_band: emerging
+  composite_avg: 14.0
+  composite_band: emerging
+  agent_avg: 6.9
+  agent_band: minimal
+  spread: 14.0
+  rating_scored: 5
   rating_exemplar: 0
   rating_strong: 0
   rating_developing: 0
@@ -4132,69 +4285,12 @@ estates:
   strength: 0
   rating: 11.1
   rating_band: emerging
-  composite_avg: 13.7
+  composite_avg: 13.3
   composite_band: emerging
-  agent_avg: 7.3
+  agent_avg: 7.7
   agent_band: minimal
   spread: 8.9
   rating_scored: 4
-  rating_exemplar: 0
-  rating_strong: 0
-  rating_developing: 0
-  rating_agent_native: 0
-  rating_agent_ready: 0
-- slug: chevron
-  name: Chevron
-  description: Chevron Corporation is one of the world's largest integrated energy
-    companies, with operations across upstream exploration and production, downstream
-    refining and marketing, and the production and transportation of crude oil, natural
-    gas, refined fuels, lubricants, petrochemicals, and renewable fuel
-  image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/chevron.png
-  member_total: 4
-  member_on_network: 4
-  api_total: 0
-  tags:
-  - Caltex
-  - Chemicals
-  - Crude Oil
-  - Downstream
-  - Energy
-  - Fortune 500
-  subfamilies: []
-  strength: 0
-  rating: 11.0
-  rating_band: emerging
-  composite_avg: 13.4
-  composite_band: emerging
-  agent_avg: 7.3
-  agent_band: minimal
-  spread: 1.1
-  rating_scored: 4
-  rating_exemplar: 0
-  rating_strong: 0
-  rating_developing: 0
-  rating_agent_native: 0
-  rating_agent_ready: 0
-- slug: intel
-  name: Intel
-  description: Discover Intel® Trust Authority, the independent attestation service
-    for securing your confidential computing workloads.
-  image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/intel.png
-  member_total: 8
-  member_on_network: 8
-  api_total: 1
-  tags:
-  - Fortune 100
-  subfamilies: []
-  strength: 0
-  rating: 10.7
-  rating_band: emerging
-  composite_avg: 13.3
-  composite_band: emerging
-  agent_avg: 6.8
-  agent_band: minimal
-  spread: 27.2
-  rating_scored: 8
   rating_exemplar: 0
   rating_strong: 0
   rating_developing: 0
@@ -4222,11 +4318,11 @@ estates:
   strength: 0
   rating: 9.3
   rating_band: minimal
-  composite_avg: 12.0
+  composite_avg: 11.9
   composite_band: emerging
-  agent_avg: 5.3
+  agent_avg: 5.5
   agent_band: minimal
-  spread: 19.3
+  spread: 19.4
   rating_scored: 8
   rating_exemplar: 0
   rating_strong: 0
@@ -4254,11 +4350,11 @@ estates:
   strength: 0
   rating: 7.5
   rating_band: minimal
-  composite_avg: 9.3
+  composite_avg: 9.1
   composite_band: minimal
-  agent_avg: 4.7
+  agent_avg: 5.0
   agent_band: minimal
-  spread: 18.6
+  spread: 19.0
   rating_scored: 9
   rating_exemplar: 0
   rating_strong: 0
@@ -4286,9 +4382,9 @@ estates:
   strength: 0
   rating: 6.6
   rating_band: minimal
-  composite_avg: 7.9
+  composite_avg: 7.7
   composite_band: minimal
-  agent_avg: 4.7
+  agent_avg: 5.0
   agent_band: minimal
   spread: 0.0
   rating_scored: 9

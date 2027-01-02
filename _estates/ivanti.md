@@ -6,24 +6,24 @@ description: Ivanti is an IT asset management and security platform providing un
   People & Devices, MDM, ITSM, and Zero-Trust Access, alongside Endpoint Manager APIs for patch and software
   distribution.
 estate_rating:
-  agent_avg: 9.4
+  agent_avg: 9.8
   agent_band: minimal
   agent_native: 0
   agent_raw: 3.0
   agent_ready: 0
   band: emerging
-  best: 37.2
-  composite_avg: 19.4
+  best: 37.5
+  composite_avg: 19.2
   composite_band: emerging
-  composite_raw: 15.1
+  composite_raw: 15.5
   developing: 0
   exemplar: 0
   rating: 15.4
   scored: 3
-  spread: 34.6
+  spread: 34.4
   strength: 0
   strong: 0
-  worst: 2.6
+  worst: 3.1
 estate_root: null
 estate_root_name: null
 image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/ivanti.png
@@ -44,7 +44,7 @@ member_bands:
     name: Pulse
     relationship: product
     score_band: thin
-    score_composite: 37.2
+    score_composite: 37.5
     slug: pulse
     source: declared
   label: Thin
@@ -63,7 +63,7 @@ member_bands:
     name: MobileIron
     relationship: acquisition
     score_band: minimal
-    score_composite: 5.4
+    score_composite: 6.0
     slug: mobileiron
     source: prose
   - &id003
@@ -76,7 +76,7 @@ member_bands:
     name: Cherwell Software
     relationship: acquisition
     score_band: minimal
-    score_composite: 2.6
+    score_composite: 3.1
     slug: cherwell-software
     source: prose
   label: Minimal
@@ -90,7 +90,7 @@ members:
 members_unrated: []
 name: Ivanti
 overview: 'Ivanti publishes its API surface across 3 provider profiles indexed on the APIs.io network,
-  of which 3 carry a rating. The rated members span 34.6 points, from 37.2 down to 2.6.
+  of which 3 carry a rating. The rated members span 34.4 points, from 37.5 down to 3.1.
 
 
   Its highest-rated surfaces are Pulse, MobileIron, Cherwell Software.'

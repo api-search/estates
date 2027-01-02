@@ -1,133 +1,133 @@
 ---
-api_total: 18
+api_total: 49
 category: Estates
 description: APIs and developer resources from Red Hat, a leading provider of enterprise open source solutions
   including Linux, cloud, container, and Kubernetes technologies. Red Hat delivers hybrid cloud solutions,
   open source platforms, and enterprise support, enabling organizations to build, deploy, and manage applications
   across on‑premises, public cloud, and edge environments with a focus on security, automation, and scalability.
 estate_rating:
-  agent_avg: 16.4
+  agent_avg: 17.0
   agent_band: emerging
   agent_native: 0
-  agent_raw: 18.6
-  agent_ready: 2
-  band: emerging
-  best: 66.2
-  composite_avg: 29.8
+  agent_raw: 19.0
+  agent_ready: 3
+  band: thin
+  best: 69.1
+  composite_avg: 31.0
   composite_band: thin
-  composite_raw: 35.3
-  developing: 3
-  exemplar: 0
-  rating: 24.4
-  scored: 7
-  spread: 63.6
-  strength: 5
-  strong: 1
-  worst: 2.6
+  composite_raw: 37.0
+  developing: 0
+  exemplar: 1
+  rating: 25.4
+  scored: 8
+  spread: 66.7
+  strength: 9
+  strong: 3
+  worst: 2.4
 estate_root: ibm
 estate_root_name: IBM
 image: https://www.redhat.com/cms/managed-files/Logo-Red_Hat-A-Standard-RGB.svg
 is_subfamily: true
 layout: estate
 member_bands:
-- band: strong
-  blurb: Solid coverage with minor gaps
+- band: exemplar
+  blurb: Complete, well-documented, and agent-ready
   count: 1
   items:
   - &id001
     acquired: null
     agent_band: agent-ready
-    agent_score: 37.0
+    agent_score: 39.6
     api_count: 5
     api_count_basis: published
     immediate_parent: red-hat
     name: Red Hat Ansible Automation Platform
     relationship: product
-    score_band: strong
-    score_composite: 66.2
+    score_band: exemplar
+    score_composite: 69.1
     slug: red-hat-ansible-automation-platform
     source: declared
-  label: Strong
+  label: Exemplar
   open: true
-- band: developing
-  blurb: Usable, with meaningful gaps to close
+- band: strong
+  blurb: Solid coverage with minor gaps
   count: 3
   items:
   - &id002
     acquired: null
-    agent_band: agent-aware
-    agent_score: 23.9
-    api_count: 2
+    agent_band: agent-ready
+    agent_score: 30.9
+    api_count: 11
     api_count_basis: published
     immediate_parent: red-hat
     name: Red Hat OpenShift
     relationship: product
-    score_band: developing
-    score_composite: 53.9
+    score_band: strong
+    score_composite: 65.5
     slug: red-hat-openshift
     source: declared
   - &id003
     acquired: null
     agent_band: agent-aware
-    agent_score: 23.9
-    api_count: 5
+    agent_score: 26.8
+    api_count: 19
     api_count_basis: published
     immediate_parent: red-hat
     name: Red Hat 3scale
     relationship: product
-    score_band: developing
-    score_composite: 51.0
+    score_band: strong
+    score_composite: 62.2
     slug: red-hat-3scale
     source: declared
   - &id004
     acquired: null
     agent_band: agent-ready
-    agent_score: 29.7
-    api_count: 1
+    agent_score: 32.2
+    api_count: 7
     api_count_basis: published
     immediate_parent: red-hat
     name: Red Hat Enterprise Linux 8
     relationship: product
-    score_band: developing
-    score_composite: 44.8
+    score_band: strong
+    score_composite: 57.7
     slug: red-hat-enterprise-linux-8
     source: declared
-  label: Developing
-  open: false
-- band: emerging
-  blurb: Early or largely undocumented
+  label: Strong
+  open: true
+- band: thin
+  blurb: Limited public surface area
   count: 1
   items:
   - &id005
     acquired: null
     agent_band: agent-aware
-    agent_score: 15.8
-    api_count: 5
+    agent_score: 20.3
+    api_count: 6
     api_count_basis: split
     immediate_parent: red-hat
     name: JBoss
     relationship: subsidiary
-    score_band: emerging
-    score_composite: 25.7
+    score_band: thin
+    score_composite: 31.5
     slug: jboss
     source: prose
-  label: Emerging
+  label: Thin
   open: false
 - band: minimal
   blurb: Almost no public developer surface
-  count: 2
+  count: 3
   items:
   - &id006
     acquired: null
     agent_band: human-only
-    agent_score: 0.0
+    agent_score: 1.9
     api_count: 0
     api_count_basis: split
     immediate_parent: red-hat-openshift
     name: CoreOS
     relationship: product
     score_band: minimal
-    score_composite: 3.2
+    score_composite: 4.9
     slug: coreos
     source: prose
   - &id007
@@ -140,8 +140,21 @@ member_bands:
     name: Qumranet
     relationship: acquisition
     score_band: minimal
-    score_composite: 2.6
+    score_composite: 2.7
     slug: qumranet
+    source: prose
+  - &id008
+    acquired: null
+    agent_band: human-only
+    agent_score: 0.0
+    api_count: 1
+    api_count_basis: split
+    immediate_parent: red-hat
+    name: Neural Magic
+    relationship: acquisition
+    score_band: minimal
+    score_composite: 2.4
+    slug: neural-magic
     source: prose
   label: Minimal
   open: false
@@ -149,7 +162,7 @@ member_bands:
   blurb: Not yet scored
   count: 1
   items:
-  - &id008
+  - &id009
     acquired: null
     agent_band: null
     agent_score: null
@@ -164,8 +177,8 @@ member_bands:
     source: prose
   label: Unrated
   open: false
-member_on_network: 8
-member_total: 8
+member_on_network: 9
+member_total: 9
 members:
 - *id001
 - *id002
@@ -175,10 +188,11 @@ members:
 - *id006
 - *id007
 - *id008
+- *id009
 members_unrated: []
 name: Red Hat
-overview: 'Red Hat publishes its API surface across 8 provider profiles indexed on the APIs.io network,
-  of which 8 carry a rating. The rated members span 63.6 points, from 66.2 down to 2.6.
+overview: 'Red Hat publishes its API surface across 9 provider profiles indexed on the APIs.io network,
+  of which 9 carry a rating. The rated members span 66.7 points, from 69.1 down to 2.4.
 
 
   Its highest-rated surfaces are Red Hat Ansible Automation Platform, Red Hat OpenShift, Red Hat 3scale,
@@ -195,7 +209,7 @@ subfamilies:
   members:
   - name: CoreOS
     score_band: minimal
-    score_composite: 3.2
+    score_composite: 4.9
     slug: coreos
   name: Red Hat OpenShift
   on_network: true

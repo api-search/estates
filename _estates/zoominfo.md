@@ -9,24 +9,24 @@ description: 'ZoomInfo is a B2B go-to-market intelligence platform whose contact
   OAuth-gated Model Context Protocol server at mcp.zoominfo.com and publishes 35 agent skills and a first-party
   CLI that talks to that MCP server rather than to REST.'
 estate_rating:
-  agent_avg: 11.6
+  agent_avg: 12.3
   agent_band: emerging
   agent_native: 0
-  agent_raw: 9.1
-  agent_ready: 0
+  agent_raw: 9.7
+  agent_ready: 1
   band: emerging
-  best: 53.8
-  composite_avg: 21.7
+  best: 53.5
+  composite_avg: 21.3
   composite_band: emerging
-  composite_raw: 21.0
+  composite_raw: 21.2
   developing: 1
   exemplar: 0
   rating: 17.7
   scored: 3
-  spread: 50.6
+  spread: 49.8
   strength: 1
   strong: 0
-  worst: 3.2
+  worst: 3.7
 estate_root: null
 estate_root_name: null
 image: https://www.zoominfo.com/assets/img/zoominfo-logo.png
@@ -39,15 +39,15 @@ member_bands:
   items:
   - &id001
     acquired: null
-    agent_band: agent-aware
-    agent_score: 27.2
+    agent_band: agent-ready
+    agent_score: 29.0
     api_count: 1
     api_count_basis: published
     immediate_parent: zoominfo
     name: Chorus.ai
     relationship: product
     score_band: developing
-    score_composite: 53.8
+    score_composite: 53.5
     slug: chorus-ai
     source: parent-company-property
   label: Developing
@@ -66,7 +66,7 @@ member_bands:
     name: Everstring
     relationship: acquisition
     score_band: minimal
-    score_composite: 6.0
+    score_composite: 6.3
     slug: everstring
     source: prose
   - &id003
@@ -79,7 +79,7 @@ member_bands:
     name: Datanyze *
     relationship: acquisition
     score_band: minimal
-    score_composite: 3.2
+    score_composite: 3.7
     slug: datanyze
     source: prose
   label: Minimal
@@ -93,7 +93,7 @@ members:
 members_unrated: []
 name: ZoomInfo
 overview: 'ZoomInfo publishes its API surface across 3 provider profiles indexed on the APIs.io network,
-  of which 3 carry a rating. The rated members span 50.6 points, from 53.8 down to 3.2.
+  of which 3 carry a rating. The rated members span 49.8 points, from 53.5 down to 3.7.
 
 
   Its highest-rated surfaces are Chorus.ai, Everstring, Datanyze *.'

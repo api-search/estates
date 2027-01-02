@@ -1,26 +1,26 @@
 ---
-api_total: 6
+api_total: 5
 category: Estates
 description: Akamai is a global content delivery network (CDN), cloud services, and cybersecurity company
   that helps organizations deliver fast, reliable, and secure digital experiences. Akamai's intelligent
   edge platform spans over 4,000 locations in 130+ countries, enabling customers to accelerate content
   delivery, protect against cyberattacks, and run cloud applications at the edge of the internet.
 estate_rating:
-  agent_avg: 10.8
+  agent_avg: 10.0
   agent_band: emerging
   agent_native: 0
-  agent_raw: 8.8
-  agent_ready: 0
+  agent_raw: 6.2
+  agent_ready: 1
   band: emerging
-  best: 37.6
-  composite_avg: 17.6
+  best: 32.6
+  composite_avg: 15.5
   composite_band: emerging
-  composite_raw: 13.8
+  composite_raw: 9.6
   developing: 0
   exemplar: 0
-  rating: 14.9
-  scored: 6
-  spread: 37.6
+  rating: 13.3
+  scored: 5
+  spread: 32.6
   strength: 0
   strong: 0
   worst: 0.0
@@ -32,32 +32,19 @@ layout: estate
 member_bands:
 - band: thin
   blurb: Limited public surface area
-  count: 2
+  count: 1
   items:
   - &id001
     acquired: null
-    agent_band: agent-aware
-    agent_score: 27.3
-    api_count: 1
-    api_count_basis: published
-    immediate_parent: akamai
-    name: Akamai API Security
-    relationship: product
-    score_band: thin
-    score_composite: 37.6
-    slug: akamai-api-security
-    source: declared
-  - &id002
-    acquired: null
-    agent_band: agent-aware
-    agent_score: 25.0
+    agent_band: agent-ready
+    agent_score: 30.4
     api_count: 1
     api_count_basis: published
     immediate_parent: akamai
     name: Styra
     relationship: acquisition
     score_band: thin
-    score_composite: 30.7
+    score_composite: 32.6
     slug: styra
     source: prose
   label: Thin
@@ -66,7 +53,7 @@ member_bands:
   blurb: Almost no public developer surface
   count: 4
   items:
-  - &id003
+  - &id002
     acquired: null
     agent_band: human-only
     agent_score: 0.6
@@ -76,10 +63,10 @@ member_bands:
     name: Noname Security
     relationship: product
     score_band: minimal
-    score_composite: 9.4
+    score_composite: 9.9
     slug: noname-security
     source: parent-company-property
-  - &id004
+  - &id003
     acquired: null
     agent_band: human-only
     agent_score: 0.0
@@ -89,10 +76,10 @@ member_bands:
     name: Guardicore
     relationship: product
     score_band: minimal
-    score_composite: 2.6
+    score_composite: 2.9
     slug: guardicore
     source: parent-company-property
-  - &id005
+  - &id004
     acquired: null
     agent_band: human-only
     agent_score: 0.0
@@ -105,7 +92,7 @@ member_bands:
     score_composite: 2.6
     slug: soha-systems
     source: prose
-  - &id006
+  - &id005
     acquired: null
     agent_band: human-only
     agent_score: 0.0
@@ -124,7 +111,7 @@ member_bands:
   blurb: Not yet scored
   count: 1
   items:
-  - &id007
+  - &id006
     acquired: null
     agent_band: null
     agent_score: null
@@ -139,8 +126,8 @@ member_bands:
     source: prose
   label: Unrated
   open: false
-member_on_network: 7
-member_total: 7
+member_on_network: 6
+member_total: 6
 members:
 - *id001
 - *id002
@@ -148,14 +135,13 @@ members:
 - *id004
 - *id005
 - *id006
-- *id007
 members_unrated: []
 name: Akamai
-overview: 'Akamai publishes its API surface across 7 provider profiles indexed on the APIs.io network,
-  of which 7 carry a rating. The rated members span 37.6 points, from 37.6 down to 0.0.
+overview: 'Akamai publishes its API surface across 6 provider profiles indexed on the APIs.io network,
+  of which 6 carry a rating. The rated members span 32.6 points, from 32.6 down to 0.0.
 
 
-  Its highest-rated surfaces are Akamai API Security, Styra, Noname Security, Guardicore, Soha Systems.'
+  Its highest-rated surfaces are Styra, Noname Security, Guardicore, Soha Systems, Instart Logic.'
 parent_provider: akamai
 permalink: /estates/akamai/
 slug: akamai
@@ -171,5 +157,11 @@ tags:
 - Networks
 - Platform
 - Security
+- API Discovery
+- API Security
+- Cloud Security
+- Posture Management
+- Runtime Protection
+- Threat Protection
 title: Akamai
 ---

@@ -7,21 +7,21 @@ description: Autodesk is a global leader in design, engineering, and entertainme
   projects, create digital twins, and integrate sustainability data across Autodesk's product ecosystem
   including AutoCAD, Revit, Inventor, Maya, BIM 360, and Autodesk Construction Cloud.
 estate_rating:
-  agent_avg: 13.7
+  agent_avg: 13.9
   agent_band: emerging
   agent_native: 0
   agent_raw: 13.9
   agent_ready: 3
   band: emerging
-  best: 69.0
-  composite_avg: 26.6
+  best: 72.1
+  composite_avg: 26.8
   composite_band: thin
-  composite_raw: 28.4
+  composite_raw: 29.0
   developing: 2
   exemplar: 1
-  rating: 21.4
+  rating: 21.6
   scored: 12
-  spread: 69.0
+  spread: 72.1
   strength: 5
   strong: 0
   worst: 0.0
@@ -38,14 +38,14 @@ member_bands:
   - &id001
     acquired: null
     agent_band: agent-ready
-    agent_score: 43.0
+    agent_score: 42.6
     api_count: 5
     api_count_basis: published
     immediate_parent: autodesk
     name: Autodesk Construction Cloud
     relationship: product
     score_band: exemplar
-    score_composite: 69.0
+    score_composite: 72.1
     slug: autodesk-construction-cloud
     source: declared
   label: Exemplar
@@ -77,7 +77,7 @@ member_bands:
     name: Autodesk PowerMill
     relationship: product
     score_band: developing
-    score_composite: 42.1
+    score_composite: 43.2
     slug: autodesk-powermill
     source: declared
   label: Developing
@@ -87,6 +87,32 @@ member_bands:
   count: 4
   items:
   - &id004
+    acquired: null
+    agent_band: agent-ready
+    agent_score: 33.3
+    api_count: 8
+    api_count_basis: published
+    immediate_parent: autodesk
+    name: Autodesk Fusion
+    relationship: product
+    score_band: thin
+    score_composite: 36.0
+    slug: autodesk-fusion
+    source: declared
+  - &id005
+    acquired: null
+    agent_band: agent-aware
+    agent_score: 26.1
+    api_count: 2
+    api_count_basis: published
+    immediate_parent: autodesk
+    name: Autodesk BIM 360
+    relationship: product
+    score_band: thin
+    score_composite: 35.2
+    slug: autodesk-bim360
+    source: declared
+  - &id006
     acquired: null
     agent_band: agent-aware
     agent_score: 21.0
@@ -99,20 +125,7 @@ member_bands:
     score_composite: 34.8
     slug: prodsmart
     source: parent-company-property
-  - &id005
-    acquired: null
-    agent_band: agent-ready
-    agent_score: 33.3
-    api_count: 8
-    api_count_basis: published
-    immediate_parent: autodesk
-    name: Autodesk Fusion
-    relationship: product
-    score_band: thin
-    score_composite: 34.7
-    slug: autodesk-fusion
-    source: declared
-  - &id006
+  - &id007
     acquired: null
     agent_band: agent-aware
     agent_score: 10.6
@@ -122,22 +135,9 @@ member_bands:
     name: Buildingconnected
     relationship: product
     score_band: thin
-    score_composite: 34.2
+    score_composite: 31.5
     slug: buildingconnected
     source: prose
-  - &id007
-    acquired: null
-    agent_band: agent-aware
-    agent_score: 26.1
-    api_count: 2
-    api_count_basis: published
-    immediate_parent: autodesk
-    name: Autodesk BIM 360
-    relationship: product
-    score_band: thin
-    score_composite: 33.8
-    slug: autodesk-bim360
-    source: declared
   label: Thin
   open: false
 - band: emerging
@@ -154,7 +154,7 @@ member_bands:
     name: Autodesk Maya
     relationship: product
     score_band: emerging
-    score_composite: 21.2
+    score_composite: 22.3
     slug: autodesk-maya
     source: declared
   - &id009
@@ -167,7 +167,7 @@ member_bands:
     name: IrisVR
     relationship: product
     score_band: emerging
-    score_composite: 13.4
+    score_composite: 13.8
     slug: irisvr
     source: parent-company-property
   label: Emerging
@@ -186,7 +186,7 @@ member_bands:
     name: Reekoh
     relationship: acquisition
     score_band: minimal
-    score_composite: 8.0
+    score_composite: 8.7
     slug: reekoh
     source: prose
   - &id011
@@ -199,7 +199,7 @@ member_bands:
     name: Spacemaker
     relationship: acquisition
     score_band: minimal
-    score_composite: 2.6
+    score_composite: 2.7
     slug: spacemaker
     source: prose
   - &id012
@@ -235,11 +235,11 @@ members:
 members_unrated: []
 name: Autodesk
 overview: 'Autodesk publishes its API surface across 12 provider profiles indexed on the APIs.io network,
-  of which 12 carry a rating. The rated members span 69.0 points, from 69.0 down to 0.0.
+  of which 12 carry a rating. The rated members span 72.1 points, from 72.1 down to 0.0.
 
 
-  Its highest-rated surfaces are Autodesk Construction Cloud, PlanGrid, Autodesk PowerMill, Prodsmart,
-  Autodesk Fusion.'
+  Its highest-rated surfaces are Autodesk Construction Cloud, PlanGrid, Autodesk PowerMill, Autodesk Fusion,
+  Autodesk BIM 360.'
 parent_provider: autodesk
 permalink: /estates/autodesk/
 slug: autodesk
@@ -252,7 +252,7 @@ subfamilies:
   members:
   - name: Buildingconnected
     score_band: thin
-    score_composite: 34.2
+    score_composite: 31.5
     slug: buildingconnected
   name: Autodesk Construction Cloud
   on_network: true

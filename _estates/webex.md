@@ -1,5 +1,5 @@
 ---
-api_total: 6
+api_total: 10
 category: Estates
 description: Cisco Webex is a comprehensive collaboration platform offering APIs for messaging, meetings,
   calling, devices, and contact center workflows. The Webex Developer Platform enables developers to build
@@ -7,24 +7,24 @@ description: Cisco Webex is a comprehensive collaboration platform offering APIs
   OAuth 2.0 authentication and provides separate API surfaces for messaging, video conferencing, cloud
   calling, admin management, and more.
 estate_rating:
-  agent_avg: 17.3
+  agent_avg: 21.9
   agent_band: emerging
   agent_native: 0
-  agent_raw: 21.4
-  agent_ready: 0
+  agent_raw: 29.9
+  agent_ready: 4
   band: thin
-  best: 54.7
-  composite_avg: 30.1
+  best: 59.2
+  composite_avg: 36.0
   composite_band: thin
-  composite_raw: 38.2
-  developing: 1
+  composite_raw: 50.6
+  developing: 4
   exemplar: 0
-  rating: 25.0
+  rating: 30.4
   scored: 5
-  spread: 27.8
-  strength: 3
+  spread: 12.4
+  strength: 6
   strong: 1
-  worst: 26.9
+  worst: 46.8
 estate_root: cisco
 estate_root_name: Cisco
 image: https://developer.webex.com/images/webex-logo.png
@@ -37,53 +37,47 @@ member_bands:
   items:
   - &id001
     acquired: null
-    agent_band: agent-aware
-    agent_score: 23.9
+    agent_band: agent-ready
+    agent_score: 28.6
     api_count: 2
     api_count_basis: published
     immediate_parent: webex
     name: Cisco Expressway
     relationship: product
     score_band: strong
-    score_composite: 54.7
+    score_composite: 59.2
     slug: cisco-expressway
     source: declared
   label: Strong
   open: true
 - band: developing
   blurb: Usable, with meaningful gaps to close
-  count: 1
+  count: 4
   items:
   - &id002
     acquired: null
-    agent_band: agent-aware
-    agent_score: 20.3
-    api_count: 1
+    agent_band: agent-ready
+    agent_score: 34.0
+    api_count: 2
     api_count_basis: published
     immediate_parent: webex
-    name: Cisco Directory Connector
+    name: Cisco Control Hub
     relationship: product
     score_band: developing
-    score_composite: 41.1
-    slug: cisco-directory-connector
+    score_composite: 51.8
+    slug: cisco-control-hub
     source: declared
-  label: Developing
-  open: false
-- band: thin
-  blurb: Limited public surface area
-  count: 3
-  items:
   - &id003
     acquired: null
-    agent_band: agent-aware
-    agent_score: 23.9
-    api_count: 1
+    agent_band: agent-ready
+    agent_score: 32.7
+    api_count: 3
     api_count_basis: published
     immediate_parent: webex
     name: Cisco Webex Meetings
     relationship: product
-    score_band: thin
-    score_composite: 38.6
+    score_band: developing
+    score_composite: 47.9
     slug: cisco-webex-meetings
     source: declared
   - &id004
@@ -93,26 +87,26 @@ member_bands:
     api_count: 1
     api_count_basis: published
     immediate_parent: webex
-    name: Cisco Collaboration Hybrid Solutions
+    name: Cisco Directory Connector
     relationship: product
-    score_band: thin
-    score_composite: 29.7
-    slug: cisco-collaboration-hybrid-solutions
+    score_band: developing
+    score_composite: 47.1
+    slug: cisco-directory-connector
     source: declared
   - &id005
     acquired: null
-    agent_band: agent-aware
-    agent_score: 18.6
-    api_count: 1
+    agent_band: agent-ready
+    agent_score: 34.0
+    api_count: 2
     api_count_basis: published
     immediate_parent: webex
-    name: Cisco Control Hub
+    name: Cisco Collaboration Hybrid Solutions
     relationship: product
-    score_band: thin
-    score_composite: 26.9
-    slug: cisco-control-hub
+    score_band: developing
+    score_composite: 46.8
+    slug: cisco-collaboration-hybrid-solutions
     source: declared
-  label: Thin
+  label: Developing
   open: false
 member_on_network: 5
 member_total: 5
@@ -125,11 +119,11 @@ members:
 members_unrated: []
 name: Webex
 overview: 'Webex publishes its API surface across 5 provider profiles indexed on the APIs.io network,
-  of which 5 carry a rating. The rated members span 27.8 points, from 54.7 down to 26.9.
+  of which 5 carry a rating. The rated members span 12.4 points, from 59.2 down to 46.8.
 
 
-  Its highest-rated surfaces are Cisco Expressway, Cisco Directory Connector, Cisco Webex Meetings, Cisco
-  Collaboration Hybrid Solutions, Cisco Control Hub.'
+  Its highest-rated surfaces are Cisco Expressway, Cisco Control Hub, Cisco Webex Meetings, Cisco Directory
+  Connector, Cisco Collaboration Hybrid Solutions.'
 parent_provider: webex
 permalink: /estates/webex/
 slug: webex

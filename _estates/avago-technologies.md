@@ -11,19 +11,19 @@ description: 'Avago Technologies Limited was the Singapore-headquartered semicon
   with Avago product lines (LSI and Emulex storage controllers, fiber optics, RF) are published today
   by Broadcom and are profiled under the broadcom record.'
 estate_rating:
-  agent_avg: 9.4
+  agent_avg: 9.9
   agent_band: minimal
   agent_native: 0
   agent_raw: 0.0
   agent_ready: 0
   band: emerging
   best: 0.0
-  composite_avg: 15.8
+  composite_avg: 15.3
   composite_band: emerging
   composite_raw: 0.0
   developing: 0
   exemplar: 0
-  rating: 13.2
+  rating: 13.1
   scored: 2
   spread: 0.0
   strength: 0
@@ -31,7 +31,7 @@ estate_rating:
   worst: 0.0
 estate_root: broadcom
 estate_root_name: Broadcom
-image: ''
+image: https://www.broadcom.com/media/blt4ac44e0e6c6d8341/bltc5b68e1455ec0786/6954499867fae30d2f04a43e/brcm_preview_image@72ppi.jpg
 is_subfamily: true
 layout: estate
 member_bands:

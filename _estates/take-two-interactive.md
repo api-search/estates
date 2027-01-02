@@ -10,21 +10,21 @@ description: 'Take-Two Interactive Software, Inc. (NASDAQ: TTWO) is a US interac
   Its developer-surface hosts (docs.take2games.com, dev.take2games.com) redirect every request to a FusionAuth
   SSO login.'
 estate_rating:
-  agent_avg: 5.3
+  agent_avg: 5.5
   agent_band: minimal
   agent_native: 0
   agent_raw: 0.3
   agent_ready: 0
   band: minimal
-  best: 19.3
-  composite_avg: 12.0
+  best: 19.4
+  composite_avg: 11.9
   composite_band: emerging
-  composite_raw: 5.6
+  composite_raw: 5.9
   developing: 0
   exemplar: 0
   rating: 9.3
   scored: 8
-  spread: 19.3
+  spread: 19.4
   strength: 0
   strong: 0
   worst: 0.0
@@ -48,7 +48,7 @@ member_bands:
     name: Rockstar Games
     relationship: subsidiary
     score_band: emerging
-    score_composite: 19.3
+    score_composite: 19.4
     slug: rockstar-games
     source: prose
   - &id002
@@ -61,7 +61,7 @@ member_bands:
     name: Zynga
     relationship: product
     score_band: emerging
-    score_composite: 12.2
+    score_composite: 12.5
     slug: zynga
     source: x-parent-company
   label: Emerging
@@ -80,7 +80,7 @@ member_bands:
     name: Dots
     relationship: acquisition
     score_band: minimal
-    score_composite: 3.0
+    score_composite: 3.4
     slug: dots
     source: prose
   - &id004
@@ -93,7 +93,7 @@ member_bands:
     name: Peak Games
     relationship: acquisition
     score_band: minimal
-    score_composite: 2.7
+    score_composite: 3.2
     slug: peak-games
     source: prose
   - &id005
@@ -106,7 +106,7 @@ member_bands:
     name: naturalmotion
     relationship: product
     score_band: minimal
-    score_composite: 2.6
+    score_composite: 3.1
     slug: naturalmotion
     source: prose
   - &id006
@@ -119,7 +119,7 @@ member_bands:
     name: Small Giant Games
     relationship: acquisition
     score_band: minimal
-    score_composite: 2.6
+    score_composite: 3.1
     slug: small-giant-games
     source: prose
   - &id007
@@ -164,7 +164,7 @@ members:
 members_unrated: []
 name: Take-Two Interactive Software
 overview: 'Take-Two Interactive Software publishes its API surface across 8 provider profiles indexed
-  on the APIs.io network, of which 8 carry a rating. The rated members span 19.3 points, from 19.3 down
+  on the APIs.io network, of which 8 carry a rating. The rated members span 19.4 points, from 19.4 down
   to 0.0.
 
 
@@ -181,15 +181,15 @@ subfamilies:
   members:
   - name: Peak Games
     score_band: minimal
-    score_composite: 2.7
+    score_composite: 3.2
     slug: peak-games
   - name: naturalmotion
     score_band: minimal
-    score_composite: 2.6
+    score_composite: 3.1
     slug: naturalmotion
   - name: Small Giant Games
     score_band: minimal
-    score_composite: 2.6
+    score_composite: 3.1
     slug: small-giant-games
   - name: Storemaven
     score_band: minimal

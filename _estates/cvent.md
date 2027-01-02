@@ -10,24 +10,24 @@ description: Cvent is a leading meetings, events, and hospitality technology pro
   integrations. The developer portal at developers.cvent.com hosts API references, guides, OpenAPI downloads,
   webhooks, SSO, custom widgets, white-label, and integration documentation.
 estate_rating:
-  agent_avg: 21.0
+  agent_avg: 20.9
   agent_band: emerging
   agent_native: 0
-  agent_raw: 25.9
-  agent_ready: 3
+  agent_raw: 25.3
+  agent_ready: 4
   band: thin
-  best: 73.6
-  composite_avg: 36.1
+  best: 71.0
+  composite_avg: 35.6
   composite_band: thin
-  composite_raw: 44.9
+  composite_raw: 44.5
   developing: 0
   exemplar: 2
-  rating: 30.1
+  rating: 29.7
   scored: 8
-  spread: 67.2
+  spread: 64.2
   strength: 10
   strong: 2
-  worst: 6.4
+  worst: 6.8
 estate_root: null
 estate_root_name: null
 image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/cvent.png
@@ -41,27 +41,27 @@ member_bands:
   - &id001
     acquired: null
     agent_band: agent-ready
-    agent_score: 46.5
+    agent_score: 49.0
     api_count: 2
     api_count_basis: published
     immediate_parent: cvent
     name: Cvent Registration
     relationship: product
     score_band: exemplar
-    score_composite: 73.6
+    score_composite: 71.0
     slug: cvent-registration
     source: declared
   - &id002
     acquired: null
     agent_band: agent-ready
-    agent_score: 49.7
+    agent_score: 52.2
     api_count: 2
     api_count_basis: published
     immediate_parent: cvent
     name: Cvent Event Cloud
     relationship: product
     score_band: exemplar
-    score_composite: 66.6
+    score_composite: 66.9
     slug: cvent-event-cloud
     source: declared
   label: Exemplar
@@ -73,28 +73,28 @@ member_bands:
   - &id003
     acquired: null
     agent_band: agent-ready
-    agent_score: 56.0
-    api_count: 17
-    api_count_basis: published
-    immediate_parent: cvent
-    name: Cvent Hospitality Cloud
-    relationship: product
-    score_band: strong
-    score_composite: 64.0
-    slug: cvent-hospitality-cloud
-    source: declared
-  - &id004
-    acquired: null
-    agent_band: agent-aware
-    agent_score: 27.1
+    agent_score: 28.9
     api_count: 1
     api_count_basis: published
     immediate_parent: cvent
     name: Cvent Social Tables
     relationship: product
     score_band: strong
-    score_composite: 63.3
+    score_composite: 64.1
     slug: cvent-social-tables
+    source: declared
+  - &id004
+    acquired: null
+    agent_band: agent-ready
+    agent_score: 58.4
+    api_count: 17
+    api_count_basis: published
+    immediate_parent: cvent
+    name: Cvent Hospitality Cloud
+    relationship: product
+    score_band: strong
+    score_composite: 61.5
+    slug: cvent-hospitality-cloud
     source: declared
   label: Strong
   open: true
@@ -104,8 +104,8 @@ member_bands:
   items:
   - &id005
     acquired: null
-    agent_band: agent-aware
-    agent_score: 17.3
+    agent_band: human-only
+    agent_score: 4.9
     api_count: 0
     api_count_basis: split
     immediate_parent: cvent
@@ -125,7 +125,7 @@ member_bands:
     name: Jifflenow
     relationship: product
     score_band: thin
-    score_composite: 33.4
+    score_composite: 33.5
     slug: jifflenow
     source: prose
   label: Thin
@@ -137,14 +137,14 @@ member_bands:
   - &id007
     acquired: null
     agent_band: human-only
-    agent_score: 0.0
+    agent_score: 1.3
     api_count: 0
     api_count_basis: split
     immediate_parent: cvent
     name: DoubleDutch
     relationship: product
     score_band: emerging
-    score_composite: 13.4
+    score_composite: 13.8
     slug: doubledutch
     source: parent-company-property
   label: Emerging
@@ -156,14 +156,14 @@ member_bands:
   - &id008
     acquired: null
     agent_band: human-only
-    agent_score: 3.0
+    agent_score: 0.0
     api_count: 0
     api_count_basis: split
     immediate_parent: cvent
     name: Prismm
     relationship: product
     score_band: minimal
-    score_composite: 6.4
+    score_composite: 6.8
     slug: prismm
     source: prose
   label: Minimal
@@ -182,11 +182,11 @@ members:
 members_unrated: []
 name: Cvent
 overview: 'Cvent publishes its API surface across 8 provider profiles indexed on the APIs.io network,
-  of which 8 carry a rating. The rated members span 67.2 points, from 73.6 down to 6.4.
+  of which 8 carry a rating. The rated members span 64.2 points, from 71.0 down to 6.8.
 
 
-  Its highest-rated surfaces are Cvent Registration, Cvent Event Cloud, Cvent Hospitality Cloud, Cvent
-  Social Tables, Cvent Community.'
+  Its highest-rated surfaces are Cvent Registration, Cvent Event Cloud, Cvent Social Tables, Cvent Hospitality
+  Cloud, Cvent Community.'
 parent_provider: cvent
 permalink: /estates/cvent/
 slug: cvent

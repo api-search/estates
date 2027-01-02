@@ -1,5 +1,5 @@
 ---
-api_total: 8
+api_total: 10
 category: Estates
 description: Nokia (Nokia Oyj) is a Finnish multinational telecommunications, information technology,
   and consumer electronics corporation headquartered in Espoo, Finland. Nokia is a leading vendor of carrier-grade
@@ -15,21 +15,21 @@ description: Nokia (Nokia Oyj) is a Finnish multinational telecommunications, in
   the Bell Labs research division, and a broad open-source presence (600+ GitHub repos) including TTCN-3
   tooling (ntt), Corteca CLI, Moler test framework, and YANG models.
 estate_rating:
-  agent_avg: 11.3
+  agent_avg: 10.7
   agent_band: emerging
   agent_native: 0
-  agent_raw: 9.8
+  agent_raw: 8.3
   agent_ready: 1
   band: emerging
-  best: 39.5
-  composite_avg: 18.2
+  best: 46.4
+  composite_avg: 17.1
   composite_band: emerging
-  composite_raw: 15.0
+  composite_raw: 14.0
   developing: 1
   exemplar: 0
-  rating: 15.4
-  scored: 6
-  spread: 39.5
+  rating: 14.5
+  scored: 7
+  spread: 46.4
   strength: 1
   strong: 0
   worst: 0.0
@@ -46,14 +46,14 @@ member_bands:
   - &id001
     acquired: 2024
     agent_band: agent-ready
-    agent_score: 32.6
+    agent_score: 32.1
     api_count: 6
     api_count_basis: published
     immediate_parent: nokia-corp
     name: RapidAPI
     relationship: acquisition
     score_band: developing
-    score_composite: 39.5
+    score_composite: 46.4
     slug: rapidapi
     source: declared
   label: Developing
@@ -91,14 +91,14 @@ member_bands:
     name: Infinera
     relationship: acquisition
     score_band: emerging
-    score_composite: 18.1
+    score_composite: 18.2
     slug: infinera
     source: declared
   label: Emerging
   open: false
 - band: minimal
   blurb: Almost no public developer surface
-  count: 3
+  count: 4
   items:
   - &id004
     acquired: 2016
@@ -110,10 +110,23 @@ member_bands:
     name: Alcatel-lucent
     relationship: acquisition
     score_band: minimal
-    score_composite: 1.8
+    score_composite: 2.1
     slug: alcatel-lucent
     source: declared
   - &id005
+    acquired: null
+    agent_band: human-only
+    agent_score: 0.0
+    api_count: 0
+    api_count_basis: split
+    immediate_parent: nokia-corp
+    name: Nokia Bell Labs
+    relationship: product
+    score_band: minimal
+    score_composite: 1.3
+    slug: nokia-bell-labs
+    source: prose
+  - &id006
     acquired: 2000
     agent_band: human-only
     agent_score: 0.0
@@ -126,11 +139,11 @@ member_bands:
     score_composite: 0.0
     slug: network-alchemy
     source: declared
-  - &id006
+  - &id007
     acquired: null
     agent_band: human-only
     agent_score: 0.0
-    api_count: 1
+    api_count: 3
     api_count_basis: split
     immediate_parent: alcatel-lucent
     name: ProgrammableWeb
@@ -145,7 +158,7 @@ member_bands:
   blurb: Not yet scored
   count: 1
   items:
-  - &id007
+  - &id008
     acquired: 2016
     agent_band: null
     agent_score: null
@@ -160,8 +173,8 @@ member_bands:
     source: declared
   label: Unrated
   open: false
-member_on_network: 7
-member_total: 7
+member_on_network: 8
+member_total: 8
 members:
 - *id001
 - *id002
@@ -170,13 +183,14 @@ members:
 - *id005
 - *id006
 - *id007
+- *id008
 members_unrated: []
 name: Nokia
-overview: 'Nokia publishes its API surface across 7 provider profiles indexed on the APIs.io network,
-  of which 7 carry a rating. The rated members span 39.5 points, from 39.5 down to 0.0.
+overview: 'Nokia publishes its API surface across 8 provider profiles indexed on the APIs.io network,
+  of which 8 carry a rating. The rated members span 46.4 points, from 46.4 down to 0.0.
 
 
-  Its highest-rated surfaces are RapidAPI, Nokia NetAct, Infinera, Alcatel-lucent, Network Alchemy.'
+  Its highest-rated surfaces are RapidAPI, Nokia NetAct, Infinera, Alcatel-lucent, Nokia Bell Labs.'
 parent_provider: nokia-corp
 permalink: /estates/nokia-corp/
 slug: nokia-corp

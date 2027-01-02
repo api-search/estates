@@ -11,24 +11,24 @@ description: 'Proofpoint is an enterprise cybersecurity company focused on human
   public HTML and every one of them is credential-gated at runtime; Proofpoint publishes no OpenAPI, AsyncAPI,
   GraphQL or MCP contract for any of them.'
 estate_rating:
-  agent_avg: 10.4
+  agent_avg: 10.7
   agent_band: emerging
   agent_native: 0
-  agent_raw: 6.9
+  agent_raw: 6.8
   agent_ready: 0
   band: emerging
-  best: 32.9
+  best: 34.4
   composite_avg: 17.7
   composite_band: emerging
-  composite_raw: 12.2
+  composite_raw: 12.9
   developing: 0
   exemplar: 0
-  rating: 14.8
+  rating: 14.9
   scored: 4
-  spread: 30.3
+  spread: 31.3
   strength: 0
   strong: 0
-  worst: 2.6
+  worst: 3.1
 estate_root: null
 estate_root_name: null
 image: https://kinlane-productions2.s3.amazonaws.com/api-evangelist-site/company-logos/proofpoint.png
@@ -42,14 +42,14 @@ member_bands:
   - &id001
     acquired: null
     agent_band: agent-aware
-    agent_score: 27.5
+    agent_score: 27.0
     api_count: 1
     api_count_basis: published
     immediate_parent: proofpoint
     name: Tessian
     relationship: product
     score_band: thin
-    score_composite: 32.9
+    score_composite: 34.4
     slug: tessian
     source: prose
   label: Thin
@@ -68,7 +68,7 @@ member_bands:
     name: ObserveIT (Proofpoint)
     relationship: acquisition
     score_band: minimal
-    score_composite: 10.6
+    score_composite: 11.1
     slug: observeit-proofpoint
     source: declared
   - &id003
@@ -81,7 +81,7 @@ member_bands:
     name: Illusive Networks
     relationship: acquisition
     score_band: minimal
-    score_composite: 2.6
+    score_composite: 3.2
     slug: illusive-networks
     source: declared
   - &id004
@@ -94,7 +94,7 @@ member_bands:
     name: Normalyze
     relationship: acquisition
     score_band: minimal
-    score_composite: 2.6
+    score_composite: 3.1
     slug: normalyze
     source: prose
   label: Minimal
@@ -109,7 +109,7 @@ members:
 members_unrated: []
 name: Proofpoint
 overview: 'Proofpoint publishes its API surface across 4 provider profiles indexed on the APIs.io network,
-  of which 4 carry a rating. The rated members span 30.3 points, from 32.9 down to 2.6.
+  of which 4 carry a rating. The rated members span 31.3 points, from 34.4 down to 3.1.
 
 
   Its highest-rated surfaces are Tessian, ObserveIT (Proofpoint), Illusive Networks, Normalyze.'

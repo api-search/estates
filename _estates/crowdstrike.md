@@ -11,24 +11,24 @@ description: 'CrowdStrike is a US cybersecurity company and Fortune 1000 constit
   for building Foundry apps. CrowdStrike does not publish an OpenAPI document, and API access requires
   a Falcon subscription — the API itself is included in every paid bundle.'
 estate_rating:
-  agent_avg: 10.1
+  agent_avg: 10.8
   agent_band: emerging
   agent_native: 0
-  agent_raw: 2.5
+  agent_raw: 3.1
   agent_ready: 0
   band: emerging
   best: 28.1
-  composite_avg: 23.6
+  composite_avg: 23.0
   composite_band: emerging
-  composite_raw: 27.2
+  composite_raw: 27.1
   developing: 0
   exemplar: 0
-  rating: 18.2
+  rating: 18.1
   scored: 2
-  spread: 1.7
+  spread: 2.1
   strength: 0
   strong: 0
-  worst: 26.4
+  worst: 26.0
 estate_root: null
 estate_root_name: null
 image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/crowdstrike.png
@@ -37,7 +37,7 @@ layout: estate
 member_bands:
 - band: thin
   blurb: Limited public surface area
-  count: 2
+  count: 1
   items:
   - &id001
     acquired: 2024
@@ -52,20 +52,26 @@ member_bands:
     score_composite: 28.1
     slug: adaptive-shield
     source: declared
+  label: Thin
+  open: false
+- band: emerging
+  blurb: Early or largely undocumented
+  count: 1
+  items:
   - &id002
     acquired: null
     agent_band: human-only
-    agent_score: 0.0
+    agent_score: 1.3
     api_count: 1
     api_count_basis: split
     immediate_parent: crowdstrike
     name: Humio
     relationship: product
-    score_band: thin
-    score_composite: 26.4
+    score_band: emerging
+    score_composite: 26.0
     slug: humio
     source: parent-company-property
-  label: Thin
+  label: Emerging
   open: false
 - band: unrated
   blurb: Not yet scored
@@ -95,7 +101,7 @@ members:
 members_unrated: []
 name: CrowdStrike
 overview: 'CrowdStrike publishes its API surface across 3 provider profiles indexed on the APIs.io network,
-  of which 3 carry a rating. The rated members span 1.7 points, from 28.1 down to 26.4.
+  of which 3 carry a rating. The rated members span 2.1 points, from 28.1 down to 26.0.
 
 
   Its highest-rated surfaces are Adaptive Shield, Humio, Bionic Stork.'

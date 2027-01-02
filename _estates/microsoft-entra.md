@@ -1,5 +1,5 @@
 ---
-api_total: 15
+api_total: 14
 category: Estates
 description: Microsoft Entra (formerly Azure Active Directory) is Microsoft's family of identity and network
   access products, providing authentication, authorization, directory, identity governance, external identities,
@@ -7,24 +7,24 @@ description: Microsoft Entra (formerly Azure Active Directory) is Microsoft's fa
   the Microsoft identity platform (OAuth 2.0 / OpenID Connect) and a hosted MCP server for enterprise
   data.
 estate_rating:
-  agent_avg: 24.2
+  agent_avg: 24.9
   agent_band: emerging
   agent_native: 0
-  agent_raw: 42.4
+  agent_raw: 43.3
   agent_ready: 3
   band: thin
-  best: 85.1
-  composite_avg: 41.9
+  best: 85.4
+  composite_avg: 42.1
   composite_band: developing
-  composite_raw: 74.8
+  composite_raw: 76.6
   developing: 0
   exemplar: 3
-  rating: 34.8
+  rating: 35.2
   scored: 3
-  spread: 17.0
+  spread: 14.5
   strength: 9
   strong: 0
-  worst: 68.1
+  worst: 70.9
 estate_root: microsoft
 estate_root_name: Microsoft
 image: https://www.microsoft.com/en-us/security/content/dam/microsoft/final/security/includes/microsoft-entra-logo.svg
@@ -38,40 +38,40 @@ member_bands:
   - &id001
     acquired: null
     agent_band: agent-ready
-    agent_score: 59.8
+    agent_score: 59.5
     api_count: 10
     api_count_basis: published
     immediate_parent: microsoft-entra
     name: Microsoft Entra ID (formerly Azure AD)
     relationship: product
     score_band: exemplar
-    score_composite: 85.1
+    score_composite: 85.4
     slug: azure-ad
     source: declared
   - &id002
     acquired: null
     agent_band: agent-ready
-    agent_score: 38.4
+    agent_score: 37.4
     api_count: 3
     api_count_basis: published
     immediate_parent: microsoft-entra
     name: Microsoft Active Directory
     relationship: product
     score_band: exemplar
-    score_composite: 71.3
+    score_composite: 73.5
     slug: active-directory
     source: declared
   - &id003
     acquired: null
     agent_band: agent-ready
-    agent_score: 29.1
-    api_count: 2
+    agent_score: 32.9
+    api_count: 1
     api_count_basis: published
     immediate_parent: microsoft-entra
     name: Microsoft Intune
     relationship: product
     score_band: exemplar
-    score_composite: 68.1
+    score_composite: 70.9
     slug: microsoft-intune
     source: declared
   label: Exemplar
@@ -85,7 +85,7 @@ members:
 members_unrated: []
 name: Microsoft Entra
 overview: 'Microsoft Entra publishes its API surface across 3 provider profiles indexed on the APIs.io
-  network, of which 3 carry a rating. The rated members span 17.0 points, from 85.1 down to 68.1.
+  network, of which 3 carry a rating. The rated members span 14.5 points, from 85.4 down to 70.9.
 
 
   Its highest-rated surfaces are Microsoft Entra ID (formerly Azure AD), Microsoft Active Directory, Microsoft

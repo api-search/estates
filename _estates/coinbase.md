@@ -9,24 +9,24 @@ description: Coinbase is a leading cryptocurrency platform providing trading, cu
   using API keys with HMAC-SHA256 signatures (Advanced Trade, Exchange) or JWT bearer tokens (Prime, CDP),
   with WebSocket and FIX feeds available for low-latency market data and order management.
 estate_rating:
-  agent_avg: 9.5
-  agent_band: minimal
+  agent_avg: 10.0
+  agent_band: emerging
   agent_native: 0
   agent_raw: 0.3
   agent_ready: 0
   band: emerging
-  best: 2.6
-  composite_avg: 16.4
+  best: 3.1
+  composite_avg: 16.1
   composite_band: emerging
-  composite_raw: 2.2
+  composite_raw: 2.8
   developing: 0
   exemplar: 0
-  rating: 13.6
+  rating: 13.7
   scored: 2
   spread: 0.7
   strength: 0
   strong: 0
-  worst: 1.9
+  worst: 2.4
 estate_root: null
 estate_root_name: null
 image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/coinbase.png
@@ -47,7 +47,7 @@ member_bands:
     name: Bison Trails
     relationship: acquisition
     score_band: minimal
-    score_composite: 2.6
+    score_composite: 3.1
     slug: bison-trails
     source: prose
   - &id002
@@ -60,7 +60,7 @@ member_bands:
     name: Earn
     relationship: acquisition
     score_band: minimal
-    score_composite: 1.9
+    score_composite: 2.4
     slug: earn
     source: prose
   label: Minimal
@@ -93,7 +93,7 @@ members:
 members_unrated: []
 name: Coinbase
 overview: 'Coinbase publishes its API surface across 3 provider profiles indexed on the APIs.io network,
-  of which 3 carry a rating. The rated members span 0.7 points, from 2.6 down to 1.9.
+  of which 3 carry a rating. The rated members span 0.7 points, from 3.1 down to 2.4.
 
 
   Its highest-rated surfaces are Bison Trails, Earn, Azarus.'

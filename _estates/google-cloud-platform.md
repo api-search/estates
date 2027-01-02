@@ -1,129 +1,168 @@
 ---
-api_total: 296
+api_total: 302
 category: Estates
 description: Google Cloud Platform enables developers to build, test, and deploy applications on Google's
   highly-scalable and reliable infrastructure.
 estate_rating:
-  agent_avg: 34.5
+  agent_avg: 36.2
   agent_band: thin
   agent_native: 1
-  agent_raw: 36.1
-  agent_ready: 67
+  agent_raw: 37.8
+  agent_ready: 68
   band: developing
-  best: 76.2
-  composite_avg: 61.7
+  best: 78.6
+  composite_avg: 66.4
   composite_band: strong
-  composite_raw: 64.6
-  developing: 3
-  exemplar: 30
-  rating: 50.8
+  composite_raw: 69.6
+  developing: 1
+  exemplar: 60
+  rating: 54.3
   scored: 70
-  spread: 51.7
-  strength: 165
-  strong: 36
-  worst: 24.5
+  spread: 53.0
+  strength: 197
+  strong: 8
+  worst: 25.6
 estate_root: google
 estate_root_name: Google
-image: ''
+image: https://cloud.google.com/_static/cloud/images/social-icon-google-cloud-1200-630.png
 is_subfamily: true
 layout: estate
 member_bands:
 - band: exemplar
   blurb: Complete, well-documented, and agent-ready
-  count: 30
+  count: 60
   items:
   - &id001
     acquired: null
     agent_band: agent-ready
-    agent_score: 49.5
-    api_count: 3
-    api_count_basis: published
-    immediate_parent: google-cloud-platform
-    name: Google Cloud Logging
-    relationship: product
-    score_band: exemplar
-    score_composite: 76.2
-    slug: google-cloud-logging
-    source: declared
-  - &id002
-    acquired: null
-    agent_band: agent-ready
-    agent_score: 35.4
-    api_count: 2
-    api_count_basis: split
-    immediate_parent: google-cloud-platform
-    name: Google Dialogflow
-    relationship: product
-    score_band: exemplar
-    score_composite: 74.7
-    slug: google-dialogflow
-    source: declared
-  - &id003
-    acquired: null
-    agent_band: agent-ready
-    agent_score: 40.7
-    api_count: 4
-    api_count_basis: published
-    immediate_parent: google-cloud-platform
-    name: Google Cloud Dataflow
-    relationship: product
-    score_band: exemplar
-    score_composite: 74.3
-    slug: google-cloud-dataflow
-    source: declared
-  - &id004
-    acquired: null
-    agent_band: agent-ready
-    agent_score: 45.1
+    agent_score: 51.0
     api_count: 13
     api_count_basis: published
     immediate_parent: google-cloud-platform
     name: Google Cloud Storage
     relationship: product
     score_band: exemplar
-    score_composite: 74.1
+    score_composite: 78.6
     slug: gcp-cloud-storage
+    source: declared
+  - &id002
+    acquired: null
+    agent_band: agent-ready
+    agent_score: 50.6
+    api_count: 3
+    api_count_basis: published
+    immediate_parent: google-cloud-platform
+    name: Google Cloud Logging
+    relationship: product
+    score_band: exemplar
+    score_composite: 78.5
+    slug: google-cloud-logging
+    source: declared
+  - &id003
+    acquired: null
+    agent_band: agent-ready
+    agent_score: 40.8
+    api_count: 4
+    api_count_basis: published
+    immediate_parent: google-cloud-platform
+    name: Google Cloud Dataflow
+    relationship: product
+    score_band: exemplar
+    score_composite: 77.9
+    slug: google-cloud-dataflow
+    source: declared
+  - &id004
+    acquired: null
+    agent_band: agent-ready
+    agent_score: 35.6
+    api_count: 4
+    api_count_basis: split
+    immediate_parent: google-cloud-platform
+    name: Google Cloud Composer
+    relationship: product
+    score_band: exemplar
+    score_composite: 77.5
+    slug: google-cloud-composer
     source: declared
   - &id005
     acquired: null
     agent_band: agent-ready
-    agent_score: 34.9
+    agent_score: 35.2
+    api_count: 2
+    api_count_basis: split
+    immediate_parent: google-cloud-platform
+    name: Google Dialogflow
+    relationship: product
+    score_band: exemplar
+    score_composite: 75.7
+    slug: google-dialogflow
+    source: declared
+  - &id006
+    acquired: null
+    agent_band: agent-ready
+    agent_score: 36.8
     api_count: 1
     api_count_basis: split
     immediate_parent: google-cloud-platform
     name: Google Cloud API Gateway
     relationship: product
     score_band: exemplar
-    score_composite: 71.8
+    score_composite: 75.6
     slug: google-cloud-api-gateway
     source: declared
-  - &id006
+  - &id007
     acquired: null
     agent_band: agent-ready
-    agent_score: 34.8
+    agent_score: 36.2
     api_count: 5
     api_count_basis: published
     immediate_parent: google-cloud-platform
     name: Google Cloud KMS
     relationship: product
     score_band: exemplar
-    score_composite: 70.9
+    score_composite: 74.9
     slug: google-cloud-kms
     source: declared
-  - &id007
+  - &id008
     acquired: null
     agent_band: agent-ready
-    agent_score: 36.1
+    agent_score: 35.9
     api_count: 2
     api_count_basis: published
     immediate_parent: google-cloud-platform
     name: Google Cloud Dataproc
     relationship: product
     score_band: exemplar
-    score_composite: 70.4
+    score_composite: 74.6
     slug: google-cloud-dataproc
     source: declared
-  - &id008
+  - &id009
+    acquired: null
+    agent_band: agent-ready
+    agent_score: 37.8
+    api_count: 1
+    api_count_basis: split
+    immediate_parent: google-cloud-platform
+    name: Google Cloud Batch
+    relationship: product
+    score_band: exemplar
+    score_composite: 74.5
+    slug: google-cloud-batch
+    source: declared
+  - &id010
+    acquired: null
+    agent_band: agent-ready
+    agent_score: 35.2
+    api_count: 5
+    api_count_basis: split
+    immediate_parent: google-cloud-platform
+    name: Google Cloud Vision
+    relationship: product
+    score_band: exemplar
+    score_composite: 74.5
+    slug: google-cloud-vision
+    source: declared
+  - &id011
     acquired: null
     agent_band: agent-ready
     agent_score: 33.7
@@ -133,812 +172,773 @@ member_bands:
     name: Google Cloud Secret Manager
     relationship: product
     score_band: exemplar
-    score_composite: 70.1
+    score_composite: 74.3
     slug: google-cloud-secret-manager
     source: declared
-  - &id009
+  - &id012
     acquired: null
     agent_band: agent-ready
-    agent_score: 33.7
-    api_count: 5
+    agent_score: 42.1
+    api_count: 3
     api_count_basis: split
     immediate_parent: google-cloud-platform
-    name: Google Cloud Vision
+    name: Google Dataplex
     relationship: product
     score_band: exemplar
-    score_composite: 70.0
-    slug: google-cloud-vision
+    score_composite: 74.0
+    slug: google-dataplex
     source: declared
-  - &id010
+  - &id013
     acquired: null
     agent_band: agent-ready
-    agent_score: 34.9
-    api_count: 7
+    agent_score: 42.5
+    api_count: 4
     api_count_basis: published
     immediate_parent: google-cloud-platform
-    name: Google Cloud DNS
+    name: Google Cloud Pub/Sub
     relationship: product
     score_band: exemplar
-    score_composite: 69.9
-    slug: google-cloud-dns
+    score_composite: 73.7
+    slug: google-cloud-pubsub
     source: declared
-  - &id011
+  - &id014
     acquired: null
     agent_band: agent-ready
-    agent_score: 34.9
+    agent_score: 37.4
     api_count: 3
     api_count_basis: split
     immediate_parent: google-cloud-platform
     name: Google Cloud Video Intelligence
     relationship: product
     score_band: exemplar
-    score_composite: 69.5
+    score_composite: 73.7
     slug: google-cloud-video-intelligence
     source: declared
-  - &id012
+  - &id015
     acquired: null
     agent_band: agent-ready
-    agent_score: 36.6
+    agent_score: 35.6
+    api_count: 2
+    api_count_basis: split
+    immediate_parent: google-cloud-platform
+    name: Google Cloud App Engine
+    relationship: product
+    score_band: exemplar
+    score_composite: 73.3
+    slug: google-cloud-app-engine
+    source: declared
+  - &id016
+    acquired: null
+    agent_band: agent-ready
+    agent_score: 36.8
+    api_count: 7
+    api_count_basis: published
+    immediate_parent: google-cloud-platform
+    name: Google Cloud DNS
+    relationship: product
+    score_band: exemplar
+    score_composite: 73.3
+    slug: google-cloud-dns
+    source: declared
+  - &id017
+    acquired: null
+    agent_band: agent-ready
+    agent_score: 36.1
     api_count: 1
     api_count_basis: split
     immediate_parent: google-cloud-platform
-    name: Google Cloud Batch
+    name: Google Cloud Natural Language
     relationship: product
     score_band: exemplar
-    score_composite: 69.4
-    slug: google-cloud-batch
+    score_composite: 73.3
+    slug: google-cloud-natural-language
     source: declared
-  - &id013
+  - &id018
     acquired: null
     agent_band: agent-ready
-    agent_score: 33.8
+    agent_score: 34.2
     api_count: 3
     api_count_basis: split
     immediate_parent: google-cloud-platform
     name: Google Cloud Speech-To-Text
     relationship: product
     score_band: exemplar
-    score_composite: 68.9
+    score_composite: 73.3
     slug: google-cloud-speech-to-text
     source: declared
-  - &id014
-    acquired: null
-    agent_band: agent-ready
-    agent_score: 37.0
-    api_count: 5
-    api_count_basis: published
-    immediate_parent: google-cloud-platform
-    name: Google Cloud Security Command Center
-    relationship: product
-    score_band: exemplar
-    score_composite: 68.6
-    slug: google-cloud-security-command-center
-    source: declared
-  - &id015
-    acquired: null
-    agent_band: agent-ready
-    agent_score: 35.8
-    api_count: 4
-    api_count_basis: split
-    immediate_parent: google-cloud-platform
-    name: Google Cloud Text-To-Speech
-    relationship: product
-    score_band: exemplar
-    score_composite: 68.6
-    slug: google-cloud-text-to-speech
-    source: declared
-  - &id016
-    acquired: null
-    agent_band: agent-ready
-    agent_score: 42.8
-    api_count: 1
-    api_count_basis: split
-    immediate_parent: google-cloud-platform
-    name: Google Cloud Datastream
-    relationship: product
-    score_band: exemplar
-    score_composite: 68.2
-    slug: google-cloud-datastream
-    source: declared
-  - &id017
-    acquired: null
-    agent_band: agent-ready
-    agent_score: 39.3
-    api_count: 1
-    api_count_basis: split
-    immediate_parent: google-cloud-platform
-    name: Google Cloud Eventarc
-    relationship: product
-    score_band: exemplar
-    score_composite: 68.2
-    slug: google-cloud-eventarc
-    source: declared
-  - &id018
-    acquired: null
-    agent_band: agent-ready
-    agent_score: 35.8
-    api_count: 1
-    api_count_basis: split
-    immediate_parent: google-cloud-platform
-    name: Google Cloud Composer
-    relationship: product
-    score_band: exemplar
-    score_composite: 67.8
-    slug: google-cloud-composer
-    source: declared
   - &id019
-    acquired: 2016
-    agent_band: agent-ready
-    agent_score: 33.8
-    api_count: 4
-    api_count_basis: published
-    immediate_parent: google-cloud-platform
-    name: Apigee
-    relationship: acquisition
-    score_band: exemplar
-    score_composite: 67.6
-    slug: apigee
-    source: declared
-  - &id020
     acquired: null
     agent_band: agent-ready
-    agent_score: 35.8
-    api_count: 1
-    api_count_basis: split
-    immediate_parent: google-cloud-platform
-    name: Google Cloud Functions
-    relationship: product
-    score_band: exemplar
-    score_composite: 67.5
-    slug: google-cloud-functions
-    source: declared
-  - &id021
-    acquired: null
-    agent_band: agent-ready
-    agent_score: 35.8
-    api_count: 1
-    api_count_basis: split
-    immediate_parent: google-cloud-platform
-    name: Google Cloud Talent Solution
-    relationship: product
-    score_band: exemplar
-    score_composite: 67.5
-    slug: google-cloud-talent-solution
-    source: declared
-  - &id022
-    acquired: null
-    agent_band: agent-ready
-    agent_score: 35.0
-    api_count: 1
-    api_count_basis: published
-    immediate_parent: google-cloud-platform
-    name: Google Cloud Armor
-    relationship: product
-    score_band: exemplar
-    score_composite: 67.3
-    slug: google-cloud-armor
-    source: declared
-  - &id023
-    acquired: null
-    agent_band: agent-ready
-    agent_score: 35.3
-    api_count: 3
-    api_count_basis: published
-    immediate_parent: google-cloud-platform
-    name: Google Cloud Transfer Service
-    relationship: product
-    score_band: exemplar
-    score_composite: 67.3
-    slug: google-cloud-transfer-service
-    source: declared
-  - &id024
-    acquired: null
-    agent_band: agent-ready
-    agent_score: 36.0
-    api_count: 1
-    api_count_basis: published
-    immediate_parent: google-cloud-platform
-    name: Google Cloud CDN
-    relationship: product
-    score_band: exemplar
-    score_composite: 67.1
-    slug: google-cloud-cdn
-    source: declared
-  - &id025
-    acquired: null
-    agent_band: agent-ready
-    agent_score: 40.2
-    api_count: 6
-    api_count_basis: split
-    immediate_parent: google-cloud-platform
-    name: Google Cloud Healthcare
-    relationship: product
-    score_band: exemplar
-    score_composite: 67.1
-    slug: google-cloud-healthcare
-    source: declared
-  - &id026
-    acquired: null
-    agent_band: agent-ready
-    agent_score: 38.9
-    api_count: 1
-    api_count_basis: split
-    immediate_parent: google-cloud-platform
-    name: Google Cloud Tasks
-    relationship: product
-    score_band: exemplar
-    score_composite: 67.1
-    slug: google-cloud-tasks
-    source: declared
-  - &id027
-    acquired: null
-    agent_band: agent-ready
-    agent_score: 36.5
-    api_count: 3
-    api_count_basis: published
-    immediate_parent: google-cloud-platform
-    name: Google Cloud Certificate Manager
-    relationship: product
-    score_band: exemplar
-    score_composite: 67.0
-    slug: google-cloud-certificate-manager
-    source: declared
-  - &id028
-    acquired: null
-    agent_band: agent-ready
-    agent_score: 34.6
-    api_count: 1
-    api_count_basis: published
-    immediate_parent: google-cloud-platform
-    name: Google Cloud Load Balancing
-    relationship: product
-    score_band: exemplar
-    score_composite: 67.0
-    slug: google-cloud-load-balancing
-    source: declared
-  - &id029
-    acquired: null
-    agent_band: agent-ready
-    agent_score: 38.9
+    agent_score: 42.3
     api_count: 1
     api_count_basis: split
     immediate_parent: google-cloud-platform
     name: Google Cloud Run
     relationship: product
     score_band: exemplar
-    score_composite: 67.0
+    score_composite: 73.2
     slug: google-cloud-run
     source: declared
-  - &id030
+  - &id020
     acquired: null
     agent_band: agent-ready
-    agent_score: 39.3
+    agent_score: 40.4
+    api_count: 1
+    api_count_basis: split
+    immediate_parent: google-cloud-platform
+    name: Google Cloud Eventarc
+    relationship: product
+    score_band: exemplar
+    score_composite: 72.9
+    slug: google-cloud-eventarc
+    source: declared
+  - &id021
+    acquired: null
+    agent_band: agent-ready
+    agent_score: 38.5
+    api_count: 1
+    api_count_basis: split
+    immediate_parent: google-cloud-platform
+    name: Google Cloud Tasks
+    relationship: product
+    score_band: exemplar
+    score_composite: 72.9
+    slug: google-cloud-tasks
+    source: declared
+  - &id022
+    acquired: null
+    agent_band: agent-ready
+    agent_score: 37.8
+    api_count: 3
+    api_count_basis: published
+    immediate_parent: google-cloud-platform
+    name: Google Cloud Certificate Manager
+    relationship: product
+    score_band: exemplar
+    score_composite: 72.8
+    slug: google-cloud-certificate-manager
+    source: declared
+  - &id023
+    acquired: null
+    agent_band: agent-ready
+    agent_score: 37.1
+    api_count: 1
+    api_count_basis: split
+    immediate_parent: google-cloud-platform
+    name: Google Cloud Functions
+    relationship: product
+    score_band: exemplar
+    score_composite: 72.7
+    slug: google-cloud-functions
+    source: declared
+  - &id024
+    acquired: null
+    agent_band: agent-ready
+    agent_score: 37.8
+    api_count: 4
+    api_count_basis: split
+    immediate_parent: google-cloud-platform
+    name: Google Cloud Text-To-Speech
+    relationship: product
+    score_band: exemplar
+    score_composite: 72.7
+    slug: google-cloud-text-to-speech
+    source: declared
+  - &id025
+    acquired: null
+    agent_band: agent-ready
+    agent_score: 38.4
+    api_count: 5
+    api_count_basis: published
+    immediate_parent: google-cloud-platform
+    name: Google Cloud Security Command Center
+    relationship: product
+    score_band: exemplar
+    score_composite: 72.3
+    slug: google-cloud-security-command-center
+    source: declared
+  - &id026
+    acquired: null
+    agent_band: agent-ready
+    agent_score: 41.4
+    api_count: 1
+    api_count_basis: published
+    immediate_parent: google-cloud-platform
+    name: Vertex AI Search
+    relationship: product
+    score_band: exemplar
+    score_composite: 72.3
+    slug: vertex-ai-search
+    source: declared
+  - &id027
+    acquired: null
+    agent_band: agent-ready
+    agent_score: 39.7
+    api_count: 6
+    api_count_basis: split
+    immediate_parent: google-cloud-platform
+    name: Google Cloud Healthcare
+    relationship: product
+    score_band: exemplar
+    score_composite: 72.2
+    slug: google-cloud-healthcare
+    source: declared
+  - &id028
+    acquired: null
+    agent_band: agent-ready
+    agent_score: 41.4
+    api_count: 6
+    api_count_basis: published
+    immediate_parent: google-cloud-platform
+    name: Google Cloud Data Catalog
+    relationship: product
+    score_band: exemplar
+    score_composite: 72.1
+    slug: google-cloud-data-catalog
+    source: declared
+  - &id029
+    acquired: null
+    agent_band: agent-ready
+    agent_score: 39.4
     api_count: 1
     api_count_basis: split
     immediate_parent: google-cloud-platform
     name: Google Cloud Build
     relationship: product
     score_band: exemplar
-    score_composite: 66.7
+    score_composite: 71.9
     slug: google-cloud-build
     source: declared
-  label: Exemplar
-  open: true
-- band: strong
-  blurb: Solid coverage with minor gaps
-  count: 36
-  items:
-  - &id031
+  - &id030
     acquired: null
     agent_band: agent-ready
-    agent_score: 37.2
+    agent_score: 42.6
     api_count: 1
     api_count_basis: published
     immediate_parent: google-cloud-platform
-    name: Google Cloud Monitoring
+    name: Google Cloud Error Reporting
     relationship: product
-    score_band: strong
-    score_composite: 66.4
-    slug: google-cloud-monitoring
+    score_band: exemplar
+    score_composite: 71.9
+    slug: google-cloud-error-reporting
+    source: declared
+  - &id031
+    acquired: null
+    agent_band: agent-ready
+    agent_score: 36.7
+    api_count: 3
+    api_count_basis: published
+    immediate_parent: google-cloud-platform
+    name: Google Cloud Transfer Service
+    relationship: product
+    score_band: exemplar
+    score_composite: 71.9
+    slug: google-cloud-transfer-service
     source: declared
   - &id032
     acquired: null
     agent_band: agent-ready
-    agent_score: 35.6
-    api_count: 6
-    api_count_basis: published
-    immediate_parent: google-cloud-platform
-    name: Google Cloud Recommendations AI
-    relationship: product
-    score_band: strong
-    score_composite: 66.4
-    slug: google-cloud-recommendations-ai
-    source: declared
-  - &id033
-    acquired: null
-    agent_band: agent-ready
-    agent_score: 35.8
-    api_count: 1
-    api_count_basis: split
-    immediate_parent: google-cloud-platform
-    name: Google Cloud Natural Language
-    relationship: product
-    score_band: strong
-    score_composite: 66.1
-    slug: google-cloud-natural-language
-    source: declared
-  - &id034
-    acquired: null
-    agent_band: agent-ready
-    agent_score: 39.0
-    api_count: 6
-    api_count_basis: published
-    immediate_parent: google-cloud-platform
-    name: Google Cloud Data Catalog
-    relationship: product
-    score_band: strong
-    score_composite: 66.0
-    slug: google-cloud-data-catalog
-    source: declared
-  - &id035
-    acquired: null
-    agent_band: agent-ready
-    agent_score: 36.2
-    api_count: 14
-    api_count_basis: published
-    immediate_parent: google-cloud-platform
-    name: Google Cloud IAM
-    relationship: product
-    score_band: strong
-    score_composite: 65.9
-    slug: google-cloud-iam
-    source: declared
-  - &id036
-    acquired: null
-    agent_band: agent-ready
-    agent_score: 36.9
-    api_count: 4
-    api_count_basis: published
-    immediate_parent: google-cloud-platform
-    name: Google Cloud SQL
-    relationship: product
-    score_band: strong
-    score_composite: 65.9
-    slug: google-cloud-sql
-    source: declared
-  - &id037
-    acquired: null
-    agent_band: agent-ready
-    agent_score: 35.8
-    api_count: 2
-    api_count_basis: split
-    immediate_parent: google-cloud-platform
-    name: Google Cloud App Engine
-    relationship: product
-    score_band: strong
-    score_composite: 65.8
-    slug: google-cloud-app-engine
-    source: declared
-  - &id038
-    acquired: null
-    agent_band: agent-ready
-    agent_score: 37.3
-    api_count: 2
-    api_count_basis: split
-    immediate_parent: google-cloud-platform
-    name: Google Cloud Bigtable
-    relationship: product
-    score_band: strong
-    score_composite: 65.5
-    slug: google-cloud-bigtable
-    source: declared
-  - &id039
-    acquired: null
-    agent_band: agent-ready
-    agent_score: 37.7
+    agent_score: 39.4
     api_count: 1
     api_count_basis: split
     immediate_parent: google-cloud-platform
     name: Google Artifact Registry
     relationship: product
-    score_band: strong
-    score_composite: 65.4
+    score_band: exemplar
+    score_composite: 71.8
     slug: google-artifact-registry
     source: declared
-  - &id040
+  - &id033
     acquired: null
     agent_band: agent-ready
-    agent_score: 36.4
-    api_count: 3
-    api_count_basis: split
-    immediate_parent: google-cloud-platform
-    name: Google Cloud Observability
-    relationship: product
-    score_band: strong
-    score_composite: 65.0
-    slug: google-cloud-operations-suite
-    source: declared
-  - &id041
-    acquired: null
-    agent_band: agent-ready
-    agent_score: 36.6
-    api_count: 2
-    api_count_basis: published
-    immediate_parent: google-cloud-platform
-    name: Google Cloud Workflows
-    relationship: product
-    score_band: strong
-    score_composite: 64.5
-    slug: google-cloud-workflows
-    source: declared
-  - &id042
-    acquired: null
-    agent_band: agent-ready
-    agent_score: 36.4
-    api_count: 1
-    api_count_basis: split
-    immediate_parent: google-cloud-platform
-    name: Google Cloud Firestore
-    relationship: product
-    score_band: strong
-    score_composite: 64.4
-    slug: google-cloud-firestore
-    source: declared
-  - &id043
-    acquired: null
-    agent_band: agent-ready
-    agent_score: 37.1
-    api_count: 2
-    api_count_basis: split
-    immediate_parent: google-cloud-platform
-    name: Google Cloud Spanner
-    relationship: product
-    score_band: strong
-    score_composite: 64.4
-    slug: google-cloud-spanner
-    source: declared
-  - &id044
-    acquired: null
-    agent_band: agent-ready
-    agent_score: 34.8
-    api_count: 2
-    api_count_basis: split
-    immediate_parent: google-cloud-platform
-    name: Google Cloud Document AI
-    relationship: product
-    score_band: strong
-    score_composite: 64.3
-    slug: google-cloud-document-ai
-    source: declared
-  - &id045
-    acquired: null
-    agent_band: agent-ready
-    agent_score: 29.7
-    api_count: 1
-    api_count_basis: published
-    immediate_parent: google-cloud-platform
-    name: Google Cloud Interconnect
-    relationship: product
-    score_band: strong
-    score_composite: 64.3
-    slug: google-cloud-interconnect
-    source: declared
-  - &id046
-    acquired: null
-    agent_band: agent-ready
-    agent_score: 35.8
-    api_count: 1
-    api_count_basis: split
-    immediate_parent: google-cloud-platform
-    name: Google Cloud Scheduler
-    relationship: product
-    score_band: strong
-    score_composite: 64.2
-    slug: google-cloud-scheduler
-    source: declared
-  - &id047
-    acquired: null
-    agent_band: agent-ready
-    agent_score: 33.1
-    api_count: 2
-    api_count_basis: split
-    immediate_parent: google-cloud-platform
-    name: Google Cloud Binary Authorization
-    relationship: product
-    score_band: strong
-    score_composite: 64.1
-    slug: google-cloud-binary-authorization
-    source: declared
-  - &id048
-    acquired: null
-    agent_band: agent-ready
-    agent_score: 36.6
-    api_count: 3
-    api_count_basis: split
-    immediate_parent: google-cloud-platform
-    name: Google Cloud Datastore
-    relationship: product
-    score_band: strong
-    score_composite: 64.1
-    slug: google-cloud-datastore
-    source: declared
-  - &id049
-    acquired: null
-    agent_band: agent-ready
-    agent_score: 38.0
-    api_count: 4
-    api_count_basis: published
-    immediate_parent: google-cloud-platform
-    name: Google Cloud Pub/Sub
-    relationship: product
-    score_band: strong
-    score_composite: 64.1
-    slug: google-cloud-pubsub
-    source: declared
-  - &id050
-    acquired: null
-    agent_band: agent-ready
-    agent_score: 33.1
+    agent_score: 33.6
     api_count: 1
     api_count_basis: split
     immediate_parent: google-cloud-platform
     name: Google Cloud Assured Workloads
     relationship: product
-    score_band: strong
-    score_composite: 64.0
+    score_band: exemplar
+    score_composite: 71.8
     slug: google-cloud-assured-workloads
     source: declared
-  - &id051
-    acquired: null
-    agent_band: agent-native
-    agent_score: 41.9
-    api_count: 6
+  - &id034
+    acquired: 2016
+    agent_band: agent-ready
+    agent_score: 39.0
+    api_count: 4
     api_count_basis: published
     immediate_parent: google-cloud-platform
-    name: Google Cloud VPC
-    relationship: product
-    score_band: strong
-    score_composite: 63.9
-    slug: google-cloud-vpc
+    name: Apigee
+    relationship: acquisition
+    score_band: exemplar
+    score_composite: 71.7
+    slug: apigee
     source: declared
-  - &id052
+  - &id035
     acquired: null
     agent_band: agent-ready
-    agent_score: 35.8
-    api_count: 1
-    api_count_basis: split
-    immediate_parent: google-cloud-platform
-    name: Google Cloud Profiler
-    relationship: product
-    score_band: strong
-    score_composite: 63.1
-    slug: google-cloud-profiler
-    source: declared
-  - &id053
-    acquired: null
-    agent_band: agent-ready
-    agent_score: 42.9
-    api_count: 111
-    api_count_basis: published
-    immediate_parent: google-cloud-platform
-    name: Google Cloud Compute Engine
-    relationship: product
-    score_band: strong
-    score_composite: 62.7
-    slug: google-cloud-compute-engine
-    source: declared
-  - &id054
-    acquired: null
-    agent_band: agent-ready
-    agent_score: 34.9
+    agent_score: 37.4
     api_count: 1
     api_count_basis: split
     immediate_parent: google-cloud-platform
     name: Google Cloud Data Fusion
     relationship: product
-    score_band: strong
-    score_composite: 61.9
+    score_band: exemplar
+    score_composite: 71.4
     slug: google-cloud-data-fusion
     source: declared
-  - &id055
+  - &id036
     acquired: null
     agent_band: agent-ready
-    agent_score: 38.4
+    agent_score: 36.4
     api_count: 1
-    api_count_basis: split
+    api_count_basis: published
     immediate_parent: google-cloud-platform
-    name: Google Cloud Deploy
+    name: Google Cloud CDN
     relationship: product
-    score_band: strong
-    score_composite: 61.9
-    slug: google-cloud-deploy
+    score_band: exemplar
+    score_composite: 71.2
+    slug: google-cloud-cdn
     source: declared
-  - &id056
+  - &id037
     acquired: null
     agent_band: agent-ready
-    agent_score: 33.7
+    agent_score: 35.7
     api_count: 1
     api_count_basis: split
     immediate_parent: google-cloud-platform
     name: Google Cloud Dialogflow CX
     relationship: product
-    score_band: strong
-    score_composite: 61.8
+    score_band: exemplar
+    score_composite: 71.2
     slug: google-cloud-dialogflow-cx
     source: declared
-  - &id057
+  - &id038
     acquired: null
     agent_band: agent-ready
-    agent_score: 33.1
+    agent_score: 38.7
     api_count: 2
+    api_count_basis: split
+    immediate_parent: google-cloud-platform
+    name: Google Cloud Bigtable
+    relationship: product
+    score_band: exemplar
+    score_composite: 70.7
+    slug: google-cloud-bigtable
+    source: declared
+  - &id039
+    acquired: null
+    agent_band: agent-ready
+    agent_score: 36.5
+    api_count: 6
     api_count_basis: published
     immediate_parent: google-cloud-platform
-    name: Google Cloud Memorystore
+    name: Google Cloud Recommendations AI
     relationship: product
-    score_band: strong
-    score_composite: 61.8
-    slug: google-cloud-memorystore
+    score_band: exemplar
+    score_composite: 70.7
+    slug: google-cloud-recommendations-ai
     source: declared
-  - &id058
+  - &id040
     acquired: null
     agent_band: agent-ready
-    agent_score: 38.0
+    agent_score: 36.8
+    api_count: 2
+    api_count_basis: split
+    immediate_parent: google-cloud-platform
+    name: Google Cloud Document AI
+    relationship: product
+    score_band: exemplar
+    score_composite: 70.6
+    slug: google-cloud-document-ai
+    source: declared
+  - &id041
+    acquired: null
+    agent_band: agent-ready
+    agent_score: 38.7
+    api_count: 4
+    api_count_basis: published
+    immediate_parent: google-cloud-platform
+    name: Google Cloud SQL
+    relationship: product
+    score_band: exemplar
+    score_composite: 70.6
+    slug: google-cloud-sql
+    source: declared
+  - &id042
+    acquired: null
+    agent_band: agent-ready
+    agent_score: 35.5
+    api_count: 1
+    api_count_basis: published
+    immediate_parent: google-cloud-platform
+    name: Google Cloud Armor
+    relationship: product
+    score_band: exemplar
+    score_composite: 70.4
+    slug: google-cloud-armor
+    source: declared
+  - &id043
+    acquired: null
+    agent_band: agent-ready
+    agent_score: 48.9
+    api_count: 4
+    api_count_basis: split
+    immediate_parent: google-cloud-platform
+    name: Google Cloud Datastream
+    relationship: product
+    score_band: exemplar
+    score_composite: 70.3
+    slug: google-cloud-datastream
+    source: declared
+  - &id044
+    acquired: null
+    agent_band: agent-ready
+    agent_score: 35.2
+    api_count: 1
+    api_count_basis: published
+    immediate_parent: google-cloud-platform
+    name: Google Cloud Load Balancing
+    relationship: product
+    score_band: exemplar
+    score_composite: 70.1
+    slug: google-cloud-load-balancing
+    source: declared
+  - &id045
+    acquired: null
+    agent_band: agent-ready
+    agent_score: 36.6
+    api_count: 14
+    api_count_basis: published
+    immediate_parent: google-cloud-platform
+    name: Google Cloud IAM
+    relationship: product
+    score_band: exemplar
+    score_composite: 69.9
+    slug: google-cloud-iam
+    source: declared
+  - &id046
+    acquired: null
+    agent_band: agent-ready
+    agent_score: 39.1
+    api_count: 3
+    api_count_basis: split
+    immediate_parent: google-cloud-platform
+    name: Google Cloud Observability
+    relationship: product
+    score_band: exemplar
+    score_composite: 69.5
+    slug: google-cloud-operations-suite
+    source: declared
+  - &id047
+    acquired: null
+    agent_band: agent-ready
+    agent_score: 40.1
+    api_count: 1
+    api_count_basis: split
+    immediate_parent: google-cloud-platform
+    name: Google Cloud Deploy
+    relationship: product
+    score_band: exemplar
+    score_composite: 69.4
+    slug: google-cloud-deploy
+    source: declared
+  - &id048
+    acquired: null
+    agent_band: agent-ready
+    agent_score: 39.1
+    api_count: 1
+    api_count_basis: split
+    immediate_parent: google-cloud-platform
+    name: Google Cloud Firestore
+    relationship: product
+    score_band: exemplar
+    score_composite: 69.3
+    slug: google-cloud-firestore
+    source: declared
+  - &id049
+    acquired: null
+    agent_band: agent-ready
+    agent_score: 38.1
+    api_count: 1
+    api_count_basis: published
+    immediate_parent: google-cloud-platform
+    name: Google Cloud Monitoring
+    relationship: product
+    score_band: exemplar
+    score_composite: 69.3
+    slug: google-cloud-monitoring
+    source: declared
+  - &id050
+    acquired: null
+    agent_band: agent-ready
+    agent_score: 42.1
+    api_count: 2
+    api_count_basis: split
+    immediate_parent: google-cloud-platform
+    name: Google Cloud Spanner
+    relationship: product
+    score_band: exemplar
+    score_composite: 69.2
+    slug: google-cloud-spanner
+    source: declared
+  - &id051
+    acquired: null
+    agent_band: agent-ready
+    agent_score: 36.1
+    api_count: 1
+    api_count_basis: split
+    immediate_parent: google-cloud-platform
+    name: Google Cloud Profiler
+    relationship: product
+    score_band: exemplar
+    score_composite: 69.1
+    slug: google-cloud-profiler
+    source: declared
+  - &id052
+    acquired: null
+    agent_band: agent-ready
+    agent_score: 33.6
+    api_count: 2
+    api_count_basis: split
+    immediate_parent: google-cloud-platform
+    name: Google Cloud Binary Authorization
+    relationship: product
+    score_band: exemplar
+    score_composite: 69.0
+    slug: google-cloud-binary-authorization
+    source: declared
+  - &id053
+    acquired: null
+    agent_band: agent-ready
+    agent_score: 37.1
+    api_count: 1
+    api_count_basis: split
+    immediate_parent: google-cloud-platform
+    name: Google Cloud Scheduler
+    relationship: product
+    score_band: exemplar
+    score_composite: 68.9
+    slug: google-cloud-scheduler
+    source: declared
+  - &id054
+    acquired: null
+    agent_band: agent-ready
+    agent_score: 38.1
     api_count: 1
     api_count_basis: split
     immediate_parent: google-cloud-platform
     name: Google Cloud VMware Engine
     relationship: product
-    score_band: strong
-    score_composite: 61.0
+    score_band: exemplar
+    score_composite: 68.6
     slug: google-cloud-vmware-engine
+    source: declared
+  - &id055
+    acquired: null
+    agent_band: agent-ready
+    agent_score: 35.1
+    api_count: 2
+    api_count_basis: published
+    immediate_parent: google-cloud-platform
+    name: Google Cloud Memorystore
+    relationship: product
+    score_band: exemplar
+    score_composite: 68.3
+    slug: google-cloud-memorystore
+    source: declared
+  - &id056
+    acquired: null
+    agent_band: agent-native
+    agent_score: 43.4
+    api_count: 6
+    api_count_basis: published
+    immediate_parent: google-cloud-platform
+    name: Google Cloud VPC
+    relationship: product
+    score_band: exemplar
+    score_composite: 68.1
+    slug: google-cloud-vpc
+    source: declared
+  - &id057
+    acquired: null
+    agent_band: agent-ready
+    agent_score: 37.4
+    api_count: 2
+    api_count_basis: published
+    immediate_parent: google-cloud-platform
+    name: Google Cloud Workflows
+    relationship: product
+    score_band: exemplar
+    score_composite: 68.1
+    slug: google-cloud-workflows
+    source: declared
+  - &id058
+    acquired: null
+    agent_band: agent-ready
+    agent_score: 44.3
+    api_count: 111
+    api_count_basis: published
+    immediate_parent: google-cloud-platform
+    name: Google Cloud Compute Engine
+    relationship: product
+    score_band: exemplar
+    score_composite: 67.1
+    slug: google-cloud-compute-engine
     source: declared
   - &id059
     acquired: null
     agent_band: agent-ready
-    agent_score: 33.8
+    agent_score: 30.4
+    api_count: 1
+    api_count_basis: published
+    immediate_parent: google-cloud-platform
+    name: Google Cloud Interconnect
+    relationship: product
+    score_band: exemplar
+    score_composite: 67.1
+    slug: google-cloud-interconnect
+    source: declared
+  - &id060
+    acquired: null
+    agent_band: agent-ready
+    agent_score: 37.4
+    api_count: 3
+    api_count_basis: split
+    immediate_parent: google-cloud-platform
+    name: Google Cloud Datastore
+    relationship: product
+    score_band: exemplar
+    score_composite: 66.6
+    slug: google-cloud-datastore
+    source: declared
+  label: Exemplar
+  open: true
+- band: strong
+  blurb: Solid coverage with minor gaps
+  count: 8
+  items:
+  - &id061
+    acquired: null
+    agent_band: agent-ready
+    agent_score: 36.1
+    api_count: 1
+    api_count_basis: split
+    immediate_parent: google-cloud-platform
+    name: Google Cloud Talent Solution
+    relationship: product
+    score_band: strong
+    score_composite: 65.4
+    slug: google-cloud-talent-solution
+    source: declared
+  - &id062
+    acquired: null
+    agent_band: agent-ready
+    agent_score: 38.8
     api_count: 5
     api_count_basis: published
     immediate_parent: google-cloud-platform
     name: Google Cloud Endpoints
     relationship: product
     score_band: strong
-    score_composite: 60.8
+    score_composite: 64.2
     slug: google-cloud-endpoints
     source: declared
-  - &id060
+  - &id063
     acquired: null
     agent_band: agent-ready
-    agent_score: 39.4
-    api_count: 4
-    api_count_basis: published
-    immediate_parent: google-cloud-platform
-    name: Google Kubernetes Engine
-    relationship: product
-    score_band: strong
-    score_composite: 60.3
-    slug: google-kubernetes-engine
-    source: declared
-  - &id061
-    acquired: null
-    agent_band: agent-ready
-    agent_score: 37.0
-    api_count: 1
-    api_count_basis: split
-    immediate_parent: google-cloud-platform
-    name: Google Cloud Error Reporting
-    relationship: product
-    score_band: strong
-    score_composite: 59.9
-    slug: google-cloud-error-reporting
-    source: declared
-  - &id062
-    acquired: null
-    agent_band: agent-ready
-    agent_score: 35.5
+    agent_score: 36.4
     api_count: 4
     api_count_basis: split
     immediate_parent: google-cloud-platform
     name: Google Cloud Service Mesh
     relationship: product
     score_band: strong
-    score_composite: 59.7
+    score_composite: 63.4
     slug: google-cloud-service-mesh
-    source: declared
-  - &id063
-    acquired: null
-    agent_band: agent-ready
-    agent_score: 37.9
-    api_count: 3
-    api_count_basis: split
-    immediate_parent: google-cloud-platform
-    name: Google Dataplex
-    relationship: product
-    score_band: strong
-    score_composite: 59.1
-    slug: google-dataplex
     source: declared
   - &id064
     acquired: null
     agent_band: agent-ready
-    agent_score: 35.6
-    api_count: 1
+    agent_score: 41.8
+    api_count: 4
     api_count_basis: published
     immediate_parent: google-cloud-platform
-    name: Vertex AI Search
+    name: Google Kubernetes Engine
     relationship: product
     score_band: strong
-    score_composite: 58.7
-    slug: vertex-ai-search
+    score_composite: 63.3
+    slug: google-kubernetes-engine
     source: declared
   - &id065
     acquired: null
     agent_band: agent-ready
-    agent_score: 34.0
+    agent_score: 34.4
     api_count: 1
     api_count_basis: split
     immediate_parent: google-cloud-platform
     name: Google Cloud Trace
     relationship: product
     score_band: strong
-    score_composite: 58.6
+    score_composite: 62.9
     slug: google-cloud-trace
     source: declared
   - &id066
     acquired: null
     agent_band: agent-ready
-    agent_score: 35.7
+    agent_score: 38.2
     api_count: 2
     api_count_basis: published
     immediate_parent: google-cloud-platform
     name: Google Cloud Migration Center
     relationship: product
     score_band: strong
-    score_composite: 57.8
+    score_composite: 61.6
     slug: google-cloud-migration-center
     source: declared
-  label: Strong
-  open: true
-- band: developing
-  blurb: Usable, with meaningful gaps to close
-  count: 3
-  items:
   - &id067
     acquired: null
     agent_band: agent-ready
-    agent_score: 30.9
+    agent_score: 34.9
     api_count: 1
     api_count_basis: published
     immediate_parent: google-cloud-platform
     name: Google Cloud Chronicle
     relationship: product
-    score_band: developing
-    score_composite: 52.5
+    score_band: strong
+    score_composite: 57.5
     slug: google-cloud-chronicle
     source: declared
   - &id068
     acquired: null
     agent_band: agent-ready
-    agent_score: 33.4
+    agent_score: 38.4
     api_count: 2
     api_count_basis: published
     immediate_parent: google-cloud-platform
     name: Google Cloud Contact Center AI
     relationship: product
-    score_band: developing
-    score_composite: 50.7
+    score_band: strong
+    score_composite: 54.6
     slug: google-cloud-contact-center-ai
     source: declared
+  label: Strong
+  open: true
+- band: developing
+  blurb: Usable, with meaningful gaps to close
+  count: 1
+  items:
   - &id069
     acquired: null
-    agent_band: agent-aware
-    agent_score: 27.7
+    agent_band: agent-ready
+    agent_score: 28.7
     api_count: 2
     api_count_basis: split
     immediate_parent: google-cloud-platform
     name: Google
     relationship: product
     score_band: developing
-    score_composite: 40.2
+    score_composite: 41.0
     slug: ai-sdk
     source: declared
   label: Developing
@@ -950,14 +950,14 @@ member_bands:
   - &id070
     acquired: null
     agent_band: agent-aware
-    agent_score: 11.2
+    agent_score: 12.4
     api_count: 0
     api_count_basis: split
     immediate_parent: google-cloud-platform
     name: Elastifile
     relationship: acquisition
     score_band: emerging
-    score_composite: 24.5
+    score_composite: 25.6
     slug: elastifile
     source: declared
   label: Emerging
@@ -1038,11 +1038,11 @@ members:
 members_unrated: []
 name: Google Cloud Platform
 overview: 'Google Cloud Platform publishes its API surface across 70 provider profiles indexed on the
-  APIs.io network, of which 70 carry a rating. The rated members span 51.7 points, from 76.2 down to 24.5.
+  APIs.io network, of which 70 carry a rating. The rated members span 53.0 points, from 78.6 down to 25.6.
 
 
-  Its highest-rated surfaces are Google Cloud Logging, Google Dialogflow, Google Cloud Dataflow, Google
-  Cloud Storage, Google Cloud API Gateway.'
+  Its highest-rated surfaces are Google Cloud Storage, Google Cloud Logging, Google Cloud Dataflow, Google
+  Cloud Composer, Google Dialogflow.'
 parent_provider: google-cloud-platform
 permalink: /estates/google-cloud-platform/
 slug: google-cloud-platform

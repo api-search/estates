@@ -7,21 +7,21 @@ description: SolarWinds provides a comprehensive suite of APIs enabling programm
   management, server and application monitoring, and more, allowing customers to integrate SolarWinds
   capabilities into their own tools and workflows.
 estate_rating:
-  agent_avg: 12.6
+  agent_avg: 13.0
   agent_band: emerging
   agent_native: 0
-  agent_raw: 11.6
+  agent_raw: 11.4
   agent_ready: 1
   band: emerging
-  best: 59.4
-  composite_avg: 21.2
+  best: 59.7
+  composite_avg: 20.9
   composite_band: emerging
-  composite_raw: 19.8
+  composite_raw: 19.9
   developing: 0
   exemplar: 0
-  rating: 17.8
+  rating: 17.7
   scored: 3
-  spread: 59.4
+  spread: 59.7
   strength: 2
   strong: 1
   worst: 0.0
@@ -38,14 +38,14 @@ member_bands:
   - &id001
     acquired: null
     agent_band: agent-ready
-    agent_score: 34.8
+    agent_score: 34.3
     api_count: 1
     api_count_basis: published
     immediate_parent: solarwinds
     name: VividCortex
     relationship: acquisition
     score_band: strong
-    score_composite: 59.4
+    score_composite: 59.7
     slug: vividcortex
     source: prose
   label: Strong
@@ -91,7 +91,7 @@ members:
 members_unrated: []
 name: SolarWinds
 overview: 'SolarWinds publishes its API surface across 3 provider profiles indexed on the APIs.io network,
-  of which 3 carry a rating. The rated members span 59.4 points, from 59.4 down to 0.0.
+  of which 3 carry a rating. The rated members span 59.7 points, from 59.7 down to 0.0.
 
 
   Its highest-rated surfaces are VividCortex, Librato, LogicNow.'

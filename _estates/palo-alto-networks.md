@@ -1,5 +1,5 @@
 ---
-api_total: 7
+api_total: 8
 category: Estates
 description: Palo Alto Networks is a global cybersecurity leader providing advanced security platforms
   and services across network security, cloud security, and security operations. Its developer platform
@@ -7,21 +7,21 @@ description: Palo Alto Networks is a global cybersecurity leader providing advan
   CWPP, code security), Prisma Access and SD-WAN for SASE, Cortex XDR/XSOAR/XSIAM for security operations,
   and cloud-delivered security services including WildFire, Threat Vault, IoT Security, and DLP.
 estate_rating:
-  agent_avg: 14.6
+  agent_avg: 15.6
   agent_band: emerging
   agent_native: 0
-  agent_raw: 15.4
+  agent_raw: 16.5
   agent_ready: 1
   band: emerging
-  best: 44.6
-  composite_avg: 22.4
+  best: 45.2
+  composite_avg: 22.6
   composite_band: emerging
-  composite_raw: 22.6
+  composite_raw: 23.1
   developing: 1
   exemplar: 0
-  rating: 19.3
-  scored: 9
-  spread: 44.6
+  rating: 19.8
+  scored: 10
+  spread: 45.2
   strength: 1
   strong: 0
   worst: 0.0
@@ -38,14 +38,14 @@ member_bands:
   - &id001
     acquired: null
     agent_band: agent-ready
-    agent_score: 32.8
+    agent_score: 31.9
     api_count: 2
     api_count_basis: published
     immediate_parent: palo-alto-networks
     name: Venafi
     relationship: product
     score_band: developing
-    score_composite: 44.6
+    score_composite: 45.2
     slug: venafi
     source: parent-company-property
   label: Developing
@@ -57,30 +57,17 @@ member_bands:
   - &id002
     acquired: null
     agent_band: agent-aware
-    agent_score: 18.5
+    agent_score: 19.6
     api_count: 1
     api_count_basis: published
     immediate_parent: palo-alto-networks
     name: Demisto
     relationship: product
     score_band: thin
-    score_composite: 36.8
+    score_composite: 38.3
     slug: demisto
     source: parent-company-property
   - &id003
-    acquired: null
-    agent_band: agent-aware
-    agent_score: 26.6
-    api_count: 1
-    api_count_basis: published
-    immediate_parent: palo-alto-networks
-    name: Koi Security
-    relationship: product
-    score_band: thin
-    score_composite: 34.4
-    slug: koi-security
-    source: parent-company-property
-  - &id004
     acquired: null
     agent_band: agent-aware
     agent_score: 22.2
@@ -90,29 +77,55 @@ member_bands:
     name: Prisma Cloud
     relationship: product
     score_band: thin
-    score_composite: 30.4
+    score_composite: 32.5
     slug: prisma-cloud
     source: declared
+  - &id004
+    acquired: null
+    agent_band: agent-aware
+    agent_score: 26.1
+    api_count: 1
+    api_count_basis: published
+    immediate_parent: palo-alto-networks
+    name: Koi Security
+    relationship: product
+    score_band: thin
+    score_composite: 27.6
+    slug: koi-security
+    source: parent-company-property
   label: Thin
   open: false
 - band: emerging
   blurb: Early or largely undocumented
-  count: 2
+  count: 3
   items:
   - &id005
     acquired: null
     agent_band: agent-aware
-    agent_score: 19.2
+    agent_score: 24.2
+    api_count: 1
+    api_count_basis: split
+    immediate_parent: palo-alto-networks
+    name: Clutch Security
+    relationship: acquisition
+    score_band: emerging
+    score_composite: 26.2
+    slug: clutch-security
+    source: prose
+  - &id006
+    acquired: null
+    agent_band: agent-aware
+    agent_score: 21.6
     api_count: 1
     api_count_basis: published
     immediate_parent: palo-alto-networks
     name: Protect AI
     relationship: product
     score_band: emerging
-    score_composite: 23.4
+    score_composite: 25.1
     slug: protectai
     source: parent-company-property
-  - &id006
+  - &id007
     acquired: null
     agent_band: agent-aware
     agent_score: 19.2
@@ -122,7 +135,7 @@ member_bands:
     name: Panorama
     relationship: product
     score_band: emerging
-    score_composite: 22.7
+    score_composite: 24.7
     slug: panorama
     source: declared
   label: Emerging
@@ -131,7 +144,7 @@ member_bands:
   blurb: Almost no public developer surface
   count: 3
   items:
-  - &id007
+  - &id008
     acquired: null
     agent_band: human-only
     agent_score: 0.0
@@ -144,7 +157,7 @@ member_bands:
     score_composite: 8.6
     slug: prosimo
     source: parent-company-property
-  - &id008
+  - &id009
     acquired: null
     agent_band: human-only
     agent_score: 0.0
@@ -154,10 +167,10 @@ member_bands:
     name: Expanse
     relationship: product
     score_band: minimal
-    score_composite: 2.6
+    score_composite: 3.1
     slug: expanse
     source: parent-company-property
-  - &id009
+  - &id010
     acquired: null
     agent_band: human-only
     agent_score: 0.0
@@ -176,7 +189,7 @@ member_bands:
   blurb: Not yet scored
   count: 3
   items:
-  - &id010
+  - &id011
     acquired: null
     agent_band: null
     agent_score: null
@@ -189,7 +202,7 @@ member_bands:
     score_composite: null
     slug: aporeto
     source: prose
-  - &id011
+  - &id012
     acquired: null
     agent_band: null
     agent_score: null
@@ -202,7 +215,7 @@ member_bands:
     score_composite: null
     slug: cyvera
     source: prose
-  - &id012
+  - &id013
     acquired: null
     agent_band: null
     agent_score: null
@@ -217,8 +230,8 @@ member_bands:
     source: prose
   label: Unrated
   open: false
-member_on_network: 12
-member_total: 12
+member_on_network: 13
+member_total: 13
 members:
 - *id001
 - *id002
@@ -232,13 +245,14 @@ members:
 - *id010
 - *id011
 - *id012
+- *id013
 members_unrated: []
 name: Palo Alto Networks
-overview: 'Palo Alto Networks publishes its API surface across 12 provider profiles indexed on the APIs.io
-  network, of which 12 carry a rating. The rated members span 44.6 points, from 44.6 down to 0.0.
+overview: 'Palo Alto Networks publishes its API surface across 13 provider profiles indexed on the APIs.io
+  network, of which 13 carry a rating. The rated members span 45.2 points, from 45.2 down to 0.0.
 
 
-  Its highest-rated surfaces are Venafi, Demisto, Koi Security, Prisma Cloud, Protect AI.'
+  Its highest-rated surfaces are Venafi, Demisto, Prisma Cloud, Koi Security, Clutch Security.'
 parent_provider: palo-alto-networks
 permalink: /estates/palo-alto-networks/
 slug: palo-alto-networks

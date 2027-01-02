@@ -13,21 +13,21 @@ description: 'SS&C Technologies Holdings (NASDAQ: SSNC) is a global provider of 
   amendment, pair and basket orders, allocations and trade reports, real-time and historical market data,
   and intraday balances, positions and activity.'
 estate_rating:
-  agent_avg: 10.7
+  agent_avg: 11.2
   agent_band: emerging
   agent_native: 0
-  agent_raw: 7.5
+  agent_raw: 7.9
   agent_ready: 1
   band: emerging
-  best: 55.9
-  composite_avg: 21.3
+  best: 56.3
+  composite_avg: 21.1
   composite_band: emerging
-  composite_raw: 20.4
+  composite_raw: 20.8
   developing: 0
   exemplar: 0
   rating: 17.1
   scored: 4
-  spread: 53.8
+  spread: 54.2
   strength: 2
   strong: 1
   worst: 2.1
@@ -44,14 +44,14 @@ member_bands:
   - &id001
     acquired: null
     agent_band: agent-ready
-    agent_score: 30.2
+    agent_score: 31.6
     api_count: 1
     api_count_basis: published
     immediate_parent: ss-c-technologies
     name: Blue Prism
     relationship: acquisition
     score_band: strong
-    score_composite: 55.9
+    score_composite: 56.3
     slug: blue-prism
     source: prose
   label: Strong
@@ -70,7 +70,7 @@ member_bands:
     name: SS&C Geneva
     relationship: product
     score_band: emerging
-    score_composite: 12.7
+    score_composite: 13.2
     slug: ssc-geneva
     source: declared
   - &id003
@@ -83,7 +83,7 @@ member_bands:
     name: Calastone
     relationship: subsidiary
     score_band: emerging
-    score_composite: 11.0
+    score_composite: 11.5
     slug: calastone
     source: prose
   label: Emerging
@@ -117,7 +117,7 @@ members:
 members_unrated: []
 name: SS&C Technologies
 overview: 'SS&C Technologies publishes its API surface across 4 provider profiles indexed on the APIs.io
-  network, of which 4 carry a rating. The rated members span 53.8 points, from 55.9 down to 2.1.
+  network, of which 4 carry a rating. The rated members span 54.2 points, from 56.3 down to 2.1.
 
 
   Its highest-rated surfaces are Blue Prism, SS&C Geneva, Calastone, DST Systems.'

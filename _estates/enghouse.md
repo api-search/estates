@@ -9,24 +9,24 @@ description: 'Enghouse Systems Limited (TSX: ENGH) is a publicly traded Canadian
   — telecom OSS/BSS, media and broadcast, and network monitoring; plus transportation, public-safety and
   transit systems). The company grows largely through acquisition of specialized software brands.'
 estate_rating:
-  agent_avg: 8.6
+  agent_avg: 9.1
   agent_band: minimal
   agent_native: 0
-  agent_raw: 0.8
+  agent_raw: 1.2
   agent_ready: 0
   band: emerging
-  best: 29.5
-  composite_avg: 18.5
+  best: 29.9
+  composite_avg: 18.3
   composite_band: emerging
-  composite_raw: 12.6
+  composite_raw: 13.0
   developing: 0
   exemplar: 0
-  rating: 14.5
+  rating: 14.6
   scored: 3
-  spread: 26.0
+  spread: 25.9
   strength: 0
   strong: 0
-  worst: 3.5
+  worst: 4.0
 estate_root: null
 estate_root_name: null
 image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/enghouse.png
@@ -40,14 +40,14 @@ member_bands:
   - &id001
     acquired: null
     agent_band: human-only
-    agent_score: 2.5
+    agent_score: 3.7
     api_count: 2
     api_count_basis: split
     immediate_parent: enghouse
     name: Lifesize
     relationship: acquisition
     score_band: thin
-    score_composite: 29.5
+    score_composite: 29.9
     slug: lifesize
     source: prose
   label: Thin
@@ -66,7 +66,7 @@ member_bands:
     name: Altitude Software
     relationship: acquisition
     score_band: minimal
-    score_composite: 4.7
+    score_composite: 5.0
     slug: altitude-software
     source: prose
   - &id003
@@ -79,7 +79,7 @@ member_bands:
     name: Qumu
     relationship: acquisition
     score_band: minimal
-    score_composite: 3.5
+    score_composite: 4.0
     slug: qumu
     source: prose
   label: Minimal
@@ -93,7 +93,7 @@ members:
 members_unrated: []
 name: Enghouse
 overview: 'Enghouse publishes its API surface across 3 provider profiles indexed on the APIs.io network,
-  of which 3 carry a rating. The rated members span 26.0 points, from 29.5 down to 3.5.
+  of which 3 carry a rating. The rated members span 25.9 points, from 29.9 down to 4.0.
 
 
   Its highest-rated surfaces are Lifesize, Altitude Software, Qumu.'

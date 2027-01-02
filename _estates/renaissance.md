@@ -12,24 +12,24 @@ description: 'Renaissance Learning, Inc. is a pre-K–12 education technology co
   Renaissance-controlled hosts: the Student Proficiency Service, the Student Pathway Event Proxy and the
   Lexile API.'
 estate_rating:
-  agent_avg: 8.2
+  agent_avg: 8.7
   agent_band: minimal
   agent_native: 0
   agent_raw: 0.0
   agent_ready: 0
   band: emerging
-  best: 17.4
-  composite_avg: 18.6
+  best: 17.0
+  composite_avg: 18.1
   composite_band: emerging
-  composite_raw: 12.9
+  composite_raw: 12.6
   developing: 0
   exemplar: 0
-  rating: 14.4
+  rating: 14.3
   scored: 3
-  spread: 9.3
+  spread: 8.4
   strength: 0
   strong: 0
-  worst: 8.1
+  worst: 8.6
 estate_root: null
 estate_root_name: null
 image: https://www.renaissance.com/wp-content/uploads/2023/04/renaissance-logo-facebook.png
@@ -50,7 +50,7 @@ member_bands:
     name: Nearpod
     relationship: product
     score_band: emerging
-    score_composite: 17.4
+    score_composite: 17.0
     slug: nearpod
     source: prose
   - &id002
@@ -63,7 +63,7 @@ member_bands:
     name: Lalilo
     relationship: acquisition
     score_band: emerging
-    score_composite: 13.2
+    score_composite: 12.3
     slug: lalilo
     source: declared
   label: Emerging
@@ -82,7 +82,7 @@ member_bands:
     name: Freckle Education
     relationship: acquisition
     score_band: minimal
-    score_composite: 8.1
+    score_composite: 8.6
     slug: freckle-education
     source: declared
   label: Minimal
@@ -96,7 +96,7 @@ members:
 members_unrated: []
 name: Renaissance
 overview: 'Renaissance publishes its API surface across 3 provider profiles indexed on the APIs.io network,
-  of which 3 carry a rating. The rated members span 9.3 points, from 17.4 down to 8.1.
+  of which 3 carry a rating. The rated members span 8.4 points, from 17.0 down to 8.6.
 
 
   Its highest-rated surfaces are Nearpod, Lalilo, Freckle Education.'

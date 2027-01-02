@@ -9,24 +9,24 @@ description: RealPage is a multifamily and rental-housing software company offer
   the RPX integration marketplace and provisioned under contract rather than via a public self-serve developer
   portal.
 estate_rating:
-  agent_avg: 9.5
-  agent_band: minimal
+  agent_avg: 10.0
+  agent_band: emerging
   agent_native: 0
   agent_raw: 0.3
   agent_ready: 0
   band: emerging
-  best: 6.8
-  composite_avg: 17.1
+  best: 7.0
+  composite_avg: 16.7
   composite_band: emerging
-  composite_raw: 4.7
+  composite_raw: 5.0
   developing: 0
   exemplar: 0
-  rating: 14.1
+  rating: 14.0
   scored: 2
-  spread: 4.2
+  spread: 4.0
   strength: 0
   strong: 0
-  worst: 2.6
+  worst: 3.0
 estate_root: null
 estate_root_name: null
 image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/realpage.png
@@ -47,7 +47,7 @@ member_bands:
     name: Buildium
     relationship: product
     score_band: minimal
-    score_composite: 6.8
+    score_composite: 7.0
     slug: buildium
     source: prose
   - &id002
@@ -60,7 +60,7 @@ member_bands:
     name: RentMineOnline
     relationship: acquisition
     score_band: minimal
-    score_composite: 2.6
+    score_composite: 3.0
     slug: rentmineonline
     source: prose
   label: Minimal
@@ -93,7 +93,7 @@ members:
 members_unrated: []
 name: RealPage
 overview: 'RealPage publishes its API surface across 3 provider profiles indexed on the APIs.io network,
-  of which 3 carry a rating. The rated members span 4.2 points, from 6.8 down to 2.6.
+  of which 3 carry a rating. The rated members span 4.0 points, from 7.0 down to 3.0.
 
 
   Its highest-rated surfaces are Buildium, RentMineOnline, Rentlytics.'

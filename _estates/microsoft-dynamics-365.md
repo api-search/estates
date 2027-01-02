@@ -5,24 +5,24 @@ description: Microsoft Dynamics 365 is a cloud-based suite of business applicati
   ERP capabilities to help organizations manage sales, marketing, customer service, finance, operations,
   and commerce.
 estate_rating:
-  agent_avg: 23.4
+  agent_avg: 24.3
   agent_band: emerging
   agent_native: 0
-  agent_raw: 40.3
+  agent_raw: 41.6
   agent_ready: 3
   band: thin
   best: 76.7
-  composite_avg: 41.5
+  composite_avg: 40.8
   composite_band: developing
-  composite_raw: 74.0
+  composite_raw: 73.1
   developing: 0
   exemplar: 3
-  rating: 34.3
+  rating: 34.2
   scored: 3
-  spread: 4.5
+  spread: 9.6
   strength: 9
   strong: 0
-  worst: 72.2
+  worst: 67.1
 estate_root: microsoft
 estate_root_name: Microsoft
 image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/microsoft-dynamics-365.png
@@ -49,14 +49,14 @@ member_bands:
   - &id002
     acquired: null
     agent_band: agent-ready
-    agent_score: 39.9
+    agent_score: 43.9
     api_count: 1
     api_count_basis: published
     immediate_parent: microsoft-dynamics-365
     name: Microsoft Dynamics 365 Business Central
     relationship: product
     score_band: exemplar
-    score_composite: 73.1
+    score_composite: 75.4
     slug: microsoft-dynamics-365-business-central
     source: declared
   - &id003
@@ -69,7 +69,7 @@ member_bands:
     name: Microsoft Dynamics NAV
     relationship: product
     score_band: exemplar
-    score_composite: 72.2
+    score_composite: 67.1
     slug: navision
     source: declared
   label: Exemplar
@@ -83,7 +83,7 @@ members:
 members_unrated: []
 name: Microsoft Dynamics 365
 overview: 'Microsoft Dynamics 365 publishes its API surface across 3 provider profiles indexed on the
-  APIs.io network, of which 3 carry a rating. The rated members span 4.5 points, from 76.7 down to 72.2.
+  APIs.io network, of which 3 carry a rating. The rated members span 9.6 points, from 76.7 down to 67.1.
 
 
   Its highest-rated surfaces are Microsoft Dynamics 365 Sales, Microsoft Dynamics 365 Business Central,

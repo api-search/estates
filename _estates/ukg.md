@@ -10,68 +10,74 @@ estate_rating:
   agent_avg: 16.8
   agent_band: emerging
   agent_native: 0
-  agent_raw: 22.8
+  agent_raw: 21.8
   agent_ready: 0
   band: emerging
-  best: 25.1
-  composite_avg: 21.8
+  best: 27.8
+  composite_avg: 22.2
   composite_band: emerging
-  composite_raw: 21.5
+  composite_raw: 23.4
   developing: 0
   exemplar: 0
-  rating: 19.8
+  rating: 20.0
   scored: 3
-  spread: 9.6
+  spread: 12.0
   strength: 0
   strong: 0
-  worst: 15.5
+  worst: 15.8
 estate_root: null
 estate_root_name: null
 image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/ukg.png
 is_subfamily: false
 layout: estate
 member_bands:
-- band: emerging
-  blurb: Early or largely undocumented
-  count: 3
+- band: thin
+  blurb: Limited public surface area
+  count: 2
   items:
   - &id001
     acquired: null
     agent_band: agent-aware
-    agent_score: 27.9
+    agent_score: 26.7
     api_count: 1
     api_count_basis: published
     immediate_parent: ukg
     name: UKG Pro
     relationship: product
-    score_band: emerging
-    score_composite: 25.1
+    score_band: thin
+    score_composite: 27.8
     slug: ukg-pro
     source: declared
   - &id002
     acquired: null
     agent_band: agent-aware
-    agent_score: 26.2
+    agent_score: 25.2
     api_count: 1
     api_count_basis: published
     immediate_parent: ukg
     name: UKG Ready
     relationship: product
-    score_band: emerging
-    score_composite: 23.8
+    score_band: thin
+    score_composite: 26.6
     slug: ukg-ready
     source: declared
+  label: Thin
+  open: false
+- band: emerging
+  blurb: Early or largely undocumented
+  count: 1
+  items:
   - &id003
     acquired: null
     agent_band: agent-aware
-    agent_score: 14.4
+    agent_score: 13.4
     api_count: 0
     api_count_basis: split
     immediate_parent: ukg
     name: Shiftboard
     relationship: product
     score_band: emerging
-    score_composite: 15.5
+    score_composite: 15.8
     slug: shiftboard
     source: prose
   label: Emerging
@@ -85,7 +91,7 @@ members:
 members_unrated: []
 name: UKG
 overview: 'UKG publishes its API surface across 3 provider profiles indexed on the APIs.io network, of
-  which 3 carry a rating. The rated members span 9.6 points, from 25.1 down to 15.5.
+  which 3 carry a rating. The rated members span 12.0 points, from 27.8 down to 15.8.
 
 
   Its highest-rated surfaces are UKG Pro, UKG Ready, Shiftboard.'

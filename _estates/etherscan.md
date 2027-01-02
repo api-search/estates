@@ -7,24 +7,24 @@ description: Etherscan is the leading blockchain explorer, search, API, and anal
   API covers 60+ chains under a single account and API key, with a free tier offering 100,000 daily calls
   and paid tiers up to enterprise.
 estate_rating:
-  agent_avg: 20.7
+  agent_avg: 23.3
   agent_band: emerging
   agent_native: 0
-  agent_raw: 27.0
-  agent_ready: 1
+  agent_raw: 31.1
+  agent_ready: 4
   band: thin
-  best: 42.4
-  composite_avg: 29.7
+  best: 49.8
+  composite_avg: 33.2
   composite_band: thin
-  composite_raw: 36.1
-  developing: 2
+  composite_raw: 42.9
+  developing: 4
   exemplar: 0
-  rating: 26.1
+  rating: 29.2
   scored: 6
-  spread: 15.9
-  strength: 2
+  spread: 12.8
+  strength: 4
   strong: 0
-  worst: 26.5
+  worst: 37.0
 estate_root: null
 estate_root_name: null
 image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/etherscan.png
@@ -33,9 +33,35 @@ layout: estate
 member_bands:
 - band: developing
   blurb: Usable, with meaningful gaps to close
-  count: 2
+  count: 4
   items:
   - &id001
+    acquired: null
+    agent_band: agent-ready
+    agent_score: 34.2
+    api_count: 1
+    api_count_basis: published
+    immediate_parent: etherscan
+    name: BscScan
+    relationship: product
+    score_band: developing
+    score_composite: 49.8
+    slug: bscscan
+    source: declared
+  - &id002
+    acquired: 2024
+    agent_band: agent-ready
+    agent_score: 39.6
+    api_count: 1
+    api_count_basis: published
+    immediate_parent: etherscan
+    name: Solscan
+    relationship: acquisition
+    score_band: developing
+    score_composite: 46.8
+    slug: solscan
+    source: declared
+  - &id003
     acquired: null
     agent_band: agent-aware
     agent_score: 27.1
@@ -45,29 +71,42 @@ member_bands:
     name: Arbiscan
     relationship: product
     score_band: developing
-    score_composite: 42.4
+    score_composite: 43.6
     slug: arbiscan
     source: declared
-  - &id002
+  - &id004
     acquired: null
-    agent_band: agent-aware
-    agent_score: 28.0
+    agent_band: agent-ready
+    agent_score: 29.3
     api_count: 1
     api_count_basis: published
     immediate_parent: etherscan
     name: Optimism Etherscan
     relationship: product
     score_band: developing
-    score_composite: 42.0
+    score_composite: 43.4
     slug: optimistic-etherscan
     source: declared
   label: Developing
   open: false
 - band: thin
   blurb: Limited public surface area
-  count: 4
+  count: 2
   items:
-  - &id003
+  - &id005
+    acquired: null
+    agent_band: agent-ready
+    agent_score: 29.3
+    api_count: 1
+    api_count_basis: published
+    immediate_parent: etherscan
+    name: PolygonScan
+    relationship: product
+    score_band: thin
+    score_composite: 37.1
+    slug: polygonscan
+    source: declared
+  - &id006
     acquired: null
     agent_band: agent-aware
     agent_score: 26.9
@@ -77,47 +116,8 @@ member_bands:
     name: Basescan
     relationship: product
     score_band: thin
-    score_composite: 35.3
+    score_composite: 37.0
     slug: basescan
-    source: declared
-  - &id004
-    acquired: null
-    agent_band: agent-aware
-    agent_score: 25.9
-    api_count: 1
-    api_count_basis: published
-    immediate_parent: etherscan
-    name: BscScan
-    relationship: product
-    score_band: thin
-    score_composite: 35.3
-    slug: bscscan
-    source: declared
-  - &id005
-    acquired: null
-    agent_band: agent-aware
-    agent_score: 23.6
-    api_count: 1
-    api_count_basis: published
-    immediate_parent: etherscan
-    name: PolygonScan
-    relationship: product
-    score_band: thin
-    score_composite: 35.3
-    slug: polygonscan
-    source: declared
-  - &id006
-    acquired: 2024
-    agent_band: agent-ready
-    agent_score: 30.6
-    api_count: 1
-    api_count_basis: published
-    immediate_parent: etherscan
-    name: Solscan
-    relationship: acquisition
-    score_band: thin
-    score_composite: 26.5
-    slug: solscan
     source: declared
   label: Thin
   open: false
@@ -133,10 +133,10 @@ members:
 members_unrated: []
 name: Etherscan
 overview: 'Etherscan publishes its API surface across 6 provider profiles indexed on the APIs.io network,
-  of which 6 carry a rating. The rated members span 15.9 points, from 42.4 down to 26.5.
+  of which 6 carry a rating. The rated members span 12.8 points, from 49.8 down to 37.0.
 
 
-  Its highest-rated surfaces are Arbiscan, Optimism Etherscan, Basescan, BscScan, PolygonScan.'
+  Its highest-rated surfaces are BscScan, Solscan, Arbiscan, Optimism Etherscan, PolygonScan.'
 parent_provider: etherscan
 permalink: /estates/etherscan/
 slug: etherscan

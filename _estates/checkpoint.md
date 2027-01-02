@@ -8,24 +8,24 @@ description: Check Point Software Technologies is a global cybersecurity vendor 
   device management APIs, Harmony Email and Collaboration API, Threat Hunting (TH) API, and CloudGuard
   WAF API.
 estate_rating:
-  agent_avg: 16.9
+  agent_avg: 17.8
   agent_band: emerging
   agent_native: 0
-  agent_raw: 21.5
-  agent_ready: 2
+  agent_raw: 21.6
+  agent_ready: 1
   band: emerging
-  best: 46.8
-  composite_avg: 25.8
+  best: 47.7
+  composite_avg: 25.5
   composite_band: thin
-  composite_raw: 30.5
+  composite_raw: 29.5
   developing: 2
   exemplar: 0
-  rating: 22.2
-  scored: 4
-  spread: 44.2
+  rating: 22.4
+  scored: 5
+  spread: 44.5
   strength: 2
   strong: 0
-  worst: 2.6
+  worst: 3.2
 estate_root: null
 estate_root_name: null
 image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/checkpoint.png
@@ -39,27 +39,27 @@ member_bands:
   - &id001
     acquired: null
     agent_band: agent-ready
-    agent_score: 31.0
+    agent_score: 32.6
     api_count: 23
     api_count_basis: published
     immediate_parent: checkpoint
     name: CloudGuard
     relationship: product
     score_band: developing
-    score_composite: 46.8
+    score_composite: 47.7
     slug: cloudguard
     source: declared
   - &id002
     acquired: 2018
     agent_band: agent-aware
-    agent_score: 26.2
+    agent_score: 28.0
     api_count: 1
     api_count_basis: published
     immediate_parent: checkpoint
     name: Dome9
     relationship: acquisition
     score_band: developing
-    score_composite: 43.6
+    score_composite: 44.1
     slug: dome9
     source: declared
   label: Developing
@@ -70,24 +70,43 @@ member_bands:
   items:
   - &id003
     acquired: null
-    agent_band: agent-ready
-    agent_score: 28.8
+    agent_band: agent-aware
+    agent_score: 28.3
     api_count: 1
     api_count_basis: published
     immediate_parent: checkpoint
     name: Perimeter 81
     relationship: product
     score_band: thin
-    score_composite: 28.9
+    score_composite: 29.7
     slug: perimeter-81
     source: parent-company-property
   label: Thin
+  open: false
+- band: emerging
+  blurb: Early or largely undocumented
+  count: 1
+  items:
+  - &id004
+    acquired: null
+    agent_band: agent-aware
+    agent_score: 19.3
+    api_count: 0
+    api_count_basis: split
+    immediate_parent: checkpoint
+    name: Spectral
+    relationship: acquisition
+    score_band: emerging
+    score_composite: 22.9
+    slug: spectralops
+    source: prose
+  label: Emerging
   open: false
 - band: minimal
   blurb: Almost no public developer surface
   count: 1
   items:
-  - &id004
+  - &id005
     acquired: null
     agent_band: human-only
     agent_score: 0.0
@@ -97,25 +116,26 @@ member_bands:
     name: Veriti.ai
     relationship: acquisition
     score_band: minimal
-    score_composite: 2.6
+    score_composite: 3.2
     slug: veritiai
     source: prose
   label: Minimal
   open: false
-member_on_network: 4
-member_total: 4
+member_on_network: 5
+member_total: 5
 members:
 - *id001
 - *id002
 - *id003
 - *id004
+- *id005
 members_unrated: []
 name: Check Point
-overview: 'Check Point publishes its API surface across 4 provider profiles indexed on the APIs.io network,
-  of which 4 carry a rating. The rated members span 44.2 points, from 46.8 down to 2.6.
+overview: 'Check Point publishes its API surface across 5 provider profiles indexed on the APIs.io network,
+  of which 5 carry a rating. The rated members span 44.5 points, from 47.7 down to 3.2.
 
 
-  Its highest-rated surfaces are CloudGuard, Dome9, Perimeter 81, Veriti.ai.'
+  Its highest-rated surfaces are CloudGuard, Dome9, Perimeter 81, Spectral, Veriti.ai.'
 parent_provider: checkpoint
 permalink: /estates/checkpoint/
 slug: checkpoint

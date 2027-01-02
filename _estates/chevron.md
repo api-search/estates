@@ -10,21 +10,21 @@ description: Chevron Corporation is one of the world's largest integrated energy
   Supplier Relations channels, and investors and stakeholders are served through corporate, sustainability,
   and IR websites.
 estate_rating:
-  agent_avg: 7.3
+  agent_avg: 7.7
   agent_band: minimal
   agent_native: 0
   agent_raw: 0.0
   agent_ready: 0
   band: emerging
-  best: 3.0
-  composite_avg: 13.4
+  best: 7.5
+  composite_avg: 13.7
   composite_band: emerging
-  composite_raw: 2.5
+  composite_raw: 3.9
   developing: 0
   exemplar: 0
-  rating: 11.0
+  rating: 11.3
   scored: 4
-  spread: 1.1
+  spread: 5.6
   strength: 0
   strong: 0
   worst: 1.9
@@ -45,13 +45,26 @@ member_bands:
     api_count: 0
     api_count_basis: split
     immediate_parent: chevron
+    name: Texaco
+    relationship: acquisition
+    score_band: minimal
+    score_composite: 7.5
+    slug: texaco
+    source: prose
+  - &id002
+    acquired: null
+    agent_band: human-only
+    agent_score: 0.0
+    api_count: 0
+    api_count_basis: split
+    immediate_parent: chevron
     name: Hess
     relationship: product
     score_band: minimal
-    score_composite: 3.0
+    score_composite: 3.3
     slug: hess-corporation
     source: declared
-  - &id002
+  - &id003
     acquired: null
     agent_band: human-only
     agent_score: 0.0
@@ -64,7 +77,7 @@ member_bands:
     score_composite: 3.0
     slug: renewable-energy-group
     source: parent-company-property
-  - &id003
+  - &id004
     acquired: null
     agent_band: human-only
     agent_score: 0.0
@@ -77,19 +90,6 @@ member_bands:
     score_composite: 1.9
     slug: noble-energy
     source: declared
-  - &id004
-    acquired: null
-    agent_band: human-only
-    agent_score: 0.0
-    api_count: 0
-    api_count_basis: split
-    immediate_parent: chevron
-    name: Texaco
-    relationship: acquisition
-    score_band: minimal
-    score_composite: 1.9
-    slug: texaco
-    source: prose
   label: Minimal
   open: false
 member_on_network: 4
@@ -102,10 +102,10 @@ members:
 members_unrated: []
 name: Chevron
 overview: 'Chevron publishes its API surface across 4 provider profiles indexed on the APIs.io network,
-  of which 4 carry a rating. The rated members span 1.1 points, from 3.0 down to 1.9.
+  of which 4 carry a rating. The rated members span 5.6 points, from 7.5 down to 1.9.
 
 
-  Its highest-rated surfaces are Hess, Renewable Energy Group, Noble Energy, Texaco.'
+  Its highest-rated surfaces are Texaco, Hess, Renewable Energy Group, Noble Energy.'
 parent_provider: chevron
 permalink: /estates/chevron/
 slug: chevron

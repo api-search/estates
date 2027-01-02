@@ -1,28 +1,28 @@
 ---
-api_total: 60
+api_total: 266
 category: Estates
 description: IBM offers solutions that protect identities and sensitive access for enterprise customers.
   Its IBM Vault® product is highlighted as a tool for identity protection and regulatory compliance, and
   IBM hosts webinars on trust, identity, and governance in the AI era. The company targets organizations
   seeking secure identity management and access control across their systems.
 estate_rating:
-  agent_avg: 12.7
+  agent_avg: 23.9
   agent_band: emerging
   agent_native: 0
-  agent_raw: 12.6
-  agent_ready: 4
-  band: emerging
-  best: 67.3
-  composite_avg: 26.2
+  agent_raw: 25.2
+  agent_ready: 19
+  band: thin
+  best: 69.1
+  composite_avg: 35.9
   composite_band: thin
-  composite_raw: 26.7
-  developing: 9
-  exemplar: 1
-  rating: 20.8
-  scored: 37
-  spread: 67.3
-  strength: 16
-  strong: 2
+  composite_raw: 37.8
+  developing: 11
+  exemplar: 2
+  rating: 31.1
+  scored: 38
+  spread: 69.1
+  strength: 35
+  strong: 9
   worst: 0.0
 estate_root: null
 estate_root_name: null
@@ -32,267 +32,365 @@ layout: estate
 member_bands:
 - band: exemplar
   blurb: Complete, well-documented, and agent-ready
-  count: 1
+  count: 2
   items:
   - &id001
+    acquired: null
+    agent_band: agent-ready
+    agent_score: 39.6
+    api_count: 5
+    api_count_basis: published
+    immediate_parent: red-hat
+    name: Red Hat Ansible Automation Platform
+    relationship: product
+    score_band: exemplar
+    score_composite: 69.1
+    slug: red-hat-ansible-automation-platform
+    source: declared
+  - &id002
     acquired: 2019
     agent_band: agent-ready
-    agent_score: 42.9
-    api_count: 6
-    api_count_basis: published
+    agent_score: 41.5
+    api_count: 75
+    api_count_basis: split
     immediate_parent: ibm
     name: Red Hat
     relationship: acquisition
     score_band: exemplar
-    score_composite: 67.3
+    score_composite: 67.6
     slug: red-hat
     source: declared
   label: Exemplar
   open: true
 - band: strong
   blurb: Solid coverage with minor gaps
-  count: 2
+  count: 9
   items:
-  - &id002
-    acquired: null
-    agent_band: agent-ready
-    agent_score: 37.0
-    api_count: 5
-    api_count_basis: published
-    immediate_parent: red-hat
-    name: Red Hat Ansible Automation Platform
-    relationship: product
-    score_band: strong
-    score_composite: 66.2
-    slug: red-hat-ansible-automation-platform
-    source: declared
   - &id003
     acquired: null
     agent_band: agent-ready
-    agent_score: 55.6
+    agent_score: 30.9
+    api_count: 11
+    api_count_basis: published
+    immediate_parent: red-hat
+    name: Red Hat OpenShift
+    relationship: product
+    score_band: strong
+    score_composite: 65.5
+    slug: red-hat-openshift
+    source: declared
+  - &id004
+    acquired: null
+    agent_band: agent-aware
+    agent_score: 26.8
+    api_count: 19
+    api_count_basis: published
+    immediate_parent: red-hat
+    name: Red Hat 3scale
+    relationship: product
+    score_band: strong
+    score_composite: 62.2
+    slug: red-hat-3scale
+    source: declared
+  - &id005
+    acquired: null
+    agent_band: agent-ready
+    agent_score: 53.3
     api_count: 5
     api_count_basis: published
     immediate_parent: ibm
     name: IBM API Connect
     relationship: product
     score_band: strong
-    score_composite: 60.2
+    score_composite: 62.1
     slug: ibm-api-connect
+    source: declared
+  - &id006
+    acquired: null
+    agent_band: agent-ready
+    agent_score: 50.9
+    api_count: 1
+    api_count_basis: published
+    immediate_parent: ibm
+    name: IBM Language Translator
+    relationship: product
+    score_band: strong
+    score_composite: 62.0
+    slug: ibm-translate
+    source: declared
+  - &id007
+    acquired: null
+    agent_band: agent-ready
+    agent_score: 42.7
+    api_count: 1
+    api_count_basis: published
+    immediate_parent: ibm
+    name: Instana
+    relationship: acquisition
+    score_band: strong
+    score_composite: 58.7
+    slug: instana
+    source: declared
+  - &id008
+    acquired: null
+    agent_band: agent-ready
+    agent_score: 32.2
+    api_count: 7
+    api_count_basis: published
+    immediate_parent: red-hat
+    name: Red Hat Enterprise Linux 8
+    relationship: product
+    score_band: strong
+    score_composite: 57.7
+    slug: red-hat-enterprise-linux-8
+    source: declared
+  - &id009
+    acquired: null
+    agent_band: agent-ready
+    agent_score: 45.8
+    api_count: 3
+    api_count_basis: published
+    immediate_parent: ibm
+    name: IBM Turbonomic
+    relationship: acquisition
+    score_band: strong
+    score_composite: 56.5
+    slug: turbonomic
+    source: declared
+  - &id010
+    acquired: null
+    agent_band: agent-ready
+    agent_score: 46.6
+    api_count: 1
+    api_count_basis: published
+    immediate_parent: ibm
+    name: IBM Db2
+    relationship: product
+    score_band: strong
+    score_composite: 55.6
+    slug: ibm-db2
+    source: declared
+  - &id011
+    acquired: 2007
+    agent_band: agent-ready
+    agent_score: 47.9
+    api_count: 63
+    api_count_basis: published
+    immediate_parent: software-ag
+    name: Web Methods
+    relationship: acquisition
+    score_band: strong
+    score_composite: 55.2
+    slug: web-methods
     source: declared
   label: Strong
   open: true
 - band: developing
   blurb: Usable, with meaningful gaps to close
-  count: 9
+  count: 11
   items:
-  - &id004
+  - &id012
     acquired: null
-    agent_band: agent-aware
-    agent_score: 23.9
+    agent_band: agent-ready
+    agent_score: 40.7
     api_count: 2
     api_count_basis: published
-    immediate_parent: red-hat
-    name: Red Hat OpenShift
-    relationship: product
-    score_band: developing
-    score_composite: 53.9
-    slug: red-hat-openshift
-    source: declared
-  - &id005
-    acquired: null
-    agent_band: agent-aware
-    agent_score: 23.2
-    api_count: 1
-    api_count_basis: published
     immediate_parent: ibm
-    name: DataStax
+    name: IBM Cloud Kubernetes
     relationship: product
     score_band: developing
-    score_composite: 53.2
-    slug: datastax
-    source: parent-company-property
-  - &id006
-    acquired: null
-    agent_band: agent-aware
-    agent_score: 23.9
-    api_count: 5
-    api_count_basis: published
-    immediate_parent: red-hat
-    name: Red Hat 3scale
-    relationship: product
-    score_band: developing
-    score_composite: 51.0
-    slug: red-hat-3scale
+    score_composite: 53.5
+    slug: ibm-cloud-kubernetes
     source: declared
-  - &id007
+  - &id013
     acquired: null
-    agent_band: agent-aware
-    agent_score: 18.6
-    api_count: 1
-    api_count_basis: published
-    immediate_parent: ibm
-    name: IBM Turbonomic
-    relationship: acquisition
-    score_band: developing
-    score_composite: 48.3
-    slug: turbonomic
-    source: declared
-  - &id008
-    acquired: 2019
-    agent_band: agent-aware
-    agent_score: 7.7
-    api_count: 7
-    api_count_basis: split
-    immediate_parent: apptio
-    name: Cloudability
-    relationship: acquisition
-    score_band: developing
-    score_composite: 45.7
-    slug: cloudability
-    source: declared
-  - &id009
-    acquired: null
-    agent_band: agent-aware
-    agent_score: 19.4
+    agent_band: agent-ready
+    agent_score: 39.7
     api_count: 1
     api_count_basis: split
     immediate_parent: ibm
     name: OpenPages
     relationship: acquisition
     score_band: developing
-    score_composite: 45.4
+    score_composite: 53.4
     slug: openpages
     source: declared
-  - &id010
+  - &id014
     acquired: null
     agent_band: agent-ready
-    agent_score: 29.7
-    api_count: 1
-    api_count_basis: published
-    immediate_parent: red-hat
-    name: Red Hat Enterprise Linux 8
-    relationship: product
-    score_band: developing
-    score_composite: 44.8
-    slug: red-hat-enterprise-linux-8
-    source: declared
-  - &id011
-    acquired: null
-    agent_band: agent-aware
-    agent_score: 27.2
+    agent_score: 29.4
     api_count: 1
     api_count_basis: published
     immediate_parent: ibm
-    name: IBM Language Translator
+    name: DataStax
     relationship: product
     score_band: developing
-    score_composite: 43.7
-    slug: ibm-translate
+    score_composite: 52.6
+    slug: datastax
+    source: parent-company-property
+  - &id015
+    acquired: null
+    agent_band: agent-ready
+    agent_score: 49.6
+    api_count: 20
+    api_count_basis: published
+    immediate_parent: software-ag
+    name: webMethods
+    relationship: acquisition
+    score_band: developing
+    score_composite: 52.2
+    slug: webmethods
+    source: prose
+  - &id016
+    acquired: null
+    agent_band: agent-ready
+    agent_score: 38.3
+    api_count: 24
+    api_count_basis: published
+    immediate_parent: ibm
+    name: StreamSets
+    relationship: acquisition
+    score_band: developing
+    score_composite: 50.3
+    slug: streamsets
     source: declared
-  - &id012
+  - &id017
+    acquired: null
+    agent_band: agent-ready
+    agent_score: 45.2
+    api_count: 4
+    api_count_basis: published
+    immediate_parent: ibm
+    name: IBM App Connect
+    relationship: product
+    score_band: developing
+    score_composite: 50.1
+    slug: ibm-app-connect
+    source: declared
+  - &id018
+    acquired: 2023
+    agent_band: agent-ready
+    agent_score: 39.3
+    api_count: 2
+    api_count_basis: published
+    immediate_parent: ibm
+    name: Apptio
+    relationship: acquisition
+    score_band: developing
+    score_composite: 46.8
+    slug: apptio
+    source: declared
+  - &id019
     acquired: null
     agent_band: agent-aware
-    agent_score: 24.1
+    agent_score: 28.3
     api_count: 1
     api_count_basis: published
     immediate_parent: datastax
     name: Langflow
     relationship: product
     score_band: developing
-    score_composite: 42.4
+    score_composite: 45.2
     slug: langflow
     source: parent-company-property
-  label: Developing
-  open: false
-- band: thin
-  blurb: Limited public surface area
-  count: 4
-  items:
-  - &id013
-    acquired: 2024
+  - &id020
+    acquired: null
     agent_band: agent-aware
-    agent_score: 19.2
+    agent_score: 23.6
+    api_count: 4
+    api_count_basis: split
+    immediate_parent: ibm
+    name: IBM Watson
+    relationship: product
+    score_band: developing
+    score_composite: 42.8
+    slug: ibm-watson
+    source: declared
+  - &id021
+    acquired: 2024
+    agent_band: agent-ready
+    agent_score: 29.7
     api_count: 1
     api_count_basis: published
     immediate_parent: ibm
     name: Software AG
     relationship: acquisition
-    score_band: thin
-    score_composite: 33.6
+    score_band: developing
+    score_composite: 42.8
     slug: software-ag
     source: declared
-  - &id014
-    acquired: null
-    agent_band: agent-aware
-    agent_score: 22.2
-    api_count: 1
-    api_count_basis: published
-    immediate_parent: ibm
-    name: Instana
-    relationship: acquisition
-    score_band: thin
-    score_composite: 32.7
-    slug: instana
-    source: declared
-  - &id015
-    acquired: 2023
-    agent_band: agent-aware
-    agent_score: 26.6
-    api_count: 1
-    api_count_basis: published
-    immediate_parent: ibm
-    name: Apptio
-    relationship: acquisition
-    score_band: thin
-    score_composite: 32.3
-    slug: apptio
-    source: declared
-  - &id016
+  - &id022
     acquired: 2025
-    agent_band: agent-aware
-    agent_score: 18.8
+    agent_band: agent-ready
+    agent_score: 31.4
     api_count: 1
     api_count_basis: published
     immediate_parent: ibm
     name: HashiCorp
     relationship: acquisition
-    score_band: thin
-    score_composite: 29.4
+    score_band: developing
+    score_composite: 41.5
     slug: hashicorp
     source: declared
-  label: Thin
+  label: Developing
   open: false
-- band: emerging
-  blurb: Early or largely undocumented
-  count: 11
+- band: thin
+  blurb: Limited public surface area
+  count: 5
   items:
-  - &id017
+  - &id023
     acquired: null
     agent_band: agent-aware
-    agent_score: 15.8
-    api_count: 5
+    agent_score: 24.6
+    api_count: 1
+    api_count_basis: split
+    immediate_parent: ibm
+    name: IBM Text to Speech
+    relationship: product
+    score_band: thin
+    score_composite: 38.7
+    slug: ibm-text-to-speech
+    source: declared
+  - &id024
+    acquired: null
+    agent_band: agent-aware
+    agent_score: 24.5
+    api_count: 3
+    api_count_basis: split
+    immediate_parent: ibm
+    name: IBM QRadar SIEM
+    relationship: acquisition
+    score_band: thin
+    score_composite: 33.9
+    slug: qradar
+    source: declared
+  - &id025
+    acquired: null
+    agent_band: agent-aware
+    agent_score: 8.8
+    api_count: 1
+    api_count_basis: split
+    immediate_parent: ibm
+    name: Watson Natural Language Understanding
+    relationship: acquisition
+    score_band: thin
+    score_composite: 33.1
+    slug: watson-natural-language-understanding
+    source: declared
+  - &id026
+    acquired: null
+    agent_band: agent-aware
+    agent_score: 20.3
+    api_count: 6
     api_count_basis: split
     immediate_parent: red-hat
     name: JBoss
     relationship: subsidiary
-    score_band: emerging
-    score_composite: 25.7
+    score_band: thin
+    score_composite: 31.5
     slug: jboss
     source: prose
-  - &id018
-    acquired: null
-    agent_band: agent-aware
-    agent_score: 18.0
-    api_count: 1
-    api_count_basis: split
-    immediate_parent: ibm
-    name: NS1
-    relationship: product
-    score_band: emerging
-    score_composite: 23.0
-    slug: ns1
-    source: parent-company-property
-  - &id019
+  - &id027
     acquired: null
     agent_band: human-only
     agent_score: 0.0
@@ -301,121 +399,43 @@ member_bands:
     immediate_parent: ibm
     name: Netezza
     relationship: acquisition
-    score_band: emerging
-    score_composite: 22.6
+    score_band: thin
+    score_composite: 27.0
     slug: netezza
     source: declared
-  - &id020
+  label: Thin
+  open: false
+- band: emerging
+  blurb: Early or largely undocumented
+  count: 3
+  items:
+  - &id028
     acquired: null
-    agent_band: human-only
-    agent_score: 3.1
-    api_count: 2
-    api_count_basis: split
-    immediate_parent: ibm
-    name: IBM QRadar Security Intelligence Platform
-    relationship: acquisition
-    score_band: emerging
-    score_composite: 20.3
-    slug: qradar
-    source: declared
-  - &id021
-    acquired: null
-    agent_band: human-only
-    agent_score: 0.0
+    agent_band: agent-aware
+    agent_score: 19.7
     api_count: 1
     api_count_basis: split
     immediate_parent: ibm
-    name: StreamSets
-    relationship: acquisition
-    score_band: emerging
-    score_composite: 19.9
-    slug: streamsets
-    source: declared
-  - &id022
-    acquired: null
-    agent_band: human-only
-    agent_score: 1.7
-    api_count: 1
-    api_count_basis: split
-    immediate_parent: ibm
-    name: IBM Cloud Kubernetes
+    name: NS1
     relationship: product
     score_band: emerging
-    score_composite: 19.7
-    slug: ibm-cloud-kubernetes
-    source: declared
-  - &id023
+    score_composite: 25.0
+    slug: ns1
+    source: parent-company-property
+  - &id029
     acquired: null
     agent_band: human-only
-    agent_score: 0.6
-    api_count: 4
-    api_count_basis: split
-    immediate_parent: ibm
-    name: IBM Watson
-    relationship: product
-    score_band: emerging
-    score_composite: 18.5
-    slug: ibm-watson
-    source: declared
-  - &id024
-    acquired: null
-    agent_band: human-only
-    agent_score: 0.0
+    agent_score: 2.7
     api_count: 0
     api_count_basis: split
     immediate_parent: ibm
     name: Databand
     relationship: product
     score_band: emerging
-    score_composite: 16.4
+    score_composite: 17.1
     slug: databand
     source: parent-company-property
-  - &id025
-    acquired: null
-    agent_band: human-only
-    agent_score: 0.0
-    api_count: 2
-    api_count_basis: split
-    immediate_parent: ibm
-    name: IBM Db2
-    relationship: product
-    score_band: emerging
-    score_composite: 14.0
-    slug: ibm-db2
-    source: declared
-  - &id026
-    acquired: null
-    agent_band: human-only
-    agent_score: 0.6
-    api_count: 1
-    api_count_basis: split
-    immediate_parent: ibm
-    name: IBM App Connect
-    relationship: product
-    score_band: emerging
-    score_composite: 13.6
-    slug: ibm-app-connect
-    source: declared
-  - &id027
-    acquired: 2007
-    agent_band: human-only
-    agent_score: 2.5
-    api_count: 0
-    api_count_basis: split
-    immediate_parent: software-ag
-    name: Web Methods
-    relationship: acquisition
-    score_band: emerging
-    score_composite: 12.4
-    slug: web-methods
-    source: declared
-  label: Emerging
-  open: false
-- band: minimal
-  blurb: Almost no public developer surface
-  count: 10
-  items:
-  - &id028
+  - &id030
     acquired: null
     agent_band: human-only
     agent_score: 0.6
@@ -424,47 +444,27 @@ member_bands:
     immediate_parent: ibm
     name: API Harmony
     relationship: initiative
-    score_band: minimal
-    score_composite: 9.3
+    score_band: emerging
+    score_composite: 11.9
     slug: api-harmony
     source: declared
-  - &id029
-    acquired: null
-    agent_band: human-only
-    agent_score: 1.1
-    api_count: 1
-    api_count_basis: split
-    immediate_parent: ibm
-    name: IBM Text to Speech
-    relationship: product
-    score_band: minimal
-    score_composite: 7.3
-    slug: ibm-text-to-speech
-    source: declared
-  - &id030
-    acquired: null
-    agent_band: human-only
-    agent_score: 1.1
-    api_count: 1
-    api_count_basis: split
-    immediate_parent: ibm
-    name: Watson Natural Language Understanding
-    relationship: acquisition
-    score_band: minimal
-    score_composite: 5.4
-    slug: watson-natural-language-understanding
-    source: declared
+  label: Emerging
+  open: false
+- band: minimal
+  blurb: Almost no public developer surface
+  count: 8
+  items:
   - &id031
     acquired: null
     agent_band: human-only
-    agent_score: 0.0
+    agent_score: 1.9
     api_count: 0
     api_count_basis: split
     immediate_parent: red-hat-openshift
     name: CoreOS
     relationship: product
     score_band: minimal
-    score_composite: 3.2
+    score_composite: 4.9
     slug: coreos
     source: prose
   - &id032
@@ -477,7 +477,7 @@ member_bands:
     name: Ahana
     relationship: product
     score_band: minimal
-    score_composite: 2.6
+    score_composite: 2.7
     slug: ahana
     source: parent-company-property
   - &id033
@@ -490,7 +490,7 @@ member_bands:
     name: Qumranet
     relationship: acquisition
     score_band: minimal
-    score_composite: 2.6
+    score_composite: 2.7
     slug: qumranet
     source: prose
   - &id034
@@ -503,10 +503,23 @@ member_bands:
     name: Seek AI
     relationship: product
     score_band: minimal
-    score_composite: 2.1
+    score_composite: 2.5
     slug: seek-ai
     source: parent-company-property
   - &id035
+    acquired: null
+    agent_band: human-only
+    agent_score: 0.0
+    api_count: 1
+    api_count_basis: split
+    immediate_parent: red-hat
+    name: Neural Magic
+    relationship: acquisition
+    score_band: minimal
+    score_composite: 2.4
+    slug: neural-magic
+    source: prose
+  - &id036
     acquired: null
     agent_band: human-only
     agent_score: 0.0
@@ -519,7 +532,7 @@ member_bands:
     score_composite: 0.0
     slug: blekko
     source: prose
-  - &id036
+  - &id037
     acquired: null
     agent_band: human-only
     agent_score: 0.0
@@ -532,7 +545,7 @@ member_bands:
     score_composite: 0.0
     slug: cross-access
     source: prose
-  - &id037
+  - &id038
     acquired: null
     agent_band: human-only
     agent_score: 0.0
@@ -551,7 +564,7 @@ member_bands:
   blurb: Not yet scored
   count: 5
   items:
-  - &id038
+  - &id039
     acquired: null
     agent_band: null
     agent_score: null
@@ -564,7 +577,7 @@ member_bands:
     score_composite: null
     slug: celequest
     source: parent-company-property
-  - &id039
+  - &id040
     acquired: null
     agent_band: null
     agent_score: null
@@ -577,7 +590,7 @@ member_bands:
     score_composite: null
     slug: compose
     source: parent-company-property
-  - &id040
+  - &id041
     acquired: null
     agent_band: null
     agent_score: null
@@ -590,7 +603,7 @@ member_bands:
     score_composite: null
     slug: coremetrics
     source: parent-company-property
-  - &id041
+  - &id042
     acquired: null
     agent_band: null
     agent_score: null
@@ -603,7 +616,7 @@ member_bands:
     score_composite: null
     slug: internet-security-systems
     source: parent-company-property
-  - &id042
+  - &id043
     acquired: null
     agent_band: null
     agent_score: null
@@ -618,8 +631,8 @@ member_bands:
     source: prose
   label: Unrated
   open: false
-member_on_network: 42
-member_total: 42
+member_on_network: 43
+member_total: 43
 members:
 - *id001
 - *id002
@@ -663,14 +676,15 @@ members:
 - *id040
 - *id041
 - *id042
+- *id043
 members_unrated: []
 name: IBM
-overview: 'IBM publishes its API surface across 42 provider profiles indexed on the APIs.io network, of
-  which 42 carry a rating. The rated members span 67.3 points, from 67.3 down to 0.0.
+overview: 'IBM publishes its API surface across 43 provider profiles indexed on the APIs.io network, of
+  which 43 carry a rating. The rated members span 69.1 points, from 69.1 down to 0.0.
 
 
-  Its highest-rated surfaces are Red Hat, Red Hat Ansible Automation Platform, IBM API Connect, Red Hat
-  OpenShift, DataStax.'
+  Its highest-rated surfaces are Red Hat Ansible Automation Platform, Red Hat, Red Hat OpenShift, Red
+  Hat 3scale, IBM API Connect.'
 parent_provider: ibm
 permalink: /estates/ibm/
 slug: ibm
@@ -679,36 +693,40 @@ source_heading: Source (apis.yml)
 source_yaml_url: https://artifacts.apis.io/ibm/apis.yml
 subfamilies:
 - has_page: true
-  member_count: 8
+  member_count: 9
   members:
   - name: Red Hat Ansible Automation Platform
-    score_band: strong
-    score_composite: 66.2
+    score_band: exemplar
+    score_composite: 69.1
     slug: red-hat-ansible-automation-platform
   - name: Red Hat OpenShift
-    score_band: developing
-    score_composite: 53.9
+    score_band: strong
+    score_composite: 65.5
     slug: red-hat-openshift
   - name: Red Hat 3scale
-    score_band: developing
-    score_composite: 51.0
+    score_band: strong
+    score_composite: 62.2
     slug: red-hat-3scale
   - name: Red Hat Enterprise Linux 8
-    score_band: developing
-    score_composite: 44.8
+    score_band: strong
+    score_composite: 57.7
     slug: red-hat-enterprise-linux-8
   - name: JBoss
-    score_band: emerging
-    score_composite: 25.7
+    score_band: thin
+    score_composite: 31.5
     slug: jboss
   - name: CoreOS
     score_band: minimal
-    score_composite: 3.2
+    score_composite: 4.9
     slug: coreos
   - name: Qumranet
     score_band: minimal
-    score_composite: 2.6
+    score_composite: 2.7
     slug: qumranet
+  - name: Neural Magic
+    score_band: minimal
+    score_composite: 2.4
+    slug: neural-magic
   - name: NeuralMagic
     score_band: null
     score_composite: null
@@ -718,38 +736,31 @@ subfamilies:
   permalink: /estates/red-hat/
   slug: red-hat
 - has_page: false
-  member_count: 1
+  member_count: 2
   members:
-  - name: Cloudability
+  - name: Web Methods
+    score_band: strong
+    score_composite: 55.2
+    slug: web-methods
+  - name: webMethods
     score_band: developing
-    score_composite: 45.7
-    slug: cloudability
-  name: Apptio
+    score_composite: 52.2
+    slug: webmethods
+  name: Software AG
   on_network: true
-  permalink: /estates/apptio/
-  slug: apptio
+  permalink: /estates/software-ag/
+  slug: software-ag
 - has_page: false
   member_count: 1
   members:
   - name: Langflow
     score_band: developing
-    score_composite: 42.4
+    score_composite: 45.2
     slug: langflow
   name: DataStax
   on_network: true
   permalink: /estates/datastax/
   slug: datastax
-- has_page: false
-  member_count: 1
-  members:
-  - name: Web Methods
-    score_band: emerging
-    score_composite: 12.4
-    slug: web-methods
-  name: Software AG
-  on_network: true
-  permalink: /estates/software-ag/
-  slug: software-ag
 subfamily_page_count: 1
 tags:
 - Database

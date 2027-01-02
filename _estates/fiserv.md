@@ -1,24 +1,27 @@
 ---
-api_total: 2
+api_total: 0
 category: Estates
-description: Fiserv is a global provider of financial services technology solutions, offering a wide range
-  of products and services to help clients in the banking, payments, and wealth management industries.
+description: Fiserv provides commerce, billing and payments solutions for large merchants and corporates,
+  all‑in‑one systems for small businesses, and integrated digital banking platforms for banks, credit
+  unions and large financial institutions. It also offers embedded finance and payment connectivity for
+  fintechs, public‑sector entities, and software providers and ISVs. The company serves financial institutions,
+  merchants, fintechs, public sector organizations and software vendors worldwide.
 estate_rating:
-  agent_avg: 7.3
+  agent_avg: 8.7
   agent_band: minimal
   agent_native: 0
-  agent_raw: 1.4
+  agent_raw: 0.0
   agent_ready: 0
   band: emerging
-  best: 15.8
-  composite_avg: 14.4
+  best: 5.8
+  composite_avg: 14.1
   composite_band: emerging
-  composite_raw: 6.8
+  composite_raw: 1.9
   developing: 0
   exemplar: 0
-  rating: 11.6
-  scored: 5
-  spread: 15.8
+  rating: 11.9
+  scored: 3
+  spread: 5.8
   strength: 0
   strong: 0
   worst: 0.0
@@ -28,43 +31,11 @@ image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/fiserv.png
 is_subfamily: false
 layout: estate
 member_bands:
-- band: emerging
-  blurb: Early or largely undocumented
-  count: 2
-  items:
-  - &id001
-    acquired: null
-    agent_band: agent-aware
-    agent_score: 7.0
-    api_count: 2
-    api_count_basis: split
-    immediate_parent: fiserv
-    name: First Data (Fiserv)
-    relationship: acquisition
-    score_band: emerging
-    score_composite: 15.8
-    slug: first-data
-    source: declared
-  - &id002
-    acquired: null
-    agent_band: human-only
-    agent_score: 0.0
-    api_count: 0
-    api_count_basis: split
-    immediate_parent: first-data
-    name: Salido
-    relationship: acquisition
-    score_band: emerging
-    score_composite: 12.9
-    slug: salido
-    source: prose
-  label: Emerging
-  open: false
 - band: minimal
   blurb: Almost no public developer surface
   count: 3
   items:
-  - &id003
+  - &id001
     acquired: null
     agent_band: human-only
     agent_score: 0.0
@@ -74,10 +45,10 @@ member_bands:
     name: BentoBox
     relationship: product
     score_band: minimal
-    score_composite: 5.4
+    score_composite: 5.8
     slug: bentobox
     source: prose
-  - &id004
+  - &id002
     acquired: null
     agent_band: human-only
     agent_score: 0.0
@@ -90,7 +61,7 @@ member_bands:
     score_composite: 0.0
     slug: corillian
     source: prose
-  - &id005
+  - &id003
     acquired: null
     agent_band: human-only
     agent_score: 0.0
@@ -109,13 +80,13 @@ member_bands:
   blurb: Not yet scored
   count: 1
   items:
-  - &id006
+  - &id004
     acquired: null
     agent_band: null
     agent_score: null
     api_count: 0
     api_count_basis: split
-    immediate_parent: first-data
+    immediate_parent: fiserv
     name: Clover Networks
     relationship: acquisition
     score_band: null
@@ -124,44 +95,27 @@ member_bands:
     source: prose
   label: Unrated
   open: false
-member_on_network: 6
-member_total: 6
+member_on_network: 4
+member_total: 4
 members:
 - *id001
 - *id002
 - *id003
 - *id004
-- *id005
-- *id006
 members_unrated: []
 name: Fiserv
-overview: 'Fiserv publishes its API surface across 6 provider profiles indexed on the APIs.io network,
-  of which 6 carry a rating. The rated members span 15.8 points, from 15.8 down to 0.0.
+overview: 'Fiserv publishes its API surface across 4 provider profiles indexed on the APIs.io network,
+  of which 4 carry a rating. The rated members span 5.8 points, from 5.8 down to 0.0.
 
 
-  Its highest-rated surfaces are First Data (Fiserv), Salido, BentoBox, Corillian, Fincentric.'
+  Its highest-rated surfaces are BentoBox, Corillian, Fincentric, Clover Networks.'
 parent_provider: fiserv
 permalink: /estates/fiserv/
 slug: fiserv
 source_filename: apis.yml
 source_heading: Source (apis.yml)
 source_yaml_url: https://artifacts.apis.io/fiserv/apis.yml
-subfamilies:
-- has_page: false
-  member_count: 2
-  members:
-  - name: Salido
-    score_band: emerging
-    score_composite: 12.9
-    slug: salido
-  - name: Clover Networks
-    score_band: null
-    score_composite: null
-    slug: clover-networks
-  name: First Data (Fiserv)
-  on_network: true
-  permalink: /estates/first-data/
-  slug: first-data
+subfamilies: []
 subfamily_page_count: 0
 tags:
 - Banking
@@ -170,5 +124,8 @@ tags:
 - Wealth Management
 - Fortune 500
 - Payment Processing
+- Merchant Services
+- Financial Services
+- Transaction Processing
 title: Fiserv
 ---

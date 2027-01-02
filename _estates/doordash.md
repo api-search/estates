@@ -11,24 +11,24 @@ description: DoorDash is an on-demand local commerce platform whose developer pr
   HS256 JSON Web Token the caller signs itself, and DoorDash serves each OpenAPI definition as plain YAML
   from developer.doordash.com.
 estate_rating:
-  agent_avg: 8.2
+  agent_avg: 8.7
   agent_band: minimal
   agent_native: 0
   agent_raw: 0.0
   agent_ready: 0
   band: emerging
-  best: 5.6
-  composite_avg: 15.1
+  best: 5.8
+  composite_avg: 14.8
   composite_band: emerging
-  composite_raw: 3.6
+  composite_raw: 3.8
   developing: 0
   exemplar: 0
-  rating: 12.3
+  rating: 12.4
   scored: 3
-  spread: 3.0
+  spread: 3.1
   strength: 0
   strong: 0
-  worst: 2.6
+  worst: 2.7
 estate_root: null
 estate_root_name: null
 image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/doordash.png
@@ -49,7 +49,7 @@ member_bands:
     name: Bbot
     relationship: acquisition
     score_band: minimal
-    score_composite: 5.6
+    score_composite: 5.8
     slug: bbot
     source: prose
   - &id002
@@ -62,7 +62,7 @@ member_bands:
     name: Caviar
     relationship: acquisition
     score_band: minimal
-    score_composite: 2.6
+    score_composite: 2.9
     slug: caviar
     source: prose
   - &id003
@@ -75,7 +75,7 @@ member_bands:
     name: chowbotics
     relationship: acquisition
     score_band: minimal
-    score_composite: 2.6
+    score_composite: 2.7
     slug: chowbotics
     source: prose
   label: Minimal
@@ -89,7 +89,7 @@ members:
 members_unrated: []
 name: Doordash
 overview: 'Doordash publishes its API surface across 3 provider profiles indexed on the APIs.io network,
-  of which 3 carry a rating. The rated members span 3.0 points, from 5.6 down to 2.6.
+  of which 3 carry a rating. The rated members span 3.1 points, from 5.8 down to 2.7.
 
 
   Its highest-rated surfaces are Bbot, Caviar, chowbotics.'

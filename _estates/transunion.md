@@ -8,24 +8,24 @@ description: A global information and insights company providing credit reportin
   2021 — publishes an open, MIT-licensed OpenAPI for the STIR/SHAKEN call authentication and verification
   service.
 estate_rating:
-  agent_avg: 8.2
+  agent_avg: 8.7
   agent_band: minimal
   agent_native: 0
   agent_raw: 0.0
   agent_ready: 0
   band: emerging
-  best: 9.6
-  composite_avg: 15.7
+  best: 9.8
+  composite_avg: 15.4
   composite_band: emerging
-  composite_raw: 5.0
+  composite_raw: 5.3
   developing: 0
   exemplar: 0
   rating: 12.7
   scored: 3
-  spread: 7.1
+  spread: 7.0
   strength: 0
   strong: 0
-  worst: 2.5
+  worst: 2.8
 estate_root: null
 estate_root_name: null
 image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/transunion.png
@@ -46,7 +46,7 @@ member_bands:
     name: iovation
     relationship: product
     score_band: minimal
-    score_composite: 9.6
+    score_composite: 9.8
     slug: iovation
     source: parent-company-property
   - &id002
@@ -59,7 +59,7 @@ member_bands:
     name: eBureau
     relationship: acquisition
     score_band: minimal
-    score_composite: 3.0
+    score_composite: 3.2
     slug: ebureau
     source: prose
   - &id003
@@ -72,7 +72,7 @@ member_bands:
     name: Trustid
     relationship: acquisition
     score_band: minimal
-    score_composite: 2.5
+    score_composite: 2.8
     slug: trustid
     source: prose
   label: Minimal
@@ -86,7 +86,7 @@ members:
 members_unrated: []
 name: TransUnion
 overview: 'TransUnion publishes its API surface across 3 provider profiles indexed on the APIs.io network,
-  of which 3 carry a rating. The rated members span 7.1 points, from 9.6 down to 2.5.
+  of which 3 carry a rating. The rated members span 7.0 points, from 9.8 down to 2.8.
 
 
   Its highest-rated surfaces are iovation, eBureau, Trustid.'

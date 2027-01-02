@@ -1,26 +1,26 @@
 ---
-api_total: 213
+api_total: 204
 category: Estates
 description: Collection of Oracle's APIs and developer resources across cloud infrastructure, databases,
   AI services, SaaS applications, and platform services.
 estate_rating:
-  agent_avg: 17.5
+  agent_avg: 18.4
   agent_band: emerging
-  agent_native: 1
-  agent_raw: 18.2
-  agent_ready: 8
-  band: emerging
-  best: 82.0
-  composite_avg: 29.8
+  agent_native: 0
+  agent_raw: 19.1
+  agent_ready: 13
+  band: thin
+  best: 80.9
+  composite_avg: 35.4
   composite_band: thin
-  composite_raw: 31.0
-  developing: 13
+  composite_raw: 37.5
+  developing: 5
   exemplar: 3
-  rating: 24.9
-  scored: 31
-  spread: 82.0
-  strength: 22
-  strong: 0
+  rating: 28.6
+  scored: 33
+  spread: 80.9
+  strength: 36
+  strong: 11
   worst: 0.0
 estate_root: null
 estate_root_name: null
@@ -35,127 +35,62 @@ member_bands:
   - &id001
     acquired: null
     agent_band: agent-ready
-    agent_score: 31.1
+    agent_score: 29.9
     api_count: 59
     api_count_basis: published
     immediate_parent: oracle
     name: Oracle Hospitality
     relationship: product
     score_band: exemplar
-    score_composite: 82.0
+    score_composite: 80.9
     slug: oracle-hospitality
     source: declared
   - &id002
     acquired: null
-    agent_band: agent-native
-    agent_score: 53.7
+    agent_band: agent-ready
+    agent_score: 55.6
     api_count: 9
     api_count_basis: published
     immediate_parent: oracle
     name: Oracle Cloud Infrastructure
     relationship: product
     score_band: exemplar
-    score_composite: 75.6
+    score_composite: 76.6
     slug: oracle-cloud
     source: declared
   - &id003
     acquired: null
     agent_band: agent-ready
-    agent_score: 34.4
+    agent_score: 39.4
     api_count: 1
     api_count_basis: published
     immediate_parent: oracle
     name: Oracle Siebel
     relationship: product
     score_band: exemplar
-    score_composite: 67.3
+    score_composite: 67.8
     slug: oracle-siebel
     source: declared
   label: Exemplar
   open: true
-- band: developing
-  blurb: Usable, with meaningful gaps to close
-  count: 13
+- band: strong
+  blurb: Solid coverage with minor gaps
+  count: 11
   items:
   - &id004
     acquired: null
     agent_band: agent-ready
-    agent_score: 34.2
-    api_count: 1
-    api_count_basis: published
-    immediate_parent: oracle
-    name: Oracle Health Data Intelligence
-    relationship: product
-    score_band: developing
-    score_composite: 50.4
-    slug: oracle-health-data-intelligence
-    source: declared
-  - &id005
-    acquired: null
-    agent_band: agent-ready
-    agent_score: 34.2
+    agent_score: 37.8
     api_count: 3
     api_count_basis: published
     immediate_parent: oracle
     name: Oracle Database
     relationship: product
-    score_band: developing
-    score_composite: 50.3
+    score_band: strong
+    score_composite: 63.5
     slug: oracle-database
     source: declared
-  - &id006
-    acquired: 2014
-    agent_band: agent-aware
-    agent_score: 27.1
-    api_count: 2
-    api_count_basis: published
-    immediate_parent: oracle
-    name: Responsys
-    relationship: acquisition
-    score_band: developing
-    score_composite: 49.7
-    slug: responsys
-    source: declared
-  - &id007
-    acquired: null
-    agent_band: agent-aware
-    agent_score: 23.9
-    api_count: 1
-    api_count_basis: published
-    immediate_parent: oracle
-    name: Oracle Essbase
-    relationship: product
-    score_band: developing
-    score_composite: 48.9
-    slug: oracle-essbase
-    source: declared
-  - &id008
-    acquired: null
-    agent_band: agent-ready
-    agent_score: 34.2
-    api_count: 3
-    api_count_basis: published
-    immediate_parent: oracle
-    name: Oracle Eloqua
-    relationship: acquisition
-    score_band: developing
-    score_composite: 48.2
-    slug: eloqua
-    source: declared
-  - &id009
-    acquired: null
-    agent_band: agent-aware
-    agent_score: 27.3
-    api_count: 21
-    api_count_basis: published
-    immediate_parent: oracle
-    name: PeopleSoft
-    relationship: acquisition
-    score_band: developing
-    score_composite: 47.9
-    slug: peoplesoft
-    source: declared
-  - &id010
+  - &id005
     acquired: null
     agent_band: agent-ready
     agent_score: 33.3
@@ -164,138 +99,203 @@ member_bands:
     immediate_parent: oracle
     name: Oracle Retail
     relationship: product
-    score_band: developing
-    score_composite: 47.5
+    score_band: strong
+    score_composite: 62.3
     slug: oracle-retail
     source: declared
-  - &id011
+  - &id006
+    acquired: null
+    agent_band: agent-aware
+    agent_score: 25.8
+    api_count: 24
+    api_count_basis: published
+    immediate_parent: oracle
+    name: Oracle WebLogic Server
+    relationship: product
+    score_band: strong
+    score_composite: 61.9
+    slug: oracle-weblogic
+    source: declared
+  - &id007
+    acquired: null
+    agent_band: agent-ready
+    agent_score: 33.6
+    api_count: 1
+    api_count_basis: published
+    immediate_parent: oracle
+    name: Oracle Health Data Intelligence
+    relationship: product
+    score_band: strong
+    score_composite: 59.0
+    slug: oracle-health-data-intelligence
+    source: declared
+  - &id008
+    acquired: 2014
+    agent_band: agent-aware
+    agent_score: 28.3
+    api_count: 2
+    api_count_basis: published
+    immediate_parent: oracle
+    name: Responsys
+    relationship: acquisition
+    score_band: strong
+    score_composite: 58.9
+    slug: responsys
+    source: declared
+  - &id009
+    acquired: null
+    agent_band: agent-ready
+    agent_score: 33.9
+    api_count: 2
+    api_count_basis: published
+    immediate_parent: oracle
+    name: Oracle Container Engine for Kubernetes
+    relationship: product
+    score_band: strong
+    score_composite: 57.8
+    slug: oracle-container-engine
+    source: declared
+  - &id010
     acquired: 2022
     agent_band: agent-ready
-    agent_score: 32.2
-    api_count: 50
+    agent_score: 41.7
+    api_count: 48
     api_count_basis: published
     immediate_parent: oracle
     name: Oracle Health (Cerner)
     relationship: acquisition
-    score_band: developing
-    score_composite: 47.3
+    score_band: strong
+    score_composite: 57.1
     slug: oracle-health
+    source: declared
+  - &id011
+    acquired: null
+    agent_band: agent-ready
+    agent_score: 31.3
+    api_count: 3
+    api_count_basis: published
+    immediate_parent: oracle
+    name: Oracle Eloqua
+    relationship: acquisition
+    score_band: strong
+    score_composite: 57.0
+    slug: eloqua
     source: declared
   - &id012
     acquired: null
     agent_band: agent-ready
-    agent_score: 30.3
+    agent_score: 31.6
+    api_count: 1
+    api_count_basis: published
+    immediate_parent: oracle
+    name: Oracle Transportation Management
+    relationship: product
+    score_band: strong
+    score_composite: 55.9
+    slug: oracle-transportation-management
+    source: declared
+  - &id013
+    acquired: null
+    agent_band: agent-aware
+    agent_score: 25.9
+    api_count: 2
+    api_count_basis: published
+    immediate_parent: oracle
+    name: Oracle Essbase
+    relationship: product
+    score_band: strong
+    score_composite: 55.3
+    slug: oracle-essbase
+    source: declared
+  - &id014
+    acquired: null
+    agent_band: agent-aware
+    agent_score: 27.9
+    api_count: 21
+    api_count_basis: published
+    immediate_parent: oracle
+    name: PeopleSoft
+    relationship: acquisition
+    score_band: strong
+    score_composite: 55.3
+    slug: peoplesoft
+    source: declared
+  label: Strong
+  open: true
+- band: developing
+  blurb: Usable, with meaningful gaps to close
+  count: 5
+  items:
+  - &id015
+    acquired: null
+    agent_band: agent-aware
+    agent_score: 26.9
+    api_count: 3
+    api_count_basis: published
+    immediate_parent: oracle
+    name: Oracle Planning
+    relationship: product
+    score_band: developing
+    score_composite: 54.1
+    slug: oracle-planning
+    source: declared
+  - &id016
+    acquired: null
+    agent_band: agent-ready
+    agent_score: 33.0
+    api_count: 8
+    api_count_basis: published
+    immediate_parent: oracle
+    name: Oracle Fusion Cloud Applications
+    relationship: product
+    score_band: developing
+    score_composite: 52.5
+    slug: oracle-fusion
+    source: declared
+  - &id017
+    acquired: null
+    agent_band: agent-aware
+    agent_score: 26.7
+    api_count: 13
+    api_count_basis: published
+    immediate_parent: oracle
+    name: Oracle Financials
+    relationship: product
+    score_band: developing
+    score_composite: 48.6
+    slug: oracle-financials
+    source: declared
+  - &id018
+    acquired: null
+    agent_band: agent-ready
+    agent_score: 36.3
     api_count: 1
     api_count_basis: published
     immediate_parent: oracle
     name: Oracle Primavera
     relationship: product
     score_band: developing
-    score_composite: 44.2
+    score_composite: 48.3
     slug: oracle-primavera
     source: declared
-  - &id013
+  - &id019
     acquired: null
-    agent_band: agent-aware
-    agent_score: 27.9
-    api_count: 20
-    api_count_basis: published
-    immediate_parent: oracle
-    name: Oracle WebLogic Server
-    relationship: product
-    score_band: developing
-    score_composite: 44.0
-    slug: oracle-weblogic
-    source: declared
-  - &id014
-    acquired: null
-    agent_band: agent-aware
-    agent_score: 28.1
+    agent_band: agent-ready
+    agent_score: 30.1
     api_count: 1
     api_count_basis: published
     immediate_parent: oracle-cloud
     name: Apiary
     relationship: product
     score_band: developing
-    score_composite: 43.1
+    score_composite: 44.4
     slug: apiary
     source: prose
-  - &id015
-    acquired: null
-    agent_band: agent-aware
-    agent_score: 25.6
-    api_count: 7
-    api_count_basis: published
-    immediate_parent: oracle
-    name: Oracle Fusion Cloud Applications
-    relationship: product
-    score_band: developing
-    score_composite: 42.7
-    slug: oracle-fusion
-    source: declared
-  - &id016
-    acquired: null
-    agent_band: agent-aware
-    agent_score: 27.5
-    api_count: 1
-    api_count_basis: published
-    immediate_parent: oracle
-    name: Oracle Transportation Management
-    relationship: product
-    score_band: developing
-    score_composite: 41.8
-    slug: oracle-transportation-management
-    source: declared
   label: Developing
   open: false
-- band: thin
-  blurb: Limited public surface area
-  count: 3
-  items:
-  - &id017
-    acquired: null
-    agent_band: agent-aware
-    agent_score: 23.7
-    api_count: 13
-    api_count_basis: published
-    immediate_parent: oracle
-    name: Oracle Financials
-    relationship: product
-    score_band: thin
-    score_composite: 38.4
-    slug: oracle-financials
-    source: declared
-  - &id018
-    acquired: null
-    agent_band: agent-aware
-    agent_score: 15.8
-    api_count: 17
-    api_count_basis: split
-    immediate_parent: oracle
-    name: Oracle Planning
-    relationship: product
-    score_band: thin
-    score_composite: 35.9
-    slug: oracle-planning
-    source: declared
-  - &id019
-    acquired: null
-    agent_band: agent-aware
-    agent_score: 18.6
-    api_count: 1
-    api_count_basis: published
-    immediate_parent: oracle
-    name: Oracle Container Engine for Kubernetes
-    relationship: product
-    score_band: thin
-    score_composite: 35.5
-    slug: oracle-container-engine
-    source: declared
-  label: Thin
-  open: false
-- band: minimal
-  blurb: Almost no public developer surface
-  count: 12
+- band: emerging
+  blurb: Early or largely undocumented
+  count: 5
   items:
   - &id020
     acquired: null
@@ -304,24 +304,24 @@ member_bands:
     api_count: 0
     api_count_basis: split
     immediate_parent: oracle
-    name: TimesTen
+    name: Agile Software
     relationship: acquisition
-    score_band: minimal
-    score_composite: 7.3
-    slug: timesten
+    score_band: emerging
+    score_composite: 25.1
+    slug: agile-software
     source: declared
   - &id021
-    acquired: 2016
+    acquired: null
     agent_band: human-only
     agent_score: 0.0
     api_count: 0
     api_count_basis: split
     immediate_parent: oracle
-    name: Palerra
+    name: DataFox
     relationship: acquisition
-    score_band: minimal
-    score_composite: 3.2
-    slug: palerra
+    score_band: emerging
+    score_composite: 25.1
+    slug: datafox
     source: declared
   - &id022
     acquired: null
@@ -330,13 +330,45 @@ member_bands:
     api_count: 0
     api_count_basis: split
     immediate_parent: oracle
-    name: Agile Software
-    relationship: acquisition
-    score_band: minimal
-    score_composite: 2.6
-    slug: agile-software
-    source: declared
+    name: Vitrue
+    relationship: product
+    score_band: emerging
+    score_composite: 24.3
+    slug: vitrue
+    source: prose
   - &id023
+    acquired: null
+    agent_band: human-only
+    agent_score: 0.0
+    api_count: 0
+    api_count_basis: split
+    immediate_parent: oracle
+    name: TimesTen
+    relationship: acquisition
+    score_band: emerging
+    score_composite: 24.1
+    slug: timesten
+    source: declared
+  - &id024
+    acquired: 2016
+    agent_band: human-only
+    agent_score: 0.0
+    api_count: 0
+    api_count_basis: split
+    immediate_parent: oracle
+    name: Palerra
+    relationship: acquisition
+    score_band: emerging
+    score_composite: 15.0
+    slug: palerra
+    source: declared
+  label: Emerging
+  open: false
+- band: minimal
+  blurb: Almost no public developer surface
+  count: 9
+  items:
+  - &id025
     acquired: 2010
     agent_band: human-only
     agent_score: 0.0
@@ -346,23 +378,10 @@ member_bands:
     name: Amberpoint
     relationship: acquisition
     score_band: minimal
-    score_composite: 2.6
+    score_composite: 3.0
     slug: amberpoint
     source: declared
-  - &id024
-    acquired: null
-    agent_band: human-only
-    agent_score: 0.0
-    api_count: 0
-    api_count_basis: split
-    immediate_parent: oracle
-    name: DataFox
-    relationship: acquisition
-    score_band: minimal
-    score_composite: 2.6
-    slug: datafox
-    source: declared
-  - &id025
+  - &id026
     acquired: null
     agent_band: human-only
     agent_score: 0.0
@@ -375,7 +394,20 @@ member_bands:
     score_composite: 2.6
     slug: vantus
     source: parent-company-property
-  - &id026
+  - &id027
+    acquired: null
+    agent_band: human-only
+    agent_score: 0.0
+    api_count: 0
+    api_count_basis: split
+    immediate_parent: oracle
+    name: AddThis
+    relationship: acquisition
+    score_band: minimal
+    score_composite: 1.3
+    slug: addthis
+    source: prose
+  - &id028
     acquired: null
     agent_band: human-only
     agent_score: 0.0
@@ -388,7 +420,7 @@ member_bands:
     score_composite: 0.0
     slug: ces-international
     source: prose
-  - &id027
+  - &id029
     acquired: 2017
     agent_band: human-only
     agent_score: 0.0
@@ -401,7 +433,7 @@ member_bands:
     score_composite: 0.0
     slug: conjectag
     source: declared
-  - &id028
+  - &id030
     acquired: 2014
     agent_band: human-only
     agent_score: 0.0
@@ -414,7 +446,7 @@ member_bands:
     score_composite: 0.0
     slug: datalogix
     source: declared
-  - &id029
+  - &id031
     acquired: null
     agent_band: human-only
     agent_score: 0.0
@@ -427,7 +459,7 @@ member_bands:
     score_composite: 0.0
     slug: digital-market
     source: declared
-  - &id030
+  - &id032
     acquired: null
     agent_band: human-only
     agent_score: 0.0
@@ -440,7 +472,7 @@ member_bands:
     score_composite: 0.0
     slug: fuego
     source: parent-company-property
-  - &id031
+  - &id033
     acquired: 2014
     agent_band: human-only
     agent_score: 0.0
@@ -459,7 +491,7 @@ member_bands:
   blurb: Not yet scored
   count: 1
   items:
-  - &id032
+  - &id034
     acquired: null
     agent_band: null
     agent_score: null
@@ -474,8 +506,8 @@ member_bands:
     source: prose
   label: Unrated
   open: false
-member_on_network: 32
-member_total: 32
+member_on_network: 34
+member_total: 34
 members:
 - *id001
 - *id002
@@ -509,14 +541,16 @@ members:
 - *id030
 - *id031
 - *id032
+- *id033
+- *id034
 members_unrated: []
 name: Oracle
-overview: 'Oracle publishes its API surface across 32 provider profiles indexed on the APIs.io network,
-  of which 32 carry a rating. The rated members span 82.0 points, from 82.0 down to 0.0.
+overview: 'Oracle publishes its API surface across 34 provider profiles indexed on the APIs.io network,
+  of which 34 carry a rating. The rated members span 80.9 points, from 80.9 down to 0.0.
 
 
   Its highest-rated surfaces are Oracle Hospitality, Oracle Cloud Infrastructure, Oracle Siebel, Oracle
-  Health Data Intelligence, Oracle Database.'
+  Database, Oracle Retail.'
 parent_provider: oracle
 permalink: /estates/oracle/
 slug: oracle
@@ -540,7 +574,7 @@ subfamilies:
   members:
   - name: Apiary
     score_band: developing
-    score_composite: 43.1
+    score_composite: 44.4
     slug: apiary
   name: Oracle Cloud Infrastructure
   on_network: true

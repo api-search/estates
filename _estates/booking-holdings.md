@@ -6,21 +6,21 @@ description: Booking Holdings is the world's leading provider of online travel a
   FareHarbor, HotelsCombined, Cheapflights, and Momondo. The company connects travelers with accommodations,
   flights, rental cars, restaurant reservations, and travel experiences worldwide.
 estate_rating:
-  agent_avg: 14.2
+  agent_avg: 14.6
   agent_band: emerging
   agent_native: 0
-  agent_raw: 16.0
+  agent_raw: 15.9
   agent_ready: 1
   band: emerging
-  best: 66.6
-  composite_avg: 27.4
+  best: 67.4
+  composite_avg: 27.1
   composite_band: thin
-  composite_raw: 36.2
+  composite_raw: 36.5
   developing: 0
   exemplar: 1
   rating: 22.1
   scored: 3
-  spread: 47.4
+  spread: 48.2
   strength: 3
   strong: 0
   worst: 19.2
@@ -37,14 +37,14 @@ member_bands:
   - &id001
     acquired: null
     agent_band: agent-ready
-    agent_score: 44.9
+    agent_score: 44.6
     api_count: 17
     api_count_basis: published
     immediate_parent: booking-holdings
     name: Booking.com
     relationship: product
     score_band: exemplar
-    score_composite: 66.6
+    score_composite: 67.4
     slug: booking-com
     source: prose
   label: Exemplar
@@ -63,7 +63,7 @@ member_bands:
     name: Kayak
     relationship: product
     score_band: emerging
-    score_composite: 22.7
+    score_composite: 22.9
     slug: kayak
     source: prose
   - &id003
@@ -90,7 +90,7 @@ members:
 members_unrated: []
 name: Booking Holdings
 overview: 'Booking Holdings publishes its API surface across 3 provider profiles indexed on the APIs.io
-  network, of which 3 carry a rating. The rated members span 47.4 points, from 66.6 down to 19.2.
+  network, of which 3 carry a rating. The rated members span 48.2 points, from 67.4 down to 19.2.
 
 
   Its highest-rated surfaces are Booking.com, Kayak, OpenTable.'

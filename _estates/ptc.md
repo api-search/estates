@@ -6,21 +6,21 @@ description: PTC is a global leader in product lifecycle management and industri
   companies to design, engineer, manufacture, and service products more efficiently, driving digital transformation
   across the enterprise.
 estate_rating:
-  agent_avg: 17.4
+  agent_avg: 16.5
   agent_band: emerging
   agent_native: 0
-  agent_raw: 24.5
+  agent_raw: 20.8
   agent_ready: 2
   band: emerging
-  best: 62.7
-  composite_avg: 27.8
+  best: 62.6
+  composite_avg: 27.5
   composite_band: thin
-  composite_raw: 37.4
+  composite_raw: 37.5
   developing: 0
   exemplar: 0
-  rating: 23.6
+  rating: 23.1
   scored: 3
-  spread: 47.3
+  spread: 47.2
   strength: 2
   strong: 1
   worst: 15.4
@@ -37,14 +37,14 @@ member_bands:
   - &id001
     acquired: null
     agent_band: agent-ready
-    agent_score: 34.4
+    agent_score: 33.9
     api_count: 1
     api_count_basis: published
     immediate_parent: ptc
     name: Onshape
     relationship: product
     score_band: strong
-    score_composite: 62.7
+    score_composite: 62.6
     slug: onshape
     source: prose
   label: Strong
@@ -63,7 +63,7 @@ member_bands:
     name: PTC ThingWorx
     relationship: product
     score_band: thin
-    score_composite: 34.0
+    score_composite: 34.5
     slug: ptc-thingworx
     source: declared
   label: Thin
@@ -74,8 +74,8 @@ member_bands:
   items:
   - &id003
     acquired: null
-    agent_band: agent-aware
-    agent_score: 10.6
+    agent_band: human-only
+    agent_score: 0.0
     api_count: 0
     api_count_basis: split
     immediate_parent: ptc
@@ -96,7 +96,7 @@ members:
 members_unrated: []
 name: PTC
 overview: 'PTC publishes its API surface across 3 provider profiles indexed on the APIs.io network, of
-  which 3 carry a rating. The rated members span 47.3 points, from 62.7 down to 15.4.
+  which 3 carry a rating. The rated members span 47.2 points, from 62.6 down to 15.4.
 
 
   Its highest-rated surfaces are Onshape, PTC ThingWorx, ServiceMax.'

@@ -1,5 +1,5 @@
 ---
-api_total: 9
+api_total: 10
 category: Estates
 description: Spring is the leading open-source application framework for Java. The Spring ecosystem provides
   a comprehensive programming and configuration model for modern Java-based enterprise applications, covering
@@ -7,24 +7,24 @@ description: Spring is the leading open-source application framework for Java. T
   rapid application development with embedded servers and auto-configuration. Spring is maintained by
   VMware and hosted under the Spring Projects GitHub organization.
 estate_rating:
-  agent_avg: 14.2
+  agent_avg: 15.6
   agent_band: emerging
   agent_native: 0
-  agent_raw: 15.0
+  agent_raw: 17.1
   agent_ready: 0
   band: emerging
-  best: 37.6
-  composite_avg: 28.0
+  best: 39.1
+  composite_avg: 28.5
   composite_band: thin
-  composite_raw: 32.9
+  composite_raw: 34.5
   developing: 0
   exemplar: 0
-  rating: 22.5
+  rating: 23.3
   scored: 6
-  spread: 8.0
+  spread: 8.4
   strength: 0
   strong: 0
-  worst: 29.6
+  worst: 30.7
 estate_root: null
 estate_root_name: null
 image: ''
@@ -45,10 +45,23 @@ member_bands:
     name: Spring Cloud Config
     relationship: product
     score_band: thin
-    score_composite: 37.6
+    score_composite: 39.1
     slug: spring-cloud-config
     source: declared
   - &id002
+    acquired: null
+    agent_band: agent-aware
+    agent_score: 14.2
+    api_count: 4
+    api_count_basis: split
+    immediate_parent: spring
+    name: Spring Cloud Stream
+    relationship: product
+    score_band: thin
+    score_composite: 36.1
+    slug: spring-cloud-stream
+    source: declared
+  - &id003
     acquired: null
     agent_band: agent-aware
     agent_score: 16.8
@@ -58,10 +71,10 @@ member_bands:
     name: Spring Boot
     relationship: product
     score_band: thin
-    score_composite: 33.7
+    score_composite: 34.7
     slug: spring-boot
     source: declared
-  - &id003
+  - &id004
     acquired: null
     agent_band: agent-aware
     agent_score: 16.3
@@ -71,10 +84,10 @@ member_bands:
     name: Spring Cloud Gateway
     relationship: product
     score_band: thin
-    score_composite: 33.6
+    score_composite: 34.5
     slug: spring-cloud-gateway
     source: declared
-  - &id004
+  - &id005
     acquired: null
     agent_band: agent-aware
     agent_score: 19.2
@@ -84,10 +97,10 @@ member_bands:
     name: Spring Integration
     relationship: product
     score_band: thin
-    score_composite: 32.9
+    score_composite: 31.7
     slug: spring-integration
     source: declared
-  - &id005
+  - &id006
     acquired: null
     agent_band: agent-aware
     agent_score: 16.8
@@ -97,21 +110,8 @@ member_bands:
     name: Spring Data
     relationship: product
     score_band: thin
-    score_composite: 29.7
+    score_composite: 30.7
     slug: spring-data
-    source: declared
-  - &id006
-    acquired: null
-    agent_band: human-only
-    agent_score: 1.8
-    api_count: 3
-    api_count_basis: split
-    immediate_parent: spring
-    name: Spring Cloud Stream
-    relationship: product
-    score_band: thin
-    score_composite: 29.6
-    slug: spring-cloud-stream
     source: declared
   label: Thin
   open: false
@@ -127,11 +127,11 @@ members:
 members_unrated: []
 name: Spring Framework
 overview: 'Spring Framework publishes its API surface across 6 provider profiles indexed on the APIs.io
-  network, of which 6 carry a rating. The rated members span 8.0 points, from 37.6 down to 29.6.
+  network, of which 6 carry a rating. The rated members span 8.4 points, from 39.1 down to 30.7.
 
 
-  Its highest-rated surfaces are Spring Cloud Config, Spring Boot, Spring Cloud Gateway, Spring Integration,
-  Spring Data.'
+  Its highest-rated surfaces are Spring Cloud Config, Spring Cloud Stream, Spring Boot, Spring Cloud Gateway,
+  Spring Integration.'
 parent_provider: spring
 permalink: /estates/spring/
 slug: spring

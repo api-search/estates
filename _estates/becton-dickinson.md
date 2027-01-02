@@ -8,21 +8,21 @@ description: Becton Dickinson (BD) is a global medical technology company that d
   also produces the Pyxis medication management system and integrates with EMRs via HL7 FHIR standards
   for clinical data exchange.
 estate_rating:
-  agent_avg: 8.6
+  agent_avg: 9.0
   agent_band: minimal
   agent_native: 0
   agent_raw: 0.8
   agent_ready: 0
   band: emerging
-  best: 21.1
-  composite_avg: 18.7
+  best: 20.4
+  composite_avg: 18.2
   composite_band: emerging
-  composite_raw: 13.0
+  composite_raw: 12.8
   developing: 0
   exemplar: 0
-  rating: 14.7
+  rating: 14.5
   scored: 3
-  spread: 18.1
+  spread: 17.4
   strength: 0
   strong: 0
   worst: 3.0
@@ -46,7 +46,7 @@ member_bands:
     name: CareFusion (BD)
     relationship: acquisition
     score_band: emerging
-    score_composite: 21.1
+    score_composite: 20.4
     slug: carefusion
     source: declared
   - &id002
@@ -59,7 +59,7 @@ member_bands:
     name: C. R. Bard
     relationship: acquisition
     score_band: emerging
-    score_composite: 15.0
+    score_composite: 15.1
     slug: cr-bard
     source: declared
   label: Emerging
@@ -92,7 +92,7 @@ members:
 members_unrated: []
 name: Becton Dickinson
 overview: 'Becton Dickinson publishes its API surface across 3 provider profiles indexed on the APIs.io
-  network, of which 3 carry a rating. The rated members span 18.1 points, from 21.1 down to 3.0.
+  network, of which 3 carry a rating. The rated members span 17.4 points, from 20.4 down to 3.0.
 
 
   Its highest-rated surfaces are CareFusion (BD), C. R. Bard, Cellular Research.'

@@ -1,5 +1,5 @@
 ---
-api_total: 3
+api_total: 4
 category: Estates
 description: CA Technologies (originally Computer Associates) was a major enterprise software vendor focused
   on infrastructure management, DevOps, security, and mainframe software. It was acquired by Broadcom
@@ -8,21 +8,21 @@ description: CA Technologies (originally Computer Associates) was a major enterp
   Rally / Agile Central, Clarity PPM, BlazeMeter, AutoSys workload automation, and mainframe management
   suites. The primary developer portal is developer.broadcom.com.
 estate_rating:
-  agent_avg: 8.6
+  agent_avg: 9.8
   agent_band: minimal
   agent_native: 0
-  agent_raw: 0.8
+  agent_raw: 2.9
   agent_ready: 0
   band: emerging
-  best: 17.8
-  composite_avg: 16.3
+  best: 21.7
+  composite_avg: 18.4
   composite_band: emerging
-  composite_raw: 6.6
+  composite_raw: 13.3
   developing: 0
   exemplar: 0
-  rating: 13.2
+  rating: 15.0
   scored: 3
-  spread: 17.8
+  spread: 21.7
   strength: 0
   strong: 0
   worst: 0.0
@@ -34,9 +34,22 @@ layout: estate
 member_bands:
 - band: emerging
   blurb: Early or largely undocumented
-  count: 1
+  count: 2
   items:
   - &id001
+    acquired: 2010
+    agent_band: agent-aware
+    agent_score: 6.3
+    api_count: 1
+    api_count_basis: split
+    immediate_parent: ca
+    name: Arcot Systems
+    relationship: acquisition
+    score_band: emerging
+    score_composite: 21.7
+    slug: arcot-systems
+    source: declared
+  - &id002
     acquired: null
     agent_band: human-only
     agent_score: 2.5
@@ -46,28 +59,15 @@ member_bands:
     name: Runscope
     relationship: acquisition
     score_band: emerging
-    score_composite: 17.8
+    score_composite: 18.1
     slug: runscope
     source: prose
   label: Emerging
   open: false
 - band: minimal
   blurb: Almost no public developer surface
-  count: 2
+  count: 1
   items:
-  - &id002
-    acquired: 2010
-    agent_band: human-only
-    agent_score: 0.0
-    api_count: 0
-    api_count_basis: split
-    immediate_parent: ca
-    name: Arcot Systems
-    relationship: acquisition
-    score_band: minimal
-    score_composite: 1.9
-    slug: arcot-systems
-    source: declared
   - &id003
     acquired: 2013
     agent_band: human-only
@@ -92,11 +92,11 @@ members:
 members_unrated: []
 name: CA Technologies (Broadcom)
 overview: 'CA Technologies (Broadcom) publishes its API surface across 3 provider profiles indexed on
-  the APIs.io network, of which 3 carry a rating. The rated members span 17.8 points, from 17.8 down to
+  the APIs.io network, of which 3 carry a rating. The rated members span 21.7 points, from 21.7 down to
   0.0.
 
 
-  Its highest-rated surfaces are Runscope, Arcot Systems, Flowdock (Discontinued).'
+  Its highest-rated surfaces are Arcot Systems, Runscope, Flowdock (Discontinued).'
 parent_provider: ca
 permalink: /estates/ca/
 slug: ca

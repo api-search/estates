@@ -6,49 +6,49 @@ description: 'Microsoft Xbox provides the game-developer API surface behind the 
   in the Microsoft Game Development Kit, and Azure PlayFab, a backend-as-a-service for games with authentication,
   economy, data, leaderboards, matchmaking, multiplayer servers and LiveOps APIs.'
 estate_rating:
-  agent_avg: 21.6
+  agent_avg: 22.9
   agent_band: emerging
   agent_native: 0
-  agent_raw: 27.6
-  agent_ready: 4
+  agent_raw: 29.4
+  agent_ready: 5
   band: thin
-  best: 54.2
+  best: 60.0
   composite_avg: 28.2
   composite_band: thin
-  composite_raw: 32.6
-  developing: 1
+  composite_raw: 33.0
+  developing: 0
   exemplar: 0
-  rating: 25.6
+  rating: 26.1
   scored: 7
-  spread: 40.5
-  strength: 1
-  strong: 0
-  worst: 13.7
+  spread: 50.7
+  strength: 2
+  strong: 1
+  worst: 9.3
 estate_root: microsoft
 estate_root_name: Microsoft
 image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/microsoft-xbox.png
 is_subfamily: true
 layout: estate
 member_bands:
-- band: developing
-  blurb: Usable, with meaningful gaps to close
+- band: strong
+  blurb: Solid coverage with minor gaps
   count: 1
   items:
   - &id001
     acquired: null
-    agent_band: agent-aware
-    agent_score: 26.4
+    agent_band: agent-ready
+    agent_score: 35.3
     api_count: 18
     api_count_basis: published
     immediate_parent: microsoft-xbox
     name: PlayFab
     relationship: product
-    score_band: developing
-    score_composite: 54.2
+    score_band: strong
+    score_composite: 60.0
     slug: playfab
     source: declared
-  label: Developing
-  open: false
+  label: Strong
+  open: true
 - band: thin
   blurb: Limited public surface area
   count: 5
@@ -56,14 +56,14 @@ member_bands:
   - &id002
     acquired: null
     agent_band: agent-ready
-    agent_score: 29.8
+    agent_score: 30.3
     api_count: 5
     api_count_basis: published
     immediate_parent: microsoft-xbox
     name: Blizzard Entertainment
     relationship: product
     score_band: thin
-    score_composite: 37.6
+    score_composite: 38.6
     slug: blizzard-entertainment
     source: declared
   - &id003
@@ -76,52 +76,52 @@ member_bands:
     name: Halo
     relationship: product
     score_band: thin
-    score_composite: 33.5
+    score_composite: 33.8
     slug: halo
     source: declared
   - &id004
     acquired: null
     agent_band: agent-ready
-    agent_score: 38.2
+    agent_score: 39.1
     api_count: 12
     api_count_basis: split
     immediate_parent: microsoft-xbox
     name: Battle.net
     relationship: product
     score_band: thin
-    score_composite: 31.5
+    score_composite: 32.6
     slug: battle-net
     source: declared
   - &id005
-    acquired: 2023
-    agent_band: agent-ready
-    agent_score: 31.9
-    api_count: 1
-    api_count_basis: published
-    immediate_parent: microsoft-xbox
-    name: Activision Blizzard
-    relationship: acquisition
-    score_band: thin
-    score_composite: 29.4
-    slug: activision-blizzard
-    source: declared
-  - &id006
     acquired: null
     agent_band: agent-aware
-    agent_score: 25.8
+    agent_score: 28.1
     api_count: 14
     api_count_basis: split
     immediate_parent: microsoft-xbox
     name: Mojang
     relationship: product
     score_band: thin
-    score_composite: 28.3
+    score_composite: 28.5
     slug: mojang
+    source: declared
+  - &id006
+    acquired: 2023
+    agent_band: agent-ready
+    agent_score: 32.3
+    api_count: 1
+    api_count_basis: published
+    immediate_parent: microsoft-xbox
+    name: Activision Blizzard
+    relationship: acquisition
+    score_band: thin
+    score_composite: 28.3
+    slug: activision-blizzard
     source: declared
   label: Thin
   open: false
-- band: emerging
-  blurb: Early or largely undocumented
+- band: minimal
+  blurb: Almost no public developer surface
   count: 1
   items:
   - &id007
@@ -133,11 +133,11 @@ member_bands:
     immediate_parent: microsoft-xbox
     name: Bethesda Softworks
     relationship: product
-    score_band: emerging
-    score_composite: 13.7
+    score_band: minimal
+    score_composite: 9.3
     slug: bethesdasoftworks
     source: declared
-  label: Emerging
+  label: Minimal
   open: false
 member_on_network: 7
 member_total: 7
@@ -152,10 +152,10 @@ members:
 members_unrated: []
 name: Microsoft Xbox
 overview: 'Microsoft Xbox publishes its API surface across 7 provider profiles indexed on the APIs.io
-  network, of which 7 carry a rating. The rated members span 40.5 points, from 54.2 down to 13.7.
+  network, of which 7 carry a rating. The rated members span 50.7 points, from 60.0 down to 9.3.
 
 
-  Its highest-rated surfaces are PlayFab, Blizzard Entertainment, Halo, Battle.net, Activision Blizzard.'
+  Its highest-rated surfaces are PlayFab, Blizzard Entertainment, Halo, Battle.net, Mojang.'
 parent_provider: microsoft-xbox
 permalink: /estates/microsoft-xbox/
 slug: microsoft-xbox

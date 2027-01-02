@@ -1,5 +1,5 @@
 ---
-api_total: 68
+api_total: 111
 category: Estates
 description: Salesforce is a cloud-based customer relationship management (CRM) platform that provides
   a comprehensive suite of enterprise applications for sales, service, marketing, commerce, analytics
@@ -7,23 +7,23 @@ description: Salesforce is a cloud-based customer relationship management (CRM) 
   gRPC Pub/Sub APIs, alongside the Agentforce agent and models APIs, letting developers query, write and
   subscribe to org data programmatically.
 estate_rating:
-  agent_avg: 14.5
+  agent_avg: 18.1
   agent_band: emerging
-  agent_native: 1
-  agent_raw: 14.7
-  agent_ready: 8
-  band: emerging
-  best: 74.4
-  composite_avg: 25.3
+  agent_native: 0
+  agent_raw: 18.8
+  agent_ready: 11
+  band: thin
+  best: 81.2
+  composite_avg: 31.0
   composite_band: thin
-  composite_raw: 25.8
-  developing: 5
-  exemplar: 2
-  rating: 21.0
-  scored: 32
-  spread: 74.4
-  strength: 19
-  strong: 4
+  composite_raw: 32.5
+  developing: 2
+  exemplar: 4
+  rating: 25.8
+  scored: 31
+  spread: 81.2
+  strength: 26
+  strong: 6
   worst: 0.0
 estate_root: null
 estate_root_name: null
@@ -33,162 +33,175 @@ layout: estate
 member_bands:
 - band: exemplar
   blurb: Complete, well-documented, and agent-ready
-  count: 2
+  count: 4
   items:
   - &id001
     acquired: 2021
     agent_band: agent-ready
-    agent_score: 38.3
+    agent_score: 43.6
     api_count: 32
     api_count_basis: published
     immediate_parent: salesforce
     name: Slack
     relationship: acquisition
     score_band: exemplar
-    score_composite: 74.4
+    score_composite: 81.2
     slug: slack
     source: declared
   - &id002
     acquired: null
-    agent_band: agent-native
-    agent_score: 50.0
-    api_count: 1
+    agent_band: agent-ready
+    agent_score: 40.1
+    api_count: 9
     api_count_basis: published
     immediate_parent: salesforce
-    name: Salesforce Service Cloud APIs
+    name: Salesforce Experience Cloud
     relationship: product
     score_band: exemplar
-    score_composite: 70.3
-    slug: service-cloud
+    score_composite: 70.1
+    slug: salesforce-experience-cloud
+    source: declared
+  - &id003
+    acquired: 2010
+    agent_band: agent-ready
+    agent_score: 50.0
+    api_count: 2
+    api_count_basis: published
+    immediate_parent: salesforce
+    name: Heroku
+    relationship: acquisition
+    score_band: exemplar
+    score_composite: 67.9
+    slug: heroku
+    source: declared
+  - &id004
+    acquired: null
+    agent_band: agent-ready
+    agent_score: 41.6
+    api_count: 8
+    api_count_basis: published
+    immediate_parent: salesforce
+    name: Salesforce Sales Cloud
+    relationship: product
+    score_band: exemplar
+    score_composite: 67.6
+    slug: salesforce-sales-cloud
     source: declared
   label: Exemplar
   open: true
 - band: strong
   blurb: Solid coverage with minor gaps
-  count: 4
+  count: 6
   items:
-  - &id003
-    acquired: 2025
+  - &id005
+    acquired: 2016
     agent_band: agent-ready
-    agent_score: 49.1
-    api_count: 1
+    agent_score: 47.0
+    api_count: 18
     api_count_basis: published
     immediate_parent: salesforce
-    name: Informatica
+    name: Demandware
     relationship: acquisition
     score_band: strong
-    score_composite: 61.4
-    slug: informatica
+    score_composite: 66.0
+    slug: demandware
     source: declared
-  - &id004
+  - &id006
     acquired: null
     agent_band: agent-ready
-    agent_score: 34.7
+    agent_score: 52.6
+    api_count: 26
+    api_count_basis: published
+    immediate_parent: salesforce
+    name: Salesforce Commerce Cloud
+    relationship: product
+    score_band: strong
+    score_composite: 65.1
+    slug: salesforce-commerce-cloud
+    source: declared
+  - &id007
+    acquired: null
+    agent_band: agent-ready
+    agent_score: 29.0
     api_count: 1
     api_count_basis: published
     immediate_parent: salesforce
     name: Salesforce Marketing Cloud Account Engagement (Pardot)
     relationship: acquisition
     score_band: strong
-    score_composite: 60.7
+    score_composite: 61.7
     slug: pardot
     source: declared
-  - &id005
-    acquired: null
-    agent_band: agent-ready
-    agent_score: 34.3
-    api_count: 9
-    api_count_basis: published
-    immediate_parent: salesforce
-    name: Salesforce Experience Cloud
-    relationship: product
-    score_band: strong
-    score_composite: 59.5
-    slug: salesforce-experience-cloud
-    source: declared
-  - &id006
-    acquired: null
-    agent_band: agent-ready
-    agent_score: 30.9
-    api_count: 8
-    api_count_basis: published
-    immediate_parent: salesforce
-    name: Salesforce Sales Cloud
-    relationship: product
-    score_band: strong
-    score_composite: 56.2
-    slug: salesforce-sales-cloud
-    source: declared
-  label: Strong
-  open: true
-- band: developing
-  blurb: Usable, with meaningful gaps to close
-  count: 5
-  items:
-  - &id007
+  - &id008
     acquired: 2018
     agent_band: agent-ready
-    agent_score: 44.3
+    agent_score: 43.9
     api_count: 1
     api_count_basis: published
     immediate_parent: salesforce
     name: MuleSoft
     relationship: acquisition
-    score_band: developing
-    score_composite: 53.8
+    score_band: strong
+    score_composite: 60.2
     slug: mulesoft
     source: declared
-  - &id008
+  - &id009
     acquired: 2019
     agent_band: agent-ready
-    agent_score: 55.0
+    agent_score: 54.4
     api_count: 1
     api_count_basis: published
     immediate_parent: salesforce
     name: Tableau
     relationship: acquisition
-    score_band: developing
-    score_composite: 49.9
+    score_band: strong
+    score_composite: 56.0
     slug: tableau
     source: declared
-  - &id009
+  - &id010
+    acquired: 2025
+    agent_band: agent-ready
+    agent_score: 28.9
+    api_count: 2
+    api_count_basis: published
+    immediate_parent: salesforce
+    name: Informatica
+    relationship: acquisition
+    score_band: strong
+    score_composite: 54.6
+    slug: informatica
+    source: declared
+  label: Strong
+  open: true
+- band: developing
+  blurb: Usable, with meaningful gaps to close
+  count: 2
+  items:
+  - &id011
     acquired: null
     agent_band: agent-aware
-    agent_score: 24.0
-    api_count: 5
+    agent_score: 22.3
+    api_count: 4
     api_count_basis: split
     immediate_parent: salesforce
     name: Momentum
     relationship: product
     score_band: developing
-    score_composite: 47.6
+    score_composite: 50.5
     slug: momentum
     source: prose
-  - &id010
-    acquired: 2010
+  - &id012
+    acquired: 2024
     agent_band: agent-aware
-    agent_score: 21.2
+    agent_score: 28.3
     api_count: 1
     api_count_basis: published
     immediate_parent: salesforce
-    name: Heroku
+    name: Zoomin
     relationship: acquisition
     score_band: developing
-    score_composite: 45.5
-    slug: heroku
-    source: declared
-  - &id011
-    acquired: 2016
-    agent_band: agent-aware
-    agent_score: 9.4
-    api_count: 2
-    api_count_basis: split
-    immediate_parent: salesforce
-    name: Demandware
-    relationship: acquisition
-    score_band: developing
-    score_composite: 43.7
-    slug: demandware
+    score_composite: 43.0
+    slug: zoomin
     source: declared
   label: Developing
   open: false
@@ -196,39 +209,39 @@ member_bands:
   blurb: Limited public surface area
   count: 2
   items:
-  - &id012
+  - &id013
     acquired: null
     agent_band: agent-aware
-    agent_score: 9.9
+    agent_score: 12.0
     api_count: 1
     api_count_basis: split
     immediate_parent: salesforce
     name: Lightning Web Components
     relationship: product
     score_band: thin
-    score_composite: 38.3
+    score_composite: 37.9
     slug: lightning-web-components
     source: declared
-  - &id013
-    acquired: null
-    agent_band: agent-aware
-    agent_score: 21.7
+  - &id014
+    acquired: 2013
+    agent_band: human-only
+    agent_score: 3.5
     api_count: 1
-    api_count_basis: published
-    immediate_parent: salesforce
-    name: Salesforce Commerce Cloud
-    relationship: product
+    api_count_basis: split
+    immediate_parent: demandware
+    name: CQuotient
+    relationship: acquisition
     score_band: thin
-    score_composite: 35.0
-    slug: salesforce-commerce-cloud
+    score_composite: 37.5
+    slug: cquotient
     source: declared
   label: Thin
   open: false
 - band: emerging
   blurb: Early or largely undocumented
-  count: 6
+  count: 8
   items:
-  - &id014
+  - &id015
     acquired: null
     agent_band: agent-ready
     agent_score: 32.0
@@ -238,49 +251,88 @@ member_bands:
     name: Contentful Global
     relationship: product
     score_band: emerging
-    score_composite: 22.7
+    score_composite: 23.7
     slug: contentful-global
     source: prose
-  - &id015
-    acquired: null
-    agent_band: human-only
-    agent_score: 0.0
-    api_count: 0
-    api_count_basis: split
-    immediate_parent: salesforce
-    name: Regrello
-    relationship: acquisition
-    score_band: emerging
-    score_composite: 16.2
-    slug: regrello
-    source: declared
   - &id016
     acquired: 2024
-    agent_band: human-only
-    agent_score: 0.0
+    agent_band: agent-aware
+    agent_score: 19.4
     api_count: 0
     api_count_basis: split
     immediate_parent: salesforce
     name: Own (OwnBackup)
     relationship: acquisition
     score_band: emerging
-    score_composite: 16.0
+    score_composite: 23.4
     slug: own-ownbackup
     source: declared
   - &id017
     acquired: 2013
     agent_band: human-only
-    agent_score: 0.0
+    agent_score: 3.5
     api_count: 0
     api_count_basis: split
-    immediate_parent: demandware
-    name: CQuotient
+    immediate_parent: salesforce
+    name: Exact Target
     relationship: acquisition
     score_band: emerging
-    score_composite: 13.4
-    slug: cquotient
+    score_composite: 21.1
+    slug: exact-target
     source: declared
   - &id018
+    acquired: 2012
+    agent_band: human-only
+    agent_score: 3.5
+    api_count: 0
+    api_count_basis: split
+    immediate_parent: salesforce
+    name: Buddy Media
+    relationship: acquisition
+    score_band: emerging
+    score_composite: 19.5
+    slug: buddy-media
+    source: declared
+  - &id019
+    acquired: 2023
+    agent_band: human-only
+    agent_score: 3.5
+    api_count: 0
+    api_count_basis: split
+    immediate_parent: salesforce
+    name: AirKit
+    relationship: acquisition
+    score_band: emerging
+    score_composite: 19.4
+    slug: airkit
+    source: declared
+  - &id020
+    acquired: null
+    agent_band: human-only
+    agent_score: 3.5
+    api_count: 0
+    api_count_basis: split
+    immediate_parent: salesforce
+    name: Spindle Technologies
+    relationship: acquisition
+    score_band: emerging
+    score_composite: 19.3
+    slug: spindle-technologies
+    source: declared
+  - &id021
+    acquired: null
+    agent_band: human-only
+    agent_score: 3.5
+    api_count: 0
+    api_count_basis: split
+    immediate_parent: salesforce
+    name: Regrello
+    relationship: acquisition
+    score_band: emerging
+    score_composite: 18.9
+    slug: regrello
+    source: declared
+  - &id022
     acquired: null
     agent_band: human-only
     agent_score: 0.0
@@ -290,106 +342,54 @@ member_bands:
     name: Moonhub
     relationship: acquihire
     score_band: emerging
-    score_composite: 12.1
+    score_composite: 12.6
     slug: moonhub
     source: prose
-  - &id019
-    acquired: 2024
-    agent_band: human-only
-    agent_score: 0.0
-    api_count: 0
-    api_count_basis: split
-    immediate_parent: salesforce
-    name: Zoomin
-    relationship: acquisition
-    score_band: emerging
-    score_composite: 12.1
-    slug: zoomin
-    source: declared
   label: Emerging
   open: false
 - band: minimal
   blurb: Almost no public developer surface
-  count: 13
+  count: 9
   items:
-  - &id020
+  - &id023
     acquired: 2026
     agent_band: human-only
-    agent_score: 3.4
+    agent_score: 0.0
     api_count: 0
     api_count_basis: split
     immediate_parent: salesforce
     name: Cimulate
     relationship: acquisition
     score_band: minimal
-    score_composite: 8.8
+    score_composite: 9.4
     slug: cimulate
     source: declared
-  - &id021
+  - &id024
     acquired: 2025
     agent_band: human-only
     agent_score: 0.0
     api_count: 0
     api_count_basis: split
     immediate_parent: salesforce
-    name: convergence
+    name: Convergence AI
     relationship: acquisition
     score_band: minimal
-    score_composite: 6.5
+    score_composite: 7.2
     slug: convergence
     source: declared
-  - &id022
+  - &id025
     acquired: null
     agent_band: agent-aware
-    agent_score: 12.0
+    agent_score: 15.3
     api_count: 0
     api_count_basis: split
     immediate_parent: slack
     name: Screenhero
     relationship: acquisition
     score_band: minimal
-    score_composite: 3.6
+    score_composite: 4.1
     slug: screenhero
     source: prose
-  - &id023
-    acquired: 2012
-    agent_band: human-only
-    agent_score: 0.0
-    api_count: 0
-    api_count_basis: split
-    immediate_parent: salesforce
-    name: Buddy Media
-    relationship: acquisition
-    score_band: minimal
-    score_composite: 2.6
-    slug: buddy-media
-    source: declared
-  - &id024
-    acquired: 2013
-    agent_band: human-only
-    agent_score: 0.0
-    api_count: 0
-    api_count_basis: split
-    immediate_parent: salesforce
-    name: Exact Target
-    relationship: acquisition
-    score_band: minimal
-    score_composite: 2.6
-    slug: exact-target
-    source: declared
-  - &id025
-    acquired: null
-    agent_band: human-only
-    agent_score: 0.0
-    api_count: 0
-    api_count_basis: split
-    immediate_parent: informatica
-    name: Privitar
-    relationship: product
-    score_band: minimal
-    score_composite: 2.6
-    slug: privitar
-    source: parent-company-property
   - &id026
     acquired: 2024
     agent_band: human-only
@@ -400,7 +400,7 @@ member_bands:
     name: Spiff
     relationship: acquisition
     score_band: minimal
-    score_composite: 2.6
+    score_composite: 3.9
     slug: spiff
     source: declared
   - &id027
@@ -409,13 +409,13 @@ member_bands:
     agent_score: 0.0
     api_count: 0
     api_count_basis: split
-    immediate_parent: salesforce
-    name: Spindle Technologies
-    relationship: acquisition
+    immediate_parent: informatica
+    name: Privitar
+    relationship: product
     score_band: minimal
-    score_composite: 2.6
-    slug: spindle-technologies
-    source: declared
+    score_composite: 3.1
+    slug: privitar
+    source: parent-company-property
   - &id028
     acquired: 2015
     agent_band: human-only
@@ -426,23 +426,10 @@ member_bands:
     name: Steelbrick
     relationship: acquisition
     score_band: minimal
-    score_composite: 2.6
+    score_composite: 2.7
     slug: steelbrick
     source: declared
   - &id029
-    acquired: 2023
-    agent_band: human-only
-    agent_score: 0.0
-    api_count: 0
-    api_count_basis: split
-    immediate_parent: salesforce
-    name: AirKit
-    relationship: acquisition
-    score_band: minimal
-    score_composite: 2.1
-    slug: airkit
-    source: declared
-  - &id030
     acquired: null
     agent_band: human-only
     agent_score: 0.0
@@ -455,7 +442,7 @@ member_bands:
     score_composite: 0.0
     slug: clockwise
     source: declared
-  - &id031
+  - &id030
     acquired: null
     agent_band: human-only
     agent_score: 0.0
@@ -468,7 +455,7 @@ member_bands:
     score_composite: 0.0
     slug: itemfield
     source: parent-company-property
-  - &id032
+  - &id031
     acquired: null
     agent_band: human-only
     agent_score: 0.0
@@ -487,7 +474,7 @@ member_bands:
   blurb: Not yet scored
   count: 1
   items:
-  - &id033
+  - &id032
     acquired: 2020
     agent_band: null
     agent_score: null
@@ -502,8 +489,8 @@ member_bands:
     source: declared
   label: Unrated
   open: false
-member_on_network: 33
-member_total: 33
+member_on_network: 32
+member_total: 32
 members:
 - *id001
 - *id002
@@ -537,15 +524,13 @@ members:
 - *id030
 - *id031
 - *id032
-- *id033
 members_unrated: []
 name: Salesforce
-overview: 'Salesforce publishes its API surface across 33 provider profiles indexed on the APIs.io network,
-  of which 33 carry a rating. The rated members span 74.4 points, from 74.4 down to 0.0.
+overview: 'Salesforce publishes its API surface across 32 provider profiles indexed on the APIs.io network,
+  of which 32 carry a rating. The rated members span 81.2 points, from 81.2 down to 0.0.
 
 
-  Its highest-rated surfaces are Slack, Salesforce Service Cloud APIs, Informatica, Salesforce Marketing
-  Cloud Account Engagement (Pardot), Salesforce Experience Cloud.'
+  Its highest-rated surfaces are Slack, Salesforce Experience Cloud, Heroku, Salesforce Sales Cloud, Demandware.'
 parent_provider: salesforce
 permalink: /estates/salesforce/
 slug: salesforce
@@ -558,7 +543,7 @@ subfamilies:
   members:
   - name: Privitar
     score_band: minimal
-    score_composite: 2.6
+    score_composite: 3.1
     slug: privitar
   - name: Itemfield
     score_band: minimal
@@ -572,8 +557,8 @@ subfamilies:
   member_count: 1
   members:
   - name: CQuotient
-    score_band: emerging
-    score_composite: 13.4
+    score_band: thin
+    score_composite: 37.5
     slug: cquotient
   name: Demandware
   on_network: true
@@ -584,7 +569,7 @@ subfamilies:
   members:
   - name: Screenhero
     score_band: minimal
-    score_composite: 3.6
+    score_composite: 4.1
     slug: screenhero
   name: Slack
   on_network: true

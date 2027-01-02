@@ -11,24 +11,24 @@ description: APILayer is an API marketplace and hub, an Idera, Inc. brand headqu
   every API has a free plan. APILayer publishes 22 OpenAPI documents from its own SwaggerHub organization,
   an llms.txt, and an OAuth-protected hosted MCP server.
 estate_rating:
-  agent_avg: 19.7
+  agent_avg: 21.3
   agent_band: emerging
   agent_native: 0
-  agent_raw: 30.6
+  agent_raw: 33.7
   agent_ready: 3
   band: thin
-  best: 56.1
-  composite_avg: 32.9
+  best: 57.3
+  composite_avg: 32.7
   composite_band: thin
-  composite_raw: 50.9
-  developing: 2
+  composite_raw: 51.4
+  developing: 1
   exemplar: 0
-  rating: 27.6
+  rating: 28.1
   scored: 3
-  spread: 12.8
-  strength: 4
-  strong: 1
-  worst: 43.3
+  spread: 15.0
+  strength: 5
+  strong: 2
+  worst: 42.3
 estate_root: null
 estate_root_name: null
 image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/apilayer.png
@@ -37,51 +37,51 @@ layout: estate
 member_bands:
 - band: strong
   blurb: Solid coverage with minor gaps
-  count: 1
+  count: 2
   items:
   - &id001
     acquired: null
     agent_band: agent-ready
-    agent_score: 29.9
+    agent_score: 34.0
     api_count: 1
     api_count_basis: published
     immediate_parent: apilayer
     name: Currencylayer
     relationship: product
     score_band: strong
-    score_composite: 56.1
+    score_composite: 57.3
     slug: currencylayer
     source: declared
-  label: Strong
-  open: true
-- band: developing
-  blurb: Usable, with meaningful gaps to close
-  count: 2
-  items:
   - &id002
     acquired: null
     agent_band: agent-ready
-    agent_score: 29.9
+    agent_score: 34.0
     api_count: 1
     api_count_basis: published
     immediate_parent: apilayer
     name: Fixer
     relationship: product
-    score_band: developing
-    score_composite: 53.2
+    score_band: strong
+    score_composite: 54.7
     slug: fixer
     source: declared
+  label: Strong
+  open: true
+- band: developing
+  blurb: Usable, with meaningful gaps to close
+  count: 1
+  items:
   - &id003
     acquired: null
     agent_band: agent-ready
-    agent_score: 32.0
+    agent_score: 33.0
     api_count: 2
     api_count_basis: split
     immediate_parent: apilayer
     name: IPstack
     relationship: product
     score_band: developing
-    score_composite: 43.3
+    score_composite: 42.3
     slug: ipstack
     source: x-parent-company
   label: Developing
@@ -95,7 +95,7 @@ members:
 members_unrated: []
 name: APILayer
 overview: 'APILayer publishes its API surface across 3 provider profiles indexed on the APIs.io network,
-  of which 3 carry a rating. The rated members span 12.8 points, from 56.1 down to 43.3.
+  of which 3 carry a rating. The rated members span 15.0 points, from 57.3 down to 42.3.
 
 
   Its highest-rated surfaces are Currencylayer, Fixer, IPstack.'

@@ -8,24 +8,24 @@ description: 'Nasdaq, Inc. operates the Nasdaq stock exchanges and sells market 
   client-credentials, customer-specific base URL), and a Kafka-based Streaming API delivered through first-party
   Java and Python SDKs.'
 estate_rating:
-  agent_avg: 11.5
+  agent_avg: 11.9
   agent_band: emerging
   agent_native: 0
   agent_raw: 8.7
   agent_ready: 0
   band: emerging
-  best: 15.9
-  composite_avg: 17.9
+  best: 16.0
+  composite_avg: 17.6
   composite_band: emerging
-  composite_raw: 10.9
+  composite_raw: 11.1
   developing: 0
   exemplar: 0
   rating: 15.3
   scored: 3
-  spread: 13.3
+  spread: 13.1
   strength: 0
   strong: 0
-  worst: 2.6
+  worst: 2.9
 estate_root: null
 estate_root_name: null
 image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/nasdaq.png
@@ -46,7 +46,7 @@ member_bands:
     name: Calypso Workstation
     relationship: acquisition
     score_band: emerging
-    score_composite: 15.9
+    score_composite: 16.0
     slug: calypso-workstation
     source: declared
   - &id002
@@ -59,7 +59,7 @@ member_bands:
     name: Calypso Migration
     relationship: acquisition
     score_band: emerging
-    score_composite: 14.3
+    score_composite: 14.4
     slug: calypso-migration
     source: declared
   label: Emerging
@@ -78,7 +78,7 @@ member_bands:
     name: eVestment Alliance
     relationship: product
     score_band: minimal
-    score_composite: 2.6
+    score_composite: 2.9
     slug: evestment-alliance
     source: parent-company-property
   label: Minimal
@@ -92,7 +92,7 @@ members:
 members_unrated: []
 name: Nasdaq
 overview: 'Nasdaq publishes its API surface across 3 provider profiles indexed on the APIs.io network,
-  of which 3 carry a rating. The rated members span 13.3 points, from 15.9 down to 2.6.
+  of which 3 carry a rating. The rated members span 13.1 points, from 16.0 down to 2.9.
 
 
   Its highest-rated surfaces are Calypso Workstation, Calypso Migration, eVestment Alliance.'

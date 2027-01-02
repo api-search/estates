@@ -9,19 +9,19 @@ description: Snowflake is a cloud-based data platform delivering data warehousin
   Snowflake also serves a SCIM 2.0 identity endpoint, an Apache Iceberg REST Catalog, and an account-hosted
   Model Context Protocol server that exposes Cortex tools to agents under Snowflake RBAC.
 estate_rating:
-  agent_avg: 14.8
+  agent_avg: 15.7
   agent_band: emerging
   agent_native: 1
-  agent_raw: 16.2
+  agent_raw: 17.2
   agent_ready: 1
   band: emerging
   best: 67.7
-  composite_avg: 24.2
+  composite_avg: 24.0
   composite_band: emerging
-  composite_raw: 26.0
+  composite_raw: 26.2
   developing: 0
   exemplar: 1
-  rating: 20.4
+  rating: 20.7
   scored: 6
   spread: 67.7
   strength: 5
@@ -40,7 +40,7 @@ member_bands:
   - &id001
     acquired: null
     agent_band: agent-ready
-    agent_score: 52.4
+    agent_score: 57.7
     api_count: 1
     api_count_basis: published
     immediate_parent: snowflake
@@ -59,14 +59,14 @@ member_bands:
   - &id002
     acquired: null
     agent_band: agent-native
-    agent_score: 44.1
+    agent_score: 43.1
     api_count: 23
     api_count_basis: split
     immediate_parent: snowflake
     name: Crunchy Data
     relationship: product
     score_band: strong
-    score_composite: 55.1
+    score_composite: 55.4
     slug: crunchy-data
     source: x-parent-company
   label: Strong
@@ -85,7 +85,7 @@ member_bands:
     name: Datavolo
     relationship: acquisition
     score_band: emerging
-    score_composite: 21.9
+    score_composite: 22.2
     slug: datavolo
     source: prose
   label: Emerging
@@ -97,14 +97,14 @@ member_bands:
   - &id004
     acquired: null
     agent_band: human-only
-    agent_score: 0.6
+    agent_score: 2.5
     api_count: 1
     api_count_basis: split
     immediate_parent: snowflake
     name: TruEra (Snowflake)
     relationship: acquisition
     score_band: minimal
-    score_composite: 7.9
+    score_composite: 8.0
     slug: truera
     source: prose
   - &id005
@@ -117,7 +117,7 @@ member_bands:
     name: Ponder
     relationship: acquisition
     score_band: minimal
-    score_composite: 3.2
+    score_composite: 3.6
     slug: ponder
     source: prose
   - &id006

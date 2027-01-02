@@ -1,5 +1,5 @@
 ---
-api_total: 4
+api_total: 5
 category: Estates
 description: CoStar Group is the dominant commercial and residential real estate data, analytics, and
   marketplace company. The portfolio spans the flagship CoStar commercial real estate intelligence platform,
@@ -10,24 +10,24 @@ description: CoStar Group is the dominant commercial and residential real estate
   Group (Australia). Distribution to partners is via enterprise data licensing, syndication feeds, and
   brand-specific marketplace tooling rather than a public self-serve developer portal.
 estate_rating:
-  agent_avg: 12.1
+  agent_avg: 12.6
   agent_band: emerging
   agent_native: 0
-  agent_raw: 10.8
+  agent_raw: 10.9
   agent_ready: 1
   band: emerging
   best: 58.8
-  composite_avg: 24.3
+  composite_avg: 24.2
   composite_band: emerging
-  composite_raw: 27.1
+  composite_raw: 27.5
   developing: 0
   exemplar: 0
-  rating: 19.4
+  rating: 19.6
   scored: 4
-  spread: 46.6
+  spread: 46.2
   strength: 2
   strong: 1
-  worst: 12.2
+  worst: 12.6
 estate_root: null
 estate_root_name: null
 image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/costar.png
@@ -41,7 +41,7 @@ member_bands:
   - &id001
     acquired: null
     agent_band: agent-ready
-    agent_score: 42.8
+    agent_score: 43.0
     api_count: 3
     api_count_basis: published
     immediate_parent: costar
@@ -74,13 +74,13 @@ member_bands:
     acquired: null
     agent_band: human-only
     agent_score: 0.0
-    api_count: 0
+    api_count: 1
     api_count_basis: split
     immediate_parent: costar
     name: Apartments.com
     relationship: acquisition
     score_band: emerging
-    score_composite: 15.7
+    score_composite: 16.9
     slug: apartments-com
     source: prose
   - &id004
@@ -93,7 +93,7 @@ member_bands:
     name: LoopNet
     relationship: acquisition
     score_band: emerging
-    score_composite: 12.2
+    score_composite: 12.6
     slug: loopnet
     source: prose
   label: Emerging
@@ -108,7 +108,7 @@ members:
 members_unrated: []
 name: CoStar Group
 overview: 'CoStar Group publishes its API surface across 4 provider profiles indexed on the APIs.io network,
-  of which 4 carry a rating. The rated members span 46.6 points, from 58.8 down to 12.2.
+  of which 4 carry a rating. The rated members span 46.2 points, from 58.8 down to 12.6.
 
 
   Its highest-rated surfaces are Domain Group, Homes.com, Apartments.com, LoopNet.'

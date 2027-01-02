@@ -10,14 +10,14 @@ description: Niantic Spatial, Inc. (spun out of Niantic, Inc. in 2025 after the 
   Android, and ROS 2, connecting to Scaniverse and VPS 2.0. Enterprise focus areas include robotics, defense
   and intelligence, and oil and gas.
 estate_rating:
-  agent_avg: 7.3
+  agent_avg: 7.7
   agent_band: minimal
   agent_native: 0
   agent_raw: 0.0
   agent_ready: 0
   band: emerging
   best: 8.9
-  composite_avg: 13.7
+  composite_avg: 13.3
   composite_band: emerging
   composite_raw: 3.2
   developing: 0
@@ -61,7 +61,7 @@ member_bands:
     name: Fantasmo
     relationship: product
     score_band: minimal
-    score_composite: 3.8
+    score_composite: 3.7
     slug: fantasmo
     source: parent-company-property
   - &id003

@@ -15,24 +15,24 @@ description: 'Cox Automotive is one of the world''s largest providers of product
   Access to every environment is granted after a review by a Cox Automotive account representative, with
   keys issued through the Boomi/Mashery gateway.'
 estate_rating:
-  agent_avg: 11.9
+  agent_avg: 12.2
   agent_band: emerging
   agent_native: 0
-  agent_raw: 10.6
+  agent_raw: 10.5
   agent_ready: 1
   band: emerging
-  best: 55.5
-  composite_avg: 21.5
+  best: 56.9
+  composite_avg: 21.3
   composite_band: emerging
-  composite_raw: 20.9
+  composite_raw: 21.2
   developing: 0
   exemplar: 0
   rating: 17.7
   scored: 5
-  spread: 52.5
+  spread: 53.4
   strength: 2
   strong: 1
-  worst: 3.0
+  worst: 3.5
 estate_root: null
 estate_root_name: null
 image: https://www.coxautoinc.com/wp-content/uploads/2025/09/CAI-1200x628-1.png
@@ -46,14 +46,14 @@ member_bands:
   - &id001
     acquired: null
     agent_band: agent-ready
-    agent_score: 38.4
+    agent_score: 37.9
     api_count: 2
     api_count_basis: published
     immediate_parent: cox-automotive
     name: AutoLeadStar
     relationship: acquisition
     score_band: strong
-    score_composite: 55.5
+    score_composite: 56.9
     slug: autoleadstar
     source: prose
   label: Strong
@@ -72,7 +72,7 @@ member_bands:
     name: HomeNet (Cox Automotive)
     relationship: subsidiary
     score_band: emerging
-    score_composite: 18.5
+    score_composite: 17.4
     slug: homenet
     source: prose
   - &id003
@@ -85,7 +85,7 @@ member_bands:
     name: Xtime
     relationship: product
     score_band: emerging
-    score_composite: 15.3
+    score_composite: 15.6
     slug: xtime
     source: prose
   - &id004
@@ -98,7 +98,7 @@ member_bands:
     name: VinSolutions
     relationship: subsidiary
     score_band: emerging
-    score_composite: 12.2
+    score_composite: 12.5
     slug: vinsolutions
     source: prose
   label: Emerging
@@ -117,7 +117,7 @@ member_bands:
     name: AutoTrader.com
     relationship: acquisition
     score_band: minimal
-    score_composite: 3.0
+    score_composite: 3.5
     slug: autotradercom
     source: prose
   label: Minimal
@@ -133,7 +133,7 @@ members:
 members_unrated: []
 name: Cox Automotive
 overview: 'Cox Automotive publishes its API surface across 5 provider profiles indexed on the APIs.io
-  network, of which 5 carry a rating. The rated members span 52.5 points, from 55.5 down to 3.0.
+  network, of which 5 carry a rating. The rated members span 53.4 points, from 56.9 down to 3.5.
 
 
   Its highest-rated surfaces are AutoLeadStar, HomeNet (Cox Automotive), Xtime, VinSolutions, AutoTrader.com.'

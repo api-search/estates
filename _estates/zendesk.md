@@ -1,28 +1,28 @@
 ---
-api_total: 5
+api_total: 6
 category: Estates
 description: Zendesk provides customer service and engagement software that helps businesses manage support
   tickets, automate workflows, and offer multi-channel supportincluding email, chat, social media, and
   phonethrough a unified platform.
 estate_rating:
-  agent_avg: 18.3
+  agent_avg: 17.7
   agent_band: emerging
   agent_native: 0
-  agent_raw: 26.9
-  agent_ready: 1
+  agent_raw: 22.4
+  agent_ready: 2
   band: thin
-  best: 72.8
-  composite_avg: 35.2
+  best: 74.5
+  composite_avg: 34.9
   composite_band: thin
-  composite_raw: 57.0
-  developing: 0
+  composite_raw: 51.8
+  developing: 1
   exemplar: 1
-  rating: 28.4
-  scored: 3
-  spread: 34.8
-  strength: 5
+  rating: 28.0
+  scored: 4
+  spread: 51.5
+  strength: 6
   strong: 1
-  worst: 38.0
+  worst: 23.0
 estate_root: null
 estate_root_name: null
 image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/zendesk.png
@@ -36,14 +36,14 @@ member_bands:
   - &id001
     acquired: null
     agent_band: agent-ready
-    agent_score: 30.0
+    agent_score: 29.2
     api_count: 1
     api_count_basis: published
     immediate_parent: zendesk
     name: Zendesk Sell
     relationship: product
     score_band: exemplar
-    score_composite: 72.8
+    score_composite: 74.5
     slug: zendesk-sell
     source: declared
   label: Exemplar
@@ -55,50 +55,70 @@ member_bands:
   - &id002
     acquired: null
     agent_band: agent-aware
-    agent_score: 24.8
+    agent_score: 24.3
     api_count: 2
     api_count_basis: published
     immediate_parent: zendesk
     name: Klaus
     relationship: product
     score_band: strong
-    score_composite: 60.3
+    score_composite: 59.4
     slug: klaus
     source: parent-company-property
   label: Strong
   open: true
-- band: thin
-  blurb: Limited public surface area
+- band: developing
+  blurb: Usable, with meaningful gaps to close
   count: 1
   items:
   - &id003
     acquired: null
-    agent_band: agent-aware
-    agent_score: 25.9
+    agent_band: agent-ready
+    agent_score: 30.1
     api_count: 2
     api_count_basis: published
     immediate_parent: zendesk
     name: Forethought
     relationship: product
-    score_band: thin
-    score_composite: 38.0
+    score_band: developing
+    score_composite: 50.4
     slug: forethought
     source: prose
-  label: Thin
+  label: Developing
   open: false
-member_on_network: 3
-member_total: 3
+- band: emerging
+  blurb: Early or largely undocumented
+  count: 1
+  items:
+  - &id004
+    acquired: null
+    agent_band: agent-aware
+    agent_score: 6.2
+    api_count: 1
+    api_count_basis: split
+    immediate_parent: zendesk
+    name: Ariglad
+    relationship: product
+    score_band: emerging
+    score_composite: 23.0
+    slug: ariglad
+    source: prose
+  label: Emerging
+  open: false
+member_on_network: 4
+member_total: 4
 members:
 - *id001
 - *id002
 - *id003
+- *id004
 members_unrated: []
 name: Zendesk
-overview: 'Zendesk publishes its API surface across 3 provider profiles indexed on the APIs.io network,
-  of which 3 carry a rating. The rated members span 34.8 points, from 72.8 down to 38.0.
+overview: 'Zendesk publishes its API surface across 4 provider profiles indexed on the APIs.io network,
+  of which 4 carry a rating. The rated members span 51.5 points, from 74.5 down to 23.0.
 
 
-  Its highest-rated surfaces are Zendesk Sell, Klaus, Forethought.'
+  Its highest-rated surfaces are Zendesk Sell, Klaus, Forethought, Ariglad.'
 parent_provider: zendesk
 permalink: /estates/zendesk/
 slug: zendesk

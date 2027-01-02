@@ -6,24 +6,24 @@ description: Bird (formerly MessageBird) is an omnichannel customer communicatio
   than 450,000 developers, Bird provides enterprise-grade connectivity through a global carrier network
   alongside a full customer engagement and marketing automation suite.
 estate_rating:
-  agent_avg: 14.5
+  agent_avg: 15.5
   agent_band: emerging
   agent_native: 0
-  agent_raw: 16.8
-  agent_ready: 0
+  agent_raw: 18.3
+  agent_ready: 1
   band: emerging
-  best: 49.6
-  composite_avg: 26.1
+  best: 52.1
+  composite_avg: 27.4
   composite_band: thin
-  composite_raw: 32.7
-  developing: 1
+  composite_raw: 37.3
+  developing: 2
   exemplar: 0
-  rating: 21.5
+  rating: 22.6
   scored: 3
-  spread: 39.0
-  strength: 1
+  spread: 41.9
+  strength: 2
   strong: 0
-  worst: 10.6
+  worst: 10.2
 estate_root: null
 estate_root_name: null
 image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/bird.png
@@ -32,9 +32,22 @@ layout: estate
 member_bands:
 - band: developing
   blurb: Usable, with meaningful gaps to close
-  count: 1
+  count: 2
   items:
   - &id001
+    acquired: null
+    agent_band: agent-ready
+    agent_score: 30.3
+    api_count: 1
+    api_count_basis: published
+    immediate_parent: bird
+    name: Pusher
+    relationship: acquisition
+    score_band: developing
+    score_composite: 52.1
+    slug: pusher
+    source: prose
+  - &id002
     acquired: null
     agent_band: agent-aware
     agent_score: 24.6
@@ -44,29 +57,10 @@ member_bands:
     name: Hull
     relationship: acquisition
     score_band: developing
-    score_composite: 49.6
+    score_composite: 49.5
     slug: hull
     source: prose
   label: Developing
-  open: false
-- band: thin
-  blurb: Limited public surface area
-  count: 1
-  items:
-  - &id002
-    acquired: null
-    agent_band: agent-aware
-    agent_score: 25.8
-    api_count: 1
-    api_count_basis: published
-    immediate_parent: bird
-    name: Pusher
-    relationship: acquisition
-    score_band: thin
-    score_composite: 38.0
-    slug: pusher
-    source: prose
-  label: Thin
   open: false
 - band: minimal
   blurb: Almost no public developer surface
@@ -82,7 +76,7 @@ member_bands:
     name: Pusher Beams
     relationship: product
     score_band: minimal
-    score_composite: 10.6
+    score_composite: 10.2
     slug: pusher-beams
     source: declared
   label: Minimal
@@ -96,10 +90,10 @@ members:
 members_unrated: []
 name: Bird
 overview: 'Bird publishes its API surface across 3 provider profiles indexed on the APIs.io network, of
-  which 3 carry a rating. The rated members span 39.0 points, from 49.6 down to 10.6.
+  which 3 carry a rating. The rated members span 41.9 points, from 52.1 down to 10.2.
 
 
-  Its highest-rated surfaces are Hull, Pusher, Pusher Beams.'
+  Its highest-rated surfaces are Pusher, Hull, Pusher Beams.'
 parent_provider: bird
 permalink: /estates/bird/
 slug: bird
@@ -112,7 +106,7 @@ subfamilies:
   members:
   - name: Pusher Beams
     score_band: minimal
-    score_composite: 10.6
+    score_composite: 10.2
     slug: pusher-beams
   name: Pusher
   on_network: true

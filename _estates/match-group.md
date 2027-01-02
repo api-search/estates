@@ -1,26 +1,26 @@
 ---
-api_total: 0
+api_total: 1
 category: Estates
 description: Match Group is a leading provider of digital technologies designed to help people make meaningful
   connections. The company operates a portfolio of dating apps and brands including Tinder, Hinge, Match,
   Meetic, OkCupid, Pairs, Plenty Of Fish, Azar, Hakuna, and others. Match Group does not publish a unified
   public developer portal at the corporate level; individual brands manage their own integrations.
 estate_rating:
-  agent_avg: 8.2
-  agent_band: minimal
+  agent_avg: 11.9
+  agent_band: emerging
   agent_native: 0
-  agent_raw: 0.0
+  agent_raw: 8.6
   agent_ready: 0
   band: emerging
-  best: 11.4
-  composite_avg: 15.6
+  best: 34.5
+  composite_avg: 18.1
   composite_band: emerging
-  composite_raw: 4.8
+  composite_raw: 12.6
   developing: 0
   exemplar: 0
-  rating: 12.6
+  rating: 15.6
   scored: 3
-  spread: 11.4
+  spread: 34.5
   strength: 0
   strong: 0
   worst: 0.0
@@ -30,24 +30,24 @@ image: https://www.mtch.com/favicon.ico
 is_subfamily: false
 layout: estate
 member_bands:
-- band: emerging
-  blurb: Early or largely undocumented
+- band: thin
+  blurb: Limited public surface area
   count: 1
   items:
   - &id001
     acquired: null
-    agent_band: human-only
-    agent_score: 0.0
-    api_count: 0
+    agent_band: agent-aware
+    agent_score: 25.7
+    api_count: 1
     api_count_basis: split
     immediate_parent: match-group
     name: Hinge
     relationship: acquisition
-    score_band: emerging
-    score_composite: 11.4
+    score_band: thin
+    score_composite: 34.5
     slug: hinge
     source: prose
-  label: Emerging
+  label: Thin
   open: false
 - band: minimal
   blurb: Almost no public developer surface
@@ -63,7 +63,7 @@ member_bands:
     name: The League
     relationship: product
     score_band: minimal
-    score_composite: 3.0
+    score_composite: 3.3
     slug: the-league
     source: parent-company-property
   - &id003
@@ -90,7 +90,7 @@ members:
 members_unrated: []
 name: Match Group
 overview: 'Match Group publishes its API surface across 3 provider profiles indexed on the APIs.io network,
-  of which 3 carry a rating. The rated members span 11.4 points, from 11.4 down to 0.0.
+  of which 3 carry a rating. The rated members span 34.5 points, from 34.5 down to 0.0.
 
 
   Its highest-rated surfaces are Hinge, The League, Hawaya.'

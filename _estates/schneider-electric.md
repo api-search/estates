@@ -4,24 +4,24 @@ category: Estates
 description: 'Schneider Electric is a company surfaced via the API Evangelist harvest backlog (source:
   tag-qc) and added to the network as a stub for full-pipeline profiling.'
 estate_rating:
-  agent_avg: 12.2
+  agent_avg: 12.5
   agent_band: emerging
   agent_native: 0
-  agent_raw: 10.6
+  agent_raw: 10.2
   agent_ready: 0
   band: emerging
-  best: 39.6
-  composite_avg: 22.1
+  best: 39.5
+  composite_avg: 21.9
   composite_band: emerging
-  composite_raw: 22.3
+  composite_raw: 22.8
   developing: 1
   exemplar: 0
   rating: 18.1
   scored: 3
-  spread: 32.3
+  spread: 31.8
   strength: 1
   strong: 0
-  worst: 7.3
+  worst: 7.7
 estate_root: null
 estate_root_name: null
 image: ''
@@ -35,14 +35,14 @@ member_bands:
   - &id001
     acquired: null
     agent_band: agent-aware
-    agent_score: 17.8
+    agent_score: 16.7
     api_count: 2
     api_count_basis: split
     immediate_parent: schneider-electric
     name: AVEVA
     relationship: subsidiary
     score_band: developing
-    score_composite: 39.6
+    score_composite: 39.5
     slug: aveva
     source: prose
   label: Developing
@@ -61,7 +61,7 @@ member_bands:
     name: EV Connect
     relationship: product
     score_band: emerging
-    score_composite: 19.9
+    score_composite: 21.2
     slug: ev-connect
     source: prose
   label: Emerging
@@ -80,7 +80,7 @@ member_bands:
     name: OSIsoft
     relationship: product
     score_band: minimal
-    score_composite: 7.3
+    score_composite: 7.7
     slug: osisoft
     source: parent-company-property
   label: Minimal
@@ -94,7 +94,7 @@ members:
 members_unrated: []
 name: Schneider Electric
 overview: 'Schneider Electric publishes its API surface across 3 provider profiles indexed on the APIs.io
-  network, of which 3 carry a rating. The rated members span 32.3 points, from 39.6 down to 7.3.
+  network, of which 3 carry a rating. The rated members span 31.8 points, from 39.5 down to 7.7.
 
 
   Its highest-rated surfaces are AVEVA, EV Connect, OSIsoft.'
@@ -110,7 +110,7 @@ subfamilies:
   members:
   - name: OSIsoft
     score_band: minimal
-    score_composite: 7.3
+    score_composite: 7.7
     slug: osisoft
   name: AVEVA
   on_network: true

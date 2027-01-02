@@ -8,24 +8,24 @@ description: Abstract API is a platform that offers a wide range of API services
   generation. Abstract API provides a seamless way for developers to access powerful features without
   having to build them from scratch.
 estate_rating:
-  agent_avg: 10.9
+  agent_avg: 10.7
   agent_band: emerging
   agent_native: 0
-  agent_raw: 8.1
-  agent_ready: 1
+  agent_raw: 6.7
+  agent_ready: 0
   band: emerging
-  best: 27.6
-  composite_avg: 17.0
+  best: 27.9
+  composite_avg: 16.5
   composite_band: emerging
-  composite_raw: 10.7
+  composite_raw: 10.3
   developing: 0
   exemplar: 0
-  rating: 14.6
+  rating: 14.2
   scored: 4
-  spread: 22.6
+  spread: 23.5
   strength: 0
   strong: 0
-  worst: 5.0
+  worst: 4.4
 estate_root: null
 estate_root_name: null
 image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/abstract-api.png
@@ -38,15 +38,15 @@ member_bands:
   items:
   - &id001
     acquired: null
-    agent_band: agent-ready
-    agent_score: 32.4
+    agent_band: agent-aware
+    agent_score: 26.7
     api_count: 1
     api_count_basis: published
     immediate_parent: abstract-api
     name: Abstract API Phone Validation
     relationship: product
     score_band: thin
-    score_composite: 27.6
+    score_composite: 27.9
     slug: abstractapi-phone
     source: declared
   label: Thin
@@ -65,7 +65,7 @@ member_bands:
     name: Email Validation
     relationship: product
     score_band: minimal
-    score_composite: 5.0
+    score_composite: 4.4
     slug: email-validation
     source: declared
   - &id003
@@ -78,7 +78,7 @@ member_bands:
     name: IP Geolocation
     relationship: product
     score_band: minimal
-    score_composite: 5.0
+    score_composite: 4.4
     slug: ip-geolocation
     source: declared
   - &id004
@@ -91,7 +91,7 @@ member_bands:
     name: Phone Validation
     relationship: product
     score_band: minimal
-    score_composite: 5.0
+    score_composite: 4.4
     slug: phone-validation
     source: declared
   label: Minimal
@@ -106,7 +106,7 @@ members:
 members_unrated: []
 name: Abstract API
 overview: 'Abstract API publishes its API surface across 4 provider profiles indexed on the APIs.io network,
-  of which 4 carry a rating. The rated members span 22.6 points, from 27.6 down to 5.0.
+  of which 4 carry a rating. The rated members span 23.5 points, from 27.9 down to 4.4.
 
 
   Its highest-rated surfaces are Abstract API Phone Validation, Email Validation, IP Geolocation, Phone

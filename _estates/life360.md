@@ -13,24 +13,24 @@ description: Life360 is a family safety platform built around a location-sharing
   and Content-Signal directives in robots.txt). This profile is maintained in the API Evangelist network
   for company discovery and monitoring.
 estate_rating:
-  agent_avg: 9.6
-  agent_band: minimal
+  agent_avg: 10.3
+  agent_band: emerging
   agent_native: 0
-  agent_raw: 3.6
+  agent_raw: 4.2
   agent_ready: 0
   band: emerging
-  best: 47.2
-  composite_avg: 23.0
+  best: 47.4
+  composite_avg: 22.9
   composite_band: emerging
-  composite_raw: 24.5
+  composite_raw: 25.4
   developing: 1
   exemplar: 0
-  rating: 17.6
+  rating: 17.9
   scored: 3
-  spread: 35.7
+  spread: 35.3
   strength: 1
   strong: 0
-  worst: 11.5
+  worst: 12.1
 estate_root: null
 estate_root_name: null
 image: https://www.life360.com/svgs/life360-logo-dark.svg
@@ -51,7 +51,7 @@ member_bands:
     name: Nativo
     relationship: product
     score_band: developing
-    score_composite: 47.2
+    score_composite: 47.4
     slug: nativo
     source: parent-company-property
   label: Developing
@@ -63,14 +63,14 @@ member_bands:
   - &id002
     acquired: null
     agent_band: human-only
-    agent_score: 1.7
+    agent_score: 3.6
     api_count: 0
     api_count_basis: split
     immediate_parent: life360
     name: Tile (thetileapp)
     relationship: product
     score_band: emerging
-    score_composite: 14.8
+    score_composite: 16.6
     slug: thetileapp
     source: parent-company-property
   - &id003
@@ -83,7 +83,7 @@ member_bands:
     name: Jiobit
     relationship: acquisition
     score_band: emerging
-    score_composite: 11.5
+    score_composite: 12.1
     slug: jiobit
     source: prose
   label: Emerging
@@ -97,7 +97,7 @@ members:
 members_unrated: []
 name: Life360
 overview: 'Life360 publishes its API surface across 3 provider profiles indexed on the APIs.io network,
-  of which 3 carry a rating. The rated members span 35.7 points, from 47.2 down to 11.5.
+  of which 3 carry a rating. The rated members span 35.3 points, from 47.4 down to 12.1.
 
 
   Its highest-rated surfaces are Nativo, Tile (thetileapp), Jiobit.'

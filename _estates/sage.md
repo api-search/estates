@@ -8,24 +8,24 @@ description: Sage provides cloud-based ERP, accounting, payroll, and HR software
   Sage Accounting API v3.1 is the current supported REST version with daily limits of 1,296,000 requests
   per app.
 estate_rating:
-  agent_avg: 11.3
+  agent_avg: 11.6
   agent_band: emerging
   agent_native: 0
   agent_raw: 9.7
   agent_ready: 0
   band: emerging
-  best: 34.3
-  composite_avg: 21.7
+  best: 35.4
+  composite_avg: 21.9
   composite_band: emerging
-  composite_raw: 21.3
+  composite_raw: 22.3
   developing: 0
   exemplar: 0
-  rating: 17.5
+  rating: 17.8
   scored: 6
-  spread: 32.3
+  spread: 33.2
   strength: 0
   strong: 0
-  worst: 2.0
+  worst: 2.2
 estate_root: null
 estate_root_name: null
 image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/sage.png
@@ -46,7 +46,7 @@ member_bands:
     name: Sage HR
     relationship: acquisition
     score_band: thin
-    score_composite: 34.3
+    score_composite: 35.4
     slug: sage-hr
     source: prose
   - &id002
@@ -59,7 +59,7 @@ member_bands:
     name: Sage X3
     relationship: product
     score_band: thin
-    score_composite: 27.7
+    score_composite: 30.5
     slug: sage-x3
     source: declared
   - &id003
@@ -72,7 +72,7 @@ member_bands:
     name: Sage Intacct
     relationship: product
     score_band: thin
-    score_composite: 26.5
+    score_composite: 27.6
     slug: sage-intacct
     source: declared
   label: Thin
@@ -91,7 +91,7 @@ member_bands:
     name: Sage Accounting
     relationship: product
     score_band: emerging
-    score_composite: 21.4
+    score_composite: 22.3
     slug: sage-accounting
     source: declared
   - &id005
@@ -123,7 +123,7 @@ member_bands:
     name: Folhamatic
     relationship: product
     score_band: minimal
-    score_composite: 2.0
+    score_composite: 2.2
     slug: folhamatic
     source: prose
   label: Minimal
@@ -138,9 +138,9 @@ members:
 - *id005
 - *id006
 members_unrated: []
-name: Sage
-overview: 'Sage publishes its API surface across 6 provider profiles indexed on the APIs.io network, of
-  which 6 carry a rating. The rated members span 32.3 points, from 34.3 down to 2.0.
+name: Sage Group plc
+overview: 'Sage Group plc publishes its API surface across 6 provider profiles indexed on the APIs.io
+  network, of which 6 carry a rating. The rated members span 33.2 points, from 35.4 down to 2.2.
 
 
   Its highest-rated surfaces are Sage HR, Sage X3, Sage Intacct, Sage Accounting, Anvyl.'
@@ -159,5 +159,5 @@ tags:
 - ERP
 - Payroll
 - Human Resources
-title: Sage
+title: Sage Group plc
 ---

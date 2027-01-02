@@ -1,20 +1,21 @@
 ---
 api_total: 1
 category: Estates
-description: Airbnb is the world's leading home-sharing and short-term rental marketplace, connecting
-  hosts who offer accommodations and experiences with guests worldwide. The Airbnb developer platform
-  provides connectivity partners — property management systems, channel managers, and experience operators
-  — with APIs to manage listings, reservations, calendars, messaging, reviews, and webhook-based event
-  notifications. Access is restricted to approved partners.
+description: Airbnb is a global online marketplace that connects hosts offering unique homes, apartments,
+  and experiences with travelers seeking accommodations worldwide. Through its developer platform, approved
+  partners such as property management systems, channel managers, and experience providers can integrate
+  via APIs to create, update, and retrieve listings, manage reservations and calendars, handle messaging
+  and reviews, and receive webhook notifications for real‑time events. The platform emphasizes secure,
+  partner‑only access to ensure reliable and high‑quality travel experiences for guests and hosts alike.
 estate_rating:
-  agent_avg: 7.6
+  agent_avg: 8.0
   agent_band: minimal
   agent_native: 0
   agent_raw: 0.6
   agent_ready: 0
   band: emerging
   best: 33.6
-  composite_avg: 16.0
+  composite_avg: 15.6
   composite_band: emerging
   composite_raw: 8.4
   developing: 0

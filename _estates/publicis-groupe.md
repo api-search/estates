@@ -14,24 +14,24 @@ description: Publicis Groupe is the French-headquartered global marketing, commu
   the Block SDK for building iframe Blocks on Publicis Groupe's CoreAI platform. Epsilon and CJ Affiliate,
   which do publish hosted API contracts, are profiled in their own API Evangelist repositories.
 estate_rating:
-  agent_avg: 9.5
-  agent_band: minimal
+  agent_avg: 10.0
+  agent_band: emerging
   agent_native: 0
   agent_raw: 3.4
   agent_ready: 0
   band: emerging
-  best: 27.5
-  composite_avg: 20.3
+  best: 28.5
+  composite_avg: 20.1
   composite_band: emerging
-  composite_raw: 17.3
+  composite_raw: 17.9
   developing: 0
   exemplar: 0
-  rating: 16.0
+  rating: 16.1
   scored: 3
-  spread: 18.5
+  spread: 18.9
   strength: 0
   strong: 0
-  worst: 9.0
+  worst: 9.6
 estate_root: null
 estate_root_name: null
 image: https://www.publicisgroupe.com/themes/custom/publicis/front/src/images/theme/share.jpg
@@ -52,7 +52,7 @@ member_bands:
     name: Lotame Solutions
     relationship: acquisition
     score_band: thin
-    score_composite: 27.5
+    score_composite: 28.5
     slug: lotame-solutions
     source: prose
   label: Thin
@@ -71,7 +71,7 @@ member_bands:
     name: Yieldify *
     relationship: acquisition
     score_band: emerging
-    score_composite: 15.3
+    score_composite: 15.7
     slug: yieldify
     source: prose
   label: Emerging
@@ -90,7 +90,7 @@ member_bands:
     name: Profitero
     relationship: acquisition
     score_band: minimal
-    score_composite: 9.0
+    score_composite: 9.6
     slug: profitero
     source: prose
   label: Minimal
@@ -104,7 +104,7 @@ members:
 members_unrated: []
 name: Publicis Groupe
 overview: 'Publicis Groupe publishes its API surface across 3 provider profiles indexed on the APIs.io
-  network, of which 3 carry a rating. The rated members span 18.5 points, from 27.5 down to 9.0.
+  network, of which 3 carry a rating. The rated members span 18.9 points, from 28.5 down to 9.6.
 
 
   Its highest-rated surfaces are Lotame Solutions, Yieldify *, Profitero.'

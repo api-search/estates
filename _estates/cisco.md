@@ -1,28 +1,28 @@
 ---
-api_total: 420
+api_total: 424
 category: Estates
 description: Cisco provides a comprehensive suite of APIs across its networking, security, collaboration,
   and cloud infrastructure platforms. Through Cisco DevNet, developers can access REST APIs, SDKs, and
   developer tools for Meraki, Webex, Catalyst Center, ACI, ISE, Intersight, ThousandEyes, SD-WAN, and
   other Cisco products to automate network operations, build integrations, and extend platform capabilities.
 estate_rating:
-  agent_avg: 18.8
+  agent_avg: 21.1
   agent_band: emerging
   agent_native: 1
-  agent_raw: 19.3
-  agent_ready: 16
+  agent_raw: 21.8
+  agent_ready: 26
   band: thin
-  best: 75.4
-  composite_avg: 32.1
+  best: 78.8
+  composite_avg: 36.2
   composite_band: thin
-  composite_raw: 33.1
-  developing: 9
-  exemplar: 2
-  rating: 26.8
+  composite_raw: 37.7
+  developing: 15
+  exemplar: 4
+  rating: 30.2
   scored: 51
-  spread: 75.4
-  strength: 39
-  strong: 12
+  spread: 78.8
+  strength: 53
+  strong: 13
   worst: 0.0
 estate_root: null
 estate_root_name: null
@@ -32,242 +32,268 @@ layout: estate
 member_bands:
 - band: exemplar
   blurb: Complete, well-documented, and agent-ready
-  count: 2
+  count: 4
   items:
   - &id001
     acquired: 2020
     agent_band: agent-ready
-    agent_score: 54.2
+    agent_score: 59.3
     api_count: 27
     api_count_basis: published
     immediate_parent: cisco
     name: ThousandEyes
     relationship: acquisition
     score_band: exemplar
-    score_composite: 75.4
+    score_composite: 78.8
     slug: thousandeyes
     source: declared
   - &id002
     acquired: null
     agent_band: agent-ready
-    agent_score: 38.3
+    agent_score: 39.5
     api_count: 12
     api_count_basis: published
     immediate_parent: cisco
     name: Cisco XDR
     relationship: product
     score_band: exemplar
-    score_composite: 69.6
+    score_composite: 73.5
     slug: cisco-xdr
     source: declared
-  label: Exemplar
-  open: true
-- band: strong
-  blurb: Solid coverage with minor gaps
-  count: 12
-  items:
   - &id003
-    acquired: 2007
-    agent_band: agent-ready
-    agent_score: 61.8
-    api_count: 10
-    api_count_basis: published
-    immediate_parent: cisco
-    name: Webex
-    relationship: acquisition
-    score_band: strong
-    score_composite: 66.1
-    slug: webex
-    source: declared
-  - &id004
-    acquired: 2017
-    agent_band: agent-ready
-    agent_score: 32.6
-    api_count: 13
-    api_count_basis: published
-    immediate_parent: cisco
-    name: Cisco Catalyst SD-WAN
-    relationship: acquisition
-    score_band: strong
-    score_composite: 65.9
-    slug: cisco-catalyst-sdwan
-    source: declared
-  - &id005
-    acquired: null
-    agent_band: agent-ready
-    agent_score: 33.7
-    api_count: 48
-    api_count_basis: published
-    immediate_parent: splunk
-    name: Splunk Observability Cloud
-    relationship: product
-    score_band: strong
-    score_composite: 65.8
-    slug: splunk-observability
-    source: declared
-  - &id006
     acquired: 2015
     agent_band: agent-ready
-    agent_score: 33.8
+    agent_score: 35.0
     api_count: 52
     api_count_basis: published
     immediate_parent: cisco
     name: Cisco Umbrella
     relationship: acquisition
-    score_band: strong
-    score_composite: 64.3
+    score_band: exemplar
+    score_composite: 67.5
     slug: cisco-umbrella
     source: declared
-  - &id007
+  - &id004
+    acquired: null
+    agent_band: agent-native
+    agent_score: 42.2
+    api_count: 1
+    api_count_basis: published
+    immediate_parent: cisco
+    name: Cisco PSIRT openVuln API
+    relationship: product
+    score_band: exemplar
+    score_composite: 67.1
+    slug: cisco-psirt
+    source: declared
+  label: Exemplar
+  open: true
+- band: strong
+  blurb: Solid coverage with minor gaps
+  count: 13
+  items:
+  - &id005
     acquired: 2024
     agent_band: agent-ready
-    agent_score: 54.4
+    agent_score: 53.6
     api_count: 1
     api_count_basis: published
     immediate_parent: cisco
     name: Splunk
     relationship: acquisition
     score_band: strong
-    score_composite: 63.1
+    score_composite: 66.1
     slug: splunk
     source: declared
-  - &id008
-    acquired: null
+  - &id006
+    acquired: 2018
     agent_band: agent-ready
-    agent_score: 36.5
-    api_count: 104
+    agent_score: 29.6
+    api_count: 1
     api_count_basis: published
     immediate_parent: cisco
-    name: Cisco Identity Services Engine
-    relationship: product
+    name: Duo Security
+    relationship: acquisition
     score_band: strong
-    score_composite: 61.7
-    slug: cisco-ise
+    score_composite: 66.0
+    slug: duo-security
+    source: declared
+  - &id007
+    acquired: 2017
+    agent_band: agent-ready
+    agent_score: 34.6
+    api_count: 13
+    api_count_basis: published
+    immediate_parent: cisco
+    name: Cisco Catalyst SD-WAN
+    relationship: acquisition
+    score_band: strong
+    score_composite: 65.7
+    slug: cisco-catalyst-sdwan
+    source: declared
+  - &id008
+    acquired: 2007
+    agent_band: agent-ready
+    agent_score: 46.5
+    api_count: 10
+    api_count_basis: published
+    immediate_parent: cisco
+    name: Webex
+    relationship: acquisition
+    score_band: strong
+    score_composite: 65.0
+    slug: webex
     source: declared
   - &id009
     acquired: null
     agent_band: agent-ready
-    agent_score: 36.9
-    api_count: 27
-    api_count_basis: published
-    immediate_parent: cisco
-    name: Cisco Catalyst Center
-    relationship: product
-    score_band: strong
-    score_composite: 61.5
-    slug: cisco-catalyst-center
-    source: declared
-  - &id010
-    acquired: null
-    agent_band: agent-ready
-    agent_score: 33.5
-    api_count: 1
-    api_count_basis: published
-    immediate_parent: cisco
-    name: Cisco PSIRT openVuln API
-    relationship: product
-    score_band: strong
-    score_composite: 60.8
-    slug: cisco-psirt
-    source: declared
-  - &id011
-    acquired: null
-    agent_band: agent-ready
-    agent_score: 32.6
+    agent_score: 38.6
     api_count: 11
     api_count_basis: published
     immediate_parent: cisco
     name: Cisco Intersight
     relationship: product
     score_band: strong
-    score_composite: 60.1
+    score_composite: 63.7
     slug: intersight
     source: declared
-  - &id012
+  - &id010
     acquired: 2013
     agent_band: agent-ready
-    agent_score: 39.0
+    agent_score: 39.3
     api_count: 14
     api_count_basis: published
     immediate_parent: cisco
     name: Cisco Secure Firewall
     relationship: acquisition
     score_band: strong
-    score_composite: 58.9
+    score_composite: 63.6
     slug: cisco-secure-firewall
+    source: declared
+  - &id011
+    acquired: null
+    agent_band: agent-ready
+    agent_score: 33.7
+    api_count: 50
+    api_count_basis: published
+    immediate_parent: cisco
+    name: Cisco Crosswork
+    relationship: product
+    score_band: strong
+    score_composite: 63.5
+    slug: cisco-crosswork
+    source: declared
+  - &id012
+    acquired: null
+    agent_band: agent-ready
+    agent_score: 38.3
+    api_count: 27
+    api_count_basis: published
+    immediate_parent: cisco
+    name: Cisco Catalyst Center
+    relationship: product
+    score_band: strong
+    score_composite: 63.2
+    slug: cisco-catalyst-center
     source: declared
   - &id013
     acquired: null
     agent_band: agent-ready
-    agent_score: 34.7
-    api_count: 1
-    api_count_basis: split
+    agent_score: 37.7
+    api_count: 104
+    api_count_basis: published
     immediate_parent: cisco
-    name: Cisco ACI
+    name: Cisco Identity Services Engine
     relationship: product
     score_band: strong
-    score_composite: 56.7
-    slug: cisco-aci
+    score_composite: 63.2
+    slug: cisco-ise
     source: declared
   - &id014
     acquired: null
-    agent_band: agent-aware
-    agent_score: 23.9
+    agent_band: agent-ready
+    agent_score: 28.6
     api_count: 2
     api_count_basis: published
     immediate_parent: webex
     name: Cisco Expressway
     relationship: product
     score_band: strong
-    score_composite: 54.7
+    score_composite: 59.2
     slug: cisco-expressway
     source: declared
-  label: Strong
-  open: true
-- band: developing
-  blurb: Usable, with meaningful gaps to close
-  count: 9
-  items:
   - &id015
     acquired: null
     agent_band: agent-ready
-    agent_score: 32.6
-    api_count: 50
+    agent_score: 34.4
+    api_count: 48
     api_count_basis: published
-    immediate_parent: cisco
-    name: Cisco Crosswork
+    immediate_parent: splunk
+    name: Splunk Observability Cloud
     relationship: product
-    score_band: developing
-    score_composite: 54.0
-    slug: cisco-crosswork
+    score_band: strong
+    score_composite: 57.4
+    slug: splunk-observability
     source: declared
   - &id016
     acquired: null
-    agent_band: agent-native
-    agent_score: 41.6
+    agent_band: agent-ready
+    agent_score: 32.2
+    api_count: 1
+    api_count_basis: split
+    immediate_parent: cisco
+    name: Cisco ACI
+    relationship: product
+    score_band: strong
+    score_composite: 57.0
+    slug: cisco-aci
+    source: declared
+  - &id017
+    acquired: null
+    agent_band: agent-ready
+    agent_score: 48.1
     api_count: 4
     api_count_basis: published
     immediate_parent: cisco
     name: AGNTCY
     relationship: initiative
-    score_band: developing
-    score_composite: 51.0
+    score_band: strong
+    score_composite: 55.4
     slug: agntcy
     source: declared
-  - &id017
-    acquired: 2018
-    agent_band: agent-aware
-    agent_score: 7.7
-    api_count: 1
-    api_count_basis: split
-    immediate_parent: splunk
-    name: Splunk SOAR
-    relationship: acquisition
-    score_band: developing
-    score_composite: 50.0
-    slug: splunk-soar
-    source: declared
+  label: Strong
+  open: true
+- band: developing
+  blurb: Usable, with meaningful gaps to close
+  count: 15
+  items:
   - &id018
+    acquired: null
+    agent_band: agent-ready
+    agent_score: 29.6
+    api_count: 4
+    api_count_basis: published
+    immediate_parent: cisco
+    name: Cisco Voice Portal
+    relationship: product
+    score_band: developing
+    score_composite: 53.8
+    slug: cisco-voice-portal
+    source: declared
+  - &id019
+    acquired: null
+    agent_band: agent-ready
+    agent_score: 34.0
+    api_count: 2
+    api_count_basis: published
+    immediate_parent: webex
+    name: Cisco Control Hub
+    relationship: product
+    score_band: developing
+    score_composite: 51.8
+    slug: cisco-control-hub
+    source: declared
+  - &id020
     acquired: null
     agent_band: agent-ready
     agent_score: 29.2
@@ -277,49 +303,75 @@ member_bands:
     name: Cisco Hardware
     relationship: product
     score_band: developing
-    score_composite: 48.0
+    score_composite: 50.5
     slug: cisco-hardware
     source: declared
-  - &id019
-    acquired: null
+  - &id021
+    acquired: 2018
     agent_band: agent-aware
-    agent_score: 24.9
-    api_count: 4
-    api_count_basis: published
-    immediate_parent: cisco
-    name: Cisco Voice Portal
-    relationship: product
-    score_band: developing
-    score_composite: 44.7
-    slug: cisco-voice-portal
-    source: declared
-  - &id020
-    acquired: 2021
-    agent_band: agent-aware
-    agent_score: 28.0
-    api_count: 2
-    api_count_basis: published
-    immediate_parent: cisco
-    name: Kenna Security
+    agent_score: 10.0
+    api_count: 1
+    api_count_basis: split
+    immediate_parent: splunk
+    name: Splunk SOAR
     relationship: acquisition
     score_band: developing
-    score_composite: 43.8
-    slug: kenna-security
+    score_composite: 50.4
+    slug: splunk-soar
     source: declared
-  - &id021
+  - &id022
     acquired: 2024
-    agent_band: agent-aware
-    agent_score: 23.7
+    agent_band: agent-ready
+    agent_score: 28.9
     api_count: 2
     api_count_basis: published
     immediate_parent: cisco
     name: Isovalent
     relationship: acquisition
     score_band: developing
-    score_composite: 41.7
+    score_composite: 49.5
     slug: isovalent
     source: declared
-  - &id022
+  - &id023
+    acquired: null
+    agent_band: agent-ready
+    agent_score: 29.9
+    api_count: 1
+    api_count_basis: published
+    immediate_parent: cisco
+    name: Cisco Nexus Dashboard
+    relationship: product
+    score_band: developing
+    score_composite: 48.1
+    slug: cisco-nexus
+    source: declared
+  - &id024
+    acquired: null
+    agent_band: agent-ready
+    agent_score: 32.7
+    api_count: 3
+    api_count_basis: published
+    immediate_parent: webex
+    name: Cisco Webex Meetings
+    relationship: product
+    score_band: developing
+    score_composite: 47.9
+    slug: cisco-webex-meetings
+    source: declared
+  - &id025
+    acquired: 2018
+    agent_band: agent-ready
+    agent_score: 34.3
+    api_count: 2
+    api_count_basis: published
+    immediate_parent: splunk
+    name: Splunk On-Call (VictorOps)
+    relationship: acquisition
+    score_band: developing
+    score_composite: 47.4
+    slug: victorops
+    source: declared
+  - &id026
     acquired: null
     agent_band: agent-aware
     agent_score: 20.3
@@ -329,29 +381,62 @@ member_bands:
     name: Cisco Directory Connector
     relationship: product
     score_band: developing
-    score_composite: 41.1
+    score_composite: 47.1
     slug: cisco-directory-connector
     source: declared
-  - &id023
-    acquired: null
+  - &id027
+    acquired: 2017
     agent_band: agent-aware
-    agent_score: 27.2
-    api_count: 1
+    agent_score: 21.3
+    api_count: 9
     api_count_basis: published
     immediate_parent: cisco
-    name: Cisco Nexus Dashboard
+    name: AppDynamics
+    relationship: acquisition
+    score_band: developing
+    score_composite: 46.8
+    slug: appdynamics
+    source: declared
+  - &id028
+    acquired: null
+    agent_band: agent-ready
+    agent_score: 34.0
+    api_count: 2
+    api_count_basis: published
+    immediate_parent: webex
+    name: Cisco Collaboration Hybrid Solutions
     relationship: product
     score_band: developing
-    score_composite: 39.9
-    slug: cisco-nexus
+    score_composite: 46.8
+    slug: cisco-collaboration-hybrid-solutions
     source: declared
-  label: Developing
-  open: false
-- band: thin
-  blurb: Limited public surface area
-  count: 8
-  items:
-  - &id024
+  - &id029
+    acquired: 2021
+    agent_band: agent-ready
+    agent_score: 30.4
+    api_count: 2
+    api_count_basis: published
+    immediate_parent: cisco
+    name: Kenna Security
+    relationship: acquisition
+    score_band: developing
+    score_composite: 46.8
+    slug: kenna-security
+    source: declared
+  - &id030
+    acquired: 2012
+    agent_band: agent-ready
+    agent_score: 38.0
+    api_count: 6
+    api_count_basis: published
+    immediate_parent: cisco
+    name: Cisco Meraki
+    relationship: acquisition
+    score_band: developing
+    score_composite: 45.8
+    slug: cisco-meraki
+    source: declared
+  - &id031
     acquired: null
     agent_band: agent-aware
     agent_score: 20.1
@@ -360,108 +445,30 @@ member_bands:
     immediate_parent: cisco
     name: Cisco Support APIs
     relationship: product
-    score_band: thin
-    score_composite: 38.7
+    score_band: developing
+    score_composite: 43.7
     slug: cisco-support-apis
     source: declared
-  - &id025
+  - &id032
     acquired: null
     agent_band: agent-aware
-    agent_score: 23.9
-    api_count: 1
-    api_count_basis: published
-    immediate_parent: webex
-    name: Cisco Webex Meetings
-    relationship: product
-    score_band: thin
-    score_composite: 38.6
-    slug: cisco-webex-meetings
-    source: declared
-  - &id026
-    acquired: 2017
-    agent_band: agent-aware
-    agent_score: 18.9
-    api_count: 9
-    api_count_basis: published
-    immediate_parent: cisco
-    name: AppDynamics
-    relationship: acquisition
-    score_band: thin
-    score_composite: 35.5
-    slug: appdynamics
-    source: declared
-  - &id027
-    acquired: 2018
-    agent_band: agent-aware
-    agent_score: 20.9
-    api_count: 1
-    api_count_basis: published
-    immediate_parent: cisco
-    name: Duo Security
-    relationship: acquisition
-    score_band: thin
-    score_composite: 34.7
-    slug: duo-security
-    source: declared
-  - &id028
-    acquired: null
-    agent_band: agent-aware
-    agent_score: 21.9
+    agent_score: 22.9
     api_count: 1
     api_count_basis: published
     immediate_parent: cisco
     name: Cisco Secure Client
     relationship: product
-    score_band: thin
-    score_composite: 33.6
+    score_band: developing
+    score_composite: 43.2
     slug: cisco-secure-client
     source: declared
-  - &id029
-    acquired: 2012
-    agent_band: agent-ready
-    agent_score: 33.0
-    api_count: 6
-    api_count_basis: published
-    immediate_parent: cisco
-    name: Cisco Meraki
-    relationship: acquisition
-    score_band: thin
-    score_composite: 30.7
-    slug: cisco-meraki
-    source: declared
-  - &id030
-    acquired: null
-    agent_band: agent-aware
-    agent_score: 20.3
-    api_count: 1
-    api_count_basis: published
-    immediate_parent: webex
-    name: Cisco Collaboration Hybrid Solutions
-    relationship: product
-    score_band: thin
-    score_composite: 29.7
-    slug: cisco-collaboration-hybrid-solutions
-    source: declared
-  - &id031
-    acquired: null
-    agent_band: agent-aware
-    agent_score: 18.6
-    api_count: 1
-    api_count_basis: published
-    immediate_parent: webex
-    name: Cisco Control Hub
-    relationship: product
-    score_band: thin
-    score_composite: 26.9
-    slug: cisco-control-hub
-    source: declared
-  label: Thin
+  label: Developing
   open: false
-- band: emerging
-  blurb: Early or largely undocumented
-  count: 5
+- band: thin
+  blurb: Limited public surface area
+  count: 1
   items:
-  - &id032
+  - &id033
     acquired: 2023
     agent_band: agent-aware
     agent_score: 19.4
@@ -470,37 +477,17 @@ member_bands:
     immediate_parent: cisco
     name: Valtix
     relationship: acquisition
-    score_band: emerging
-    score_composite: 24.9
+    score_band: thin
+    score_composite: 26.4
     slug: valtix
     source: declared
-  - &id033
-    acquired: null
-    agent_band: human-only
-    agent_score: 2.1
-    api_count: 0
-    api_count_basis: split
-    immediate_parent: cisco
-    name: Astrix Security
-    relationship: product
-    score_band: emerging
-    score_composite: 19.0
-    slug: astrix-security
-    source: parent-company-property
+  label: Thin
+  open: false
+- band: emerging
+  blurb: Early or largely undocumented
+  count: 4
+  items:
   - &id034
-    acquired: 2018
-    agent_band: human-only
-    agent_score: 0.0
-    api_count: 2
-    api_count_basis: split
-    immediate_parent: splunk
-    name: Splunk On-Call (VictorOps)
-    relationship: acquisition
-    score_band: emerging
-    score_composite: 18.1
-    slug: victorops
-    source: declared
-  - &id035
     acquired: null
     agent_band: agent-aware
     agent_score: 5.3
@@ -510,10 +497,36 @@ member_bands:
     name: CloudLock
     relationship: product
     score_band: emerging
-    score_composite: 13.4
+    score_composite: 13.3
     slug: cloudlock
     source: parent-company-property
+  - &id035
+    acquired: null
+    agent_band: human-only
+    agent_score: 2.1
+    api_count: 0
+    api_count_basis: split
+    immediate_parent: cisco
+    name: Astrix Security
+    relationship: product
+    score_band: emerging
+    score_composite: 13.2
+    slug: astrix-security
+    source: parent-company-property
   - &id036
+    acquired: null
+    agent_band: human-only
+    agent_score: 0.0
+    api_count: 0
+    api_count_basis: split
+    immediate_parent: cisco
+    name: MindMeld *
+    relationship: product
+    score_band: emerging
+    score_composite: 12.1
+    slug: mindmeld
+    source: parent-company-property
+  - &id037
     acquired: null
     agent_band: human-only
     agent_score: 0.0
@@ -523,42 +536,16 @@ member_bands:
     name: OpenDNS
     relationship: product
     score_band: emerging
-    score_composite: 11.1
+    score_composite: 11.5
     slug: opendns
     source: parent-company-property
   label: Emerging
   open: false
 - band: minimal
   blurb: Almost no public developer surface
-  count: 15
+  count: 14
   items:
-  - &id037
-    acquired: null
-    agent_band: human-only
-    agent_score: 0.0
-    api_count: 0
-    api_count_basis: split
-    immediate_parent: cisco
-    name: MindMeld *
-    relationship: product
-    score_band: minimal
-    score_composite: 10.9
-    slug: mindmeld
-    source: parent-company-property
   - &id038
-    acquired: null
-    agent_band: human-only
-    agent_score: 0.0
-    api_count: 0
-    api_count_basis: split
-    immediate_parent: cisco
-    name: Opsani
-    relationship: acquisition
-    score_band: minimal
-    score_composite: 8.5
-    slug: opsani
-    source: prose
-  - &id039
     acquired: 2021
     agent_band: human-only
     agent_score: 0.0
@@ -568,9 +555,22 @@ member_bands:
     name: Acacia
     relationship: acquisition
     score_band: minimal
-    score_composite: 4.7
+    score_composite: 9.0
     slug: acacia
     source: declared
+  - &id039
+    acquired: null
+    agent_band: human-only
+    agent_score: 0.0
+    api_count: 0
+    api_count_basis: split
+    immediate_parent: cisco
+    name: Opsani
+    relationship: acquisition
+    score_band: minimal
+    score_composite: 8.7
+    slug: opsani
+    source: prose
   - &id040
     acquired: null
     agent_band: human-only
@@ -607,7 +607,7 @@ member_bands:
     name: Broadsoft
     relationship: acquisition
     score_band: minimal
-    score_composite: 1.8
+    score_composite: 1.9
     slug: broadsoft
     source: declared
   - &id043
@@ -867,11 +867,10 @@ members:
 members_unrated: []
 name: Cisco
 overview: 'Cisco publishes its API surface across 56 provider profiles indexed on the APIs.io network,
-  of which 56 carry a rating. The rated members span 75.4 points, from 75.4 down to 0.0.
+  of which 56 carry a rating. The rated members span 78.8 points, from 78.8 down to 0.0.
 
 
-  Its highest-rated surfaces are ThousandEyes, Cisco XDR, Webex, Cisco Catalyst SD-WAN, Splunk Observability
-  Cloud.'
+  Its highest-rated surfaces are ThousandEyes, Cisco XDR, Cisco Umbrella, Cisco PSIRT openVuln API, Splunk.'
 parent_provider: cisco
 permalink: /estates/cisco/
 slug: cisco
@@ -884,15 +883,15 @@ subfamilies:
   members:
   - name: Splunk Observability Cloud
     score_band: strong
-    score_composite: 65.8
+    score_composite: 57.4
     slug: splunk-observability
   - name: Splunk SOAR
     score_band: developing
-    score_composite: 50.0
+    score_composite: 50.4
     slug: splunk-soar
   - name: Splunk On-Call (VictorOps)
-    score_band: emerging
-    score_composite: 18.1
+    score_band: developing
+    score_composite: 47.4
     slug: victorops
   - name: Streamlio
     score_band: minimal
@@ -911,24 +910,24 @@ subfamilies:
   members:
   - name: Cisco Expressway
     score_band: strong
-    score_composite: 54.7
+    score_composite: 59.2
     slug: cisco-expressway
+  - name: Cisco Control Hub
+    score_band: developing
+    score_composite: 51.8
+    slug: cisco-control-hub
+  - name: Cisco Webex Meetings
+    score_band: developing
+    score_composite: 47.9
+    slug: cisco-webex-meetings
   - name: Cisco Directory Connector
     score_band: developing
-    score_composite: 41.1
+    score_composite: 47.1
     slug: cisco-directory-connector
-  - name: Cisco Webex Meetings
-    score_band: thin
-    score_composite: 38.6
-    slug: cisco-webex-meetings
   - name: Cisco Collaboration Hybrid Solutions
-    score_band: thin
-    score_composite: 29.7
+    score_band: developing
+    score_composite: 46.8
     slug: cisco-collaboration-hybrid-solutions
-  - name: Cisco Control Hub
-    score_band: thin
-    score_composite: 26.9
-    slug: cisco-control-hub
   name: Webex
   on_network: true
   permalink: /estates/webex/

@@ -1,5 +1,5 @@
 ---
-api_total: 14
+api_total: 15
 category: Estates
 description: SmartBear is a software company that provides AI-powered tools for API lifecycle management
   including design, testing, documentation, and governance. Their product portfolio includes SwaggerHub
@@ -8,24 +8,24 @@ description: SmartBear is a software company that provides AI-powered tools for 
   manage API definitions, automate lifecycle workflows, and integrate SwaggerHub with CI/CD pipelines
   and third-party services.
 estate_rating:
-  agent_avg: 16.8
+  agent_avg: 18.5
   agent_band: emerging
   agent_native: 0
-  agent_raw: 19.1
-  agent_ready: 2
+  agent_raw: 21.4
+  agent_ready: 3
   band: thin
-  best: 76.3
-  composite_avg: 34.7
+  best: 76.8
+  composite_avg: 35.3
   composite_band: thin
-  composite_raw: 42.7
+  composite_raw: 44.0
   developing: 2
   exemplar: 2
-  rating: 27.5
+  rating: 28.6
   scored: 8
-  spread: 64.4
+  spread: 64.7
   strength: 10
   strong: 1
-  worst: 11.9
+  worst: 12.1
 estate_root: null
 estate_root_name: null
 image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/smartbear.png
@@ -39,27 +39,27 @@ member_bands:
   - &id001
     acquired: 2021
     agent_band: agent-ready
-    agent_score: 52.0
+    agent_score: 52.7
     api_count: 5
     api_count_basis: published
     immediate_parent: smartbear
     name: Bugsnag
     relationship: acquisition
     score_band: exemplar
-    score_composite: 76.3
+    score_composite: 76.8
     slug: bugsnag
     source: declared
   - &id002
     acquired: 2023
     agent_band: agent-ready
-    agent_score: 32.2
+    agent_score: 34.0
     api_count: 1
     api_count_basis: published
     immediate_parent: smartbear
     name: Stoplight
     relationship: acquisition
     score_band: exemplar
-    score_composite: 74.1
+    score_composite: 75.5
     slug: stoplight
     source: declared
   label: Exemplar
@@ -71,14 +71,14 @@ member_bands:
   - &id003
     acquired: null
     agent_band: agent-aware
-    agent_score: 22.1
+    agent_score: 25.2
     api_count: 3
     api_count_basis: published
     immediate_parent: swagger
     name: Swagger Codegen
     relationship: product
     score_band: strong
-    score_composite: 56.5
+    score_composite: 57.5
     slug: swagger-codegen
     source: declared
   label: Strong
@@ -89,15 +89,15 @@ member_bands:
   items:
   - &id004
     acquired: null
-    agent_band: agent-aware
-    agent_score: 26.3
-    api_count: 2
+    agent_band: agent-ready
+    agent_score: 39.5
+    api_count: 3
     api_count_basis: published
     immediate_parent: smartbear
     name: SwaggerHub
     relationship: acquisition
     score_band: developing
-    score_composite: 47.2
+    score_composite: 52.8
     slug: swaggerhub
     source: declared
   - &id005
@@ -110,7 +110,7 @@ member_bands:
     name: Reflect
     relationship: acquisition
     score_band: developing
-    score_composite: 43.4
+    score_composite: 43.3
     slug: reflect
     source: declared
   label: Developing
@@ -129,7 +129,7 @@ member_bands:
     name: Spectral
     relationship: acquisition
     score_band: emerging
-    score_composite: 19.5
+    score_composite: 20.9
     slug: spectral
     source: declared
   - &id007
@@ -142,7 +142,7 @@ member_bands:
     name: Prism
     relationship: acquisition
     score_band: emerging
-    score_composite: 12.4
+    score_composite: 12.9
     slug: prism
     source: declared
   - &id008
@@ -155,7 +155,7 @@ member_bands:
     name: ReadyAPI
     relationship: product
     score_band: emerging
-    score_composite: 11.9
+    score_composite: 12.1
     slug: readyapi
     source: declared
   label: Emerging
@@ -194,7 +194,7 @@ members:
 members_unrated: []
 name: SmartBear
 overview: 'SmartBear publishes its API surface across 9 provider profiles indexed on the APIs.io network,
-  of which 9 carry a rating. The rated members span 64.4 points, from 76.3 down to 11.9.
+  of which 9 carry a rating. The rated members span 64.7 points, from 76.8 down to 12.1.
 
 
   Its highest-rated surfaces are Bugsnag, Stoplight, Swagger Codegen, SwaggerHub, Reflect.'
@@ -210,11 +210,11 @@ subfamilies:
   members:
   - name: Spectral
     score_band: emerging
-    score_composite: 19.5
+    score_composite: 20.9
     slug: spectral
   - name: Prism
     score_band: emerging
-    score_composite: 12.4
+    score_composite: 12.9
     slug: prism
   name: Stoplight
   on_network: true
@@ -225,7 +225,7 @@ subfamilies:
   members:
   - name: Swagger Codegen
     score_band: strong
-    score_composite: 56.5
+    score_composite: 57.5
     slug: swagger-codegen
   name: swagger
   on_network: true

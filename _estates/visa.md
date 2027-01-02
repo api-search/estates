@@ -1,5 +1,5 @@
 ---
-api_total: 3
+api_total: 4
 category: Estates
 description: Visa is a global payment technology company that facilitates electronic funds transfers by
   providing consumers, businesses, and governments with secure, convenient, and reliable payment solutions.
@@ -8,21 +8,21 @@ description: Visa is a global payment technology company that facilitates electr
   The Visa Developer platform provides APIs for money movement (Visa Direct), merchant intelligence, account
   validation, transaction controls, foreign exchange, digital wallets, tokenization, and more.
 estate_rating:
-  agent_avg: 14.3
+  agent_avg: 16.8
   agent_band: emerging
   agent_native: 0
-  agent_raw: 15.7
-  agent_ready: 1
+  agent_raw: 20.5
+  agent_ready: 2
   band: emerging
-  best: 63.2
-  composite_avg: 23.3
+  best: 63.5
+  composite_avg: 23.6
   composite_band: emerging
-  composite_raw: 24.8
+  composite_raw: 26.3
   developing: 0
   exemplar: 0
-  rating: 19.7
+  rating: 20.9
   scored: 4
-  spread: 61.3
+  spread: 61.6
   strength: 2
   strong: 1
   worst: 1.9
@@ -39,14 +39,14 @@ member_bands:
   - &id001
     acquired: null
     agent_band: agent-ready
-    agent_score: 38.7
+    agent_score: 40.6
     api_count: 2
     api_count_basis: published
     immediate_parent: visa
     name: Currencycloud
     relationship: product
     score_band: strong
-    score_composite: 63.2
+    score_composite: 63.5
     slug: currencycloud
     source: prose
   label: Strong
@@ -57,15 +57,15 @@ member_bands:
   items:
   - &id002
     acquired: null
-    agent_band: agent-aware
-    agent_score: 23.9
+    agent_band: agent-ready
+    agent_score: 41.3
     api_count: 1
     api_count_basis: published
     immediate_parent: visa
     name: Pismo
     relationship: acquisition
     score_band: thin
-    score_composite: 28.4
+    score_composite: 29.6
     slug: pismo
     source: prose
   label: Thin
@@ -78,13 +78,13 @@ member_bands:
     acquired: null
     agent_band: human-only
     agent_score: 0.0
-    api_count: 0
+    api_count: 1
     api_count_basis: split
     immediate_parent: visa
     name: Featurespace
     relationship: acquisition
     score_band: minimal
-    score_composite: 5.8
+    score_composite: 10.1
     slug: featurespace
     source: prose
   - &id004
@@ -112,7 +112,7 @@ members:
 members_unrated: []
 name: Visa
 overview: 'Visa publishes its API surface across 4 provider profiles indexed on the APIs.io network, of
-  which 4 carry a rating. The rated members span 61.3 points, from 63.2 down to 1.9.
+  which 4 carry a rating. The rated members span 61.6 points, from 63.5 down to 1.9.
 
 
   Its highest-rated surfaces are Currencycloud, Pismo, Featurespace, Payworks.'

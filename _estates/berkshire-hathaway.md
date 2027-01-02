@@ -9,21 +9,21 @@ description: Berkshire Hathaway is a multinational conglomerate holding company 
   a public API Center providing customer APIs for shipment tracking, pricing, scheduling, and waybill
   management.
 estate_rating:
-  agent_avg: 10.1
+  agent_avg: 10.8
   agent_band: emerging
   agent_native: 0
-  agent_raw: 7.0
+  agent_raw: 7.8
   agent_ready: 1
   band: emerging
-  best: 49.9
+  best: 51.2
   composite_avg: 18.1
   composite_band: emerging
-  composite_raw: 14.1
+  composite_raw: 14.8
   developing: 1
   exemplar: 0
-  rating: 14.9
+  rating: 15.2
   scored: 5
-  spread: 47.3
+  spread: 48.6
   strength: 1
   strong: 0
   worst: 2.6
@@ -40,14 +40,14 @@ member_bands:
   - &id001
     acquired: null
     agent_band: agent-ready
-    agent_score: 33.4
+    agent_score: 35.3
     api_count: 16
     api_count_basis: published
     immediate_parent: berkshire-hathaway
     name: BNSF
     relationship: subsidiary
     score_band: developing
-    score_composite: 49.9
+    score_composite: 51.2
     slug: bnsf
     source: declared
   label: Developing
@@ -59,14 +59,14 @@ member_bands:
   - &id002
     acquired: null
     agent_band: human-only
-    agent_score: 1.7
+    agent_score: 3.6
     api_count: 0
     api_count_basis: split
     immediate_parent: berkshire-hathaway
     name: GEICO
     relationship: subsidiary
     score_band: emerging
-    score_composite: 12.5
+    score_composite: 14.1
     slug: geico
     source: prose
   label: Emerging
@@ -85,7 +85,7 @@ member_bands:
     name: Alleghany
     relationship: acquisition
     score_band: minimal
-    score_composite: 3.0
+    score_composite: 3.4
     slug: alleghany
     source: declared
   - &id004
@@ -98,7 +98,7 @@ member_bands:
     name: Dairyqueen
     relationship: subsidiary
     score_band: minimal
-    score_composite: 2.6
+    score_composite: 2.9
     slug: dairyqueen
     source: prose
   - &id005
@@ -127,7 +127,7 @@ members:
 members_unrated: []
 name: Berkshire Hathaway
 overview: 'Berkshire Hathaway publishes its API surface across 5 provider profiles indexed on the APIs.io
-  network, of which 5 carry a rating. The rated members span 47.3 points, from 49.9 down to 2.6.
+  network, of which 5 carry a rating. The rated members span 48.6 points, from 51.2 down to 2.6.
 
 
   Its highest-rated surfaces are BNSF, GEICO, Alleghany, Dairyqueen, Precision Castparts.'

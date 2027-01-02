@@ -4,24 +4,24 @@ category: Estates
 description: Collection of Meta (Facebook) platform APIs for social networking, messaging, advertising,
   content publishing, AI, and developer tools across Facebook, Instagram, WhatsApp, Threads, and Messenger.
 estate_rating:
-  agent_avg: 22.0
+  agent_avg: 23.8
   agent_band: emerging
   agent_native: 0
-  agent_raw: 36.6
-  agent_ready: 2
+  agent_raw: 40.2
+  agent_ready: 3
   band: thin
-  best: 72.3
-  composite_avg: 38.3
+  best: 73.7
+  composite_avg: 39.2
   composite_band: thin
-  composite_raw: 65.4
+  composite_raw: 68.8
   developing: 0
   exemplar: 2
-  rating: 31.8
+  rating: 33.0
   scored: 3
-  spread: 16.3
+  spread: 9.9
   strength: 8
   strong: 1
-  worst: 56.0
+  worst: 63.8
 estate_root: null
 estate_root_name: null
 image: https://about.meta.com/brand/resources/meta/our-logo/
@@ -35,27 +35,27 @@ member_bands:
   - &id001
     acquired: null
     agent_band: agent-ready
-    agent_score: 44.4
+    agent_score: 50.3
     api_count: 3
     api_count_basis: published
     immediate_parent: meta
     name: WhatsApp
     relationship: product
     score_band: exemplar
-    score_composite: 72.3
+    score_composite: 73.7
     slug: whatsapp
     source: declared
   - &id002
     acquired: null
     agent_band: agent-ready
-    agent_score: 38.6
+    agent_score: 38.1
     api_count: 1
     api_count_basis: published
     immediate_parent: meta
     name: Instagram
     relationship: product
     score_band: exemplar
-    score_composite: 67.8
+    score_composite: 69.0
     slug: instagram
     source: declared
   label: Exemplar
@@ -66,15 +66,15 @@ member_bands:
   items:
   - &id003
     acquired: null
-    agent_band: agent-aware
-    agent_score: 26.8
+    agent_band: agent-ready
+    agent_score: 32.2
     api_count: 1
     api_count_basis: published
     immediate_parent: meta
     name: Giphy
     relationship: acquisition
     score_band: strong
-    score_composite: 56.0
+    score_composite: 63.8
     slug: giphy
     source: prose
   label: Strong
@@ -88,7 +88,7 @@ members:
 members_unrated: []
 name: Meta
 overview: 'Meta publishes its API surface across 3 provider profiles indexed on the APIs.io network, of
-  which 3 carry a rating. The rated members span 16.3 points, from 72.3 down to 56.0.
+  which 3 carry a rating. The rated members span 9.9 points, from 73.7 down to 63.8.
 
 
   Its highest-rated surfaces are WhatsApp, Instagram, Giphy.'

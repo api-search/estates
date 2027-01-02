@@ -3,22 +3,22 @@ api_total: 3
 category: Estates
 description: Collection of Apple's public APIs and developer resources.
 estate_rating:
-  agent_avg: 6.5
+  agent_avg: 7.1
   agent_band: minimal
   agent_native: 0
-  agent_raw: 3.8
+  agent_raw: 4.3
   agent_ready: 0
   band: emerging
-  best: 67.9
-  composite_avg: 13.7
+  best: 69.7
+  composite_avg: 14.1
   composite_band: emerging
-  composite_raw: 10.2
-  developing: 0
+  composite_raw: 11.0
+  developing: 1
   exemplar: 1
-  rating: 10.8
+  rating: 11.3
   scored: 12
-  spread: 67.9
-  strength: 3
+  spread: 69.7
+  strength: 4
   strong: 0
   worst: 0.0
 estate_root: null
@@ -34,36 +34,36 @@ member_bands:
   - &id001
     acquired: null
     agent_band: agent-aware
-    agent_score: 24.7
+    agent_score: 24.2
     api_count: 1
     api_count_basis: published
     immediate_parent: apple
     name: Apple CloudKit
     relationship: product
     score_band: exemplar
-    score_composite: 67.9
+    score_composite: 69.7
     slug: cloudkit
     source: declared
   label: Exemplar
   open: true
-- band: thin
-  blurb: Limited public surface area
+- band: developing
+  blurb: Usable, with meaningful gaps to close
   count: 1
   items:
   - &id002
     acquired: null
     agent_band: agent-aware
-    agent_score: 20.3
+    agent_score: 26.1
     api_count: 1
     api_count_basis: published
     immediate_parent: apple
     name: Shazam
     relationship: product
-    score_band: thin
-    score_composite: 37.2
+    score_band: developing
+    score_composite: 44.7
     slug: shazam
     source: parent-company-property
-  label: Thin
+  label: Developing
   open: false
 - band: emerging
   blurb: Early or largely undocumented
@@ -72,14 +72,14 @@ member_bands:
   - &id003
     acquired: null
     agent_band: human-only
-    agent_score: 0.0
+    agent_score: 1.3
     api_count: 0
     api_count_basis: split
     immediate_parent: apple
     name: Silk Labs
     relationship: acquisition
     score_band: emerging
-    score_composite: 11.9
+    score_composite: 12.5
     slug: silk-labs
     source: prose
   label: Emerging
@@ -98,7 +98,7 @@ member_bands:
     name: Drishti
     relationship: acquisition
     score_band: minimal
-    score_composite: 2.6
+    score_composite: 2.9
     slug: drishti
     source: prose
   - &id005
@@ -245,7 +245,7 @@ members:
 members_unrated: []
 name: Apple
 overview: 'Apple publishes its API surface across 13 provider profiles indexed on the APIs.io network,
-  of which 13 carry a rating. The rated members span 67.9 points, from 67.9 down to 0.0.
+  of which 13 carry a rating. The rated members span 69.7 points, from 69.7 down to 0.0.
 
 
   Its highest-rated surfaces are Apple CloudKit, Shazam, Silk Labs, Drishti, Siri.'
@@ -265,5 +265,10 @@ tags:
 - Mobile
 - Technology
 - Fortune 100
+- Music
+- Streaming
+- Music Kit
+- Catalog
+- Library
 title: Apple
 ---

@@ -1,26 +1,26 @@
 ---
-api_total: 3
+api_total: 4
 category: Estates
 description: Juniper Networks (an HPE company since 2025) builds AI-native networking, routing, switching
   and security for service providers, enterprises and public-sector organizations. Its programmable surface
   spans the Mist cloud API (1,059 REST operations), Apstra data-center automation, Junos device automation
   over NETCONF/YANG, Junos Telemetry Interface gRPC streaming, and three first-party MCP servers.
 estate_rating:
-  agent_avg: 15.2
+  agent_avg: 16.4
   agent_band: emerging
   agent_native: 0
-  agent_raw: 16.8
+  agent_raw: 18.6
   agent_ready: 2
   band: emerging
-  best: 61.2
-  composite_avg: 23.8
+  best: 60.6
+  composite_avg: 24.0
   composite_band: emerging
-  composite_raw: 25.2
+  composite_raw: 26.2
   developing: 1
   exemplar: 0
-  rating: 20.4
+  rating: 21.0
   scored: 6
-  spread: 61.2
+  spread: 60.6
   strength: 3
   strong: 1
   worst: 0.0
@@ -37,14 +37,14 @@ member_bands:
   - &id001
     acquired: null
     agent_band: agent-ready
-    agent_score: 38.2
+    agent_score: 42.0
     api_count: 1
     api_count_basis: published
     immediate_parent: juniper
     name: Mist
     relationship: product
     score_band: strong
-    score_composite: 61.2
+    score_composite: 60.6
     slug: mist
     source: parent-company-property
   label: Strong
@@ -56,14 +56,14 @@ member_bands:
   - &id002
     acquired: null
     agent_band: agent-ready
-    agent_score: 38.0
-    api_count: 1
+    agent_score: 44.7
+    api_count: 2
     api_count_basis: published
     immediate_parent: juniper
     name: Juniper Mist AI
     relationship: acquisition
     score_band: developing
-    score_composite: 45.4
+    score_composite: 51.3
     slug: mist-ai
     source: prose
   label: Developing
@@ -75,14 +75,14 @@ member_bands:
   - &id003
     acquired: 2020
     agent_band: agent-aware
-    agent_score: 24.6
+    agent_score: 24.7
     api_count: 1
     api_count_basis: split
     immediate_parent: juniper
     name: 128 Technology
     relationship: acquisition
     score_band: thin
-    score_composite: 36.8
+    score_composite: 37.3
     slug: 128-technology
     source: declared
   label: Thin
@@ -101,7 +101,7 @@ member_bands:
     name: BTI Systems (Juniper)
     relationship: product
     score_band: minimal
-    score_composite: 7.7
+    score_composite: 8.0
     slug: bti-systems-juniper
     source: declared
   - &id005
@@ -144,7 +144,7 @@ members:
 members_unrated: []
 name: Juniper Networks
 overview: 'Juniper Networks publishes its API surface across 6 provider profiles indexed on the APIs.io
-  network, of which 6 carry a rating. The rated members span 61.2 points, from 61.2 down to 0.0.
+  network, of which 6 carry a rating. The rated members span 60.6 points, from 60.6 down to 0.0.
 
 
   Its highest-rated surfaces are Mist, Juniper Mist AI, 128 Technology, BTI Systems (Juniper), Argon Networks.'

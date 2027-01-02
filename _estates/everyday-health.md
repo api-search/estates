@@ -14,16 +14,16 @@ description: 'Everyday Health is a consumer health media brand founded in 2002 a
   and an unusually explicit robots.txt that blocks 107 named AI and agent crawlers site-wide while carving
   out two commercial product-review URLs.'
 estate_rating:
-  agent_avg: 8.2
+  agent_avg: 8.7
   agent_band: minimal
   agent_native: 0
   agent_raw: 0.0
   agent_ready: 0
   band: emerging
-  best: 13.3
-  composite_avg: 17.3
+  best: 13.6
+  composite_avg: 17.0
   composite_band: emerging
-  composite_raw: 9.3
+  composite_raw: 9.6
   developing: 0
   exemplar: 0
   rating: 13.7
@@ -31,7 +31,7 @@ estate_rating:
   spread: 10.3
   strength: 0
   strong: 0
-  worst: 3.0
+  worst: 3.3
 estate_root: null
 estate_root_name: null
 image: https://images.everydayhealth.com/react-component-images/everyday-health-01.png
@@ -52,7 +52,7 @@ member_bands:
     name: BabyCenter
     relationship: product
     score_band: emerging
-    score_composite: 13.3
+    score_composite: 13.6
     slug: babycenter
     source: x-parent-company
   - &id002
@@ -65,7 +65,7 @@ member_bands:
     name: TheSkimm
     relationship: product
     score_band: emerging
-    score_composite: 11.5
+    score_composite: 11.9
     slug: theskimm
     source: prose
   label: Emerging
@@ -84,7 +84,7 @@ member_bands:
     name: Medico.com
     relationship: acquisition
     score_band: minimal
-    score_composite: 3.0
+    score_composite: 3.3
     slug: medicocom
     source: prose
   label: Minimal
@@ -98,7 +98,7 @@ members:
 members_unrated: []
 name: Everyday Health
 overview: 'Everyday Health publishes its API surface across 3 provider profiles indexed on the APIs.io
-  network, of which 3 carry a rating. The rated members span 10.3 points, from 13.3 down to 3.0.
+  network, of which 3 carry a rating. The rated members span 10.3 points, from 13.6 down to 3.3.
 
 
   Its highest-rated surfaces are BabyCenter, TheSkimm, Medico.com.'

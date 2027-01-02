@@ -1,50 +1,58 @@
 ---
 api_total: 73
 category: Estates
-description: Collection of Workday REST and SOAP APIs for human capital management, financial management,
-  enterprise planning, analytics, and platform extensibility.
+description: Workday provides a comprehensive suite of cloud‑based enterprise applications covering human
+  capital management, financial management, planning, analytics, and platform extensibility. Its APIs
+  enable programmatic access to core HR, payroll, procurement, adaptive planning, and custom extensions,
+  supporting integration across the full Workday ecosystem for large organizations worldwide.
 estate_rating:
-  agent_avg: 20.0
+  agent_avg: 20.4
   agent_band: emerging
   agent_native: 0
-  agent_raw: 23.8
+  agent_raw: 24.1
   agent_ready: 4
   band: thin
-  best: 48.1
-  composite_avg: 30.6
+  best: 59.6
+  composite_avg: 31.7
   composite_band: thin
-  composite_raw: 35.3
-  developing: 5
+  composite_raw: 37.4
+  developing: 3
   exemplar: 0
-  rating: 26.4
+  rating: 27.2
   scored: 9
-  spread: 46.1
+  spread: 57.1
   strength: 5
-  strong: 0
-  worst: 2.0
+  strong: 1
+  worst: 2.5
 estate_root: null
 estate_root_name: null
 image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/workday.png
 is_subfamily: false
 layout: estate
 member_bands:
-- band: developing
-  blurb: Usable, with meaningful gaps to close
-  count: 5
+- band: strong
+  blurb: Solid coverage with minor gaps
+  count: 1
   items:
   - &id001
     acquired: null
     agent_band: agent-ready
-    agent_score: 33.7
+    agent_score: 34.0
     api_count: 54
     api_count_basis: published
     immediate_parent: workday
     name: Workday Integration
     relationship: product
-    score_band: developing
-    score_composite: 48.1
+    score_band: strong
+    score_composite: 59.6
     slug: workday-integration
     source: declared
+  label: Strong
+  open: true
+- band: developing
+  blurb: Usable, with meaningful gaps to close
+  count: 3
+  items:
   - &id002
     acquired: null
     agent_band: agent-ready
@@ -55,20 +63,20 @@ member_bands:
     name: Workday Studio
     relationship: product
     score_band: developing
-    score_composite: 46.6
+    score_composite: 48.9
     slug: workday-studio
     source: declared
   - &id003
     acquired: null
     agent_band: agent-ready
-    agent_score: 31.2
+    agent_score: 32.3
     api_count: 11
     api_count_basis: published
     immediate_parent: workday
     name: Scout RFP (Workday Strategic Sourcing)
     relationship: product
     score_band: developing
-    score_composite: 43.5
+    score_composite: 44.8
     slug: scoutrfp
     source: declared
   - &id004
@@ -81,52 +89,52 @@ member_bands:
     name: Workday Finance
     relationship: product
     score_band: developing
-    score_composite: 42.9
+    score_composite: 44.4
     slug: workday-finance
     source: declared
+  label: Developing
+  open: false
+- band: thin
+  blurb: Limited public surface area
+  count: 3
+  items:
   - &id005
     acquired: null
     agent_band: agent-aware
-    agent_score: 24.3
+    agent_score: 23.8
     api_count: 1
     api_count_basis: published
     immediate_parent: workday
     name: Sana
     relationship: product
-    score_band: developing
-    score_composite: 41.7
+    score_band: thin
+    score_composite: 38.9
     slug: sana
     source: prose
-  label: Developing
-  open: false
-- band: thin
-  blurb: Limited public surface area
-  count: 2
-  items:
   - &id006
     acquired: null
     agent_band: agent-aware
-    agent_score: 20.9
+    agent_score: 23.3
     api_count: 1
     api_count_basis: published
     immediate_parent: workday
     name: Flowise
     relationship: product
     score_band: thin
-    score_composite: 36.2
+    score_composite: 37.9
     slug: flowise
     source: parent-company-property
   - &id007
     acquired: null
     agent_band: agent-aware
-    agent_score: 21.8
+    agent_score: 21.3
     api_count: 1
     api_count_basis: published
     immediate_parent: workday
     name: Peakon
     relationship: product
     score_band: thin
-    score_composite: 32.9
+    score_composite: 34.2
     slug: peakon
     source: parent-company-property
   label: Thin
@@ -145,7 +153,7 @@ member_bands:
     name: Evisort
     relationship: product
     score_band: emerging
-    score_composite: 24.0
+    score_composite: 25.4
     slug: evisort
     source: parent-company-property
   label: Emerging
@@ -164,7 +172,7 @@ member_bands:
     name: VNDLY
     relationship: product
     score_band: minimal
-    score_composite: 2.0
+    score_composite: 2.5
     slug: vndly
     source: parent-company-property
   label: Minimal
@@ -184,7 +192,7 @@ members:
 members_unrated: []
 name: Workday
 overview: 'Workday publishes its API surface across 9 provider profiles indexed on the APIs.io network,
-  of which 9 carry a rating. The rated members span 46.1 points, from 48.1 down to 2.0.
+  of which 9 carry a rating. The rated members span 57.1 points, from 59.6 down to 2.5.
 
 
   Its highest-rated surfaces are Workday Integration, Workday Studio, Scout RFP (Workday Strategic Sourcing),

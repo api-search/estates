@@ -1,5 +1,5 @@
 ---
-api_total: 2
+api_total: 3
 category: Estates
 description: Intuit Inc. is the global financial technology platform behind TurboTax, Credit Karma, QuickBooks
   and Mailchimp. Through the Intuit Developer portal it publishes APIs for QuickBooks Online accounting
@@ -7,24 +7,24 @@ description: Intuit Inc. is the global financial technology platform behind Turb
   and Time, and QuickBooks Desktop, secured with OAuth 2.0, with sandbox companies, SDKs, webhooks and
   an App Partner Program for third-party apps.
 estate_rating:
-  agent_avg: 13.3
+  agent_avg: 14.0
   agent_band: emerging
   agent_native: 0
-  agent_raw: 13.5
+  agent_raw: 14.0
   agent_ready: 1
   band: emerging
-  best: 59.8
-  composite_avg: 23.4
+  best: 60.6
+  composite_avg: 23.6
   composite_band: emerging
-  composite_raw: 25.7
+  composite_raw: 26.2
   developing: 0
   exemplar: 0
-  rating: 19.4
-  scored: 3
-  spread: 57.2
+  rating: 19.8
+  scored: 4
+  spread: 57.5
   strength: 2
   strong: 1
-  worst: 2.6
+  worst: 3.1
 estate_root: null
 estate_root_name: null
 image: https://www.intuit.com/oidam/intuit/ic/en_us/images/h-z/intuit-twitter-card-logo-icom-20220825-800x418.jpg
@@ -38,23 +38,36 @@ member_bands:
   - &id001
     acquired: null
     agent_band: agent-ready
-    agent_score: 38.3
+    agent_score: 41.9
     api_count: 2
     api_count_basis: published
     immediate_parent: intuit
     name: QuickBooks
     relationship: product
     score_band: strong
-    score_composite: 59.8
+    score_composite: 60.6
     slug: quickbooks
     source: declared
   label: Strong
   open: true
 - band: emerging
   blurb: Early or largely undocumented
-  count: 1
+  count: 2
   items:
   - &id002
+    acquired: null
+    agent_band: agent-aware
+    agent_score: 12.2
+    api_count: 1
+    api_count_basis: split
+    immediate_parent: intuit
+    name: GoCo.io
+    relationship: product
+    score_band: emerging
+    score_composite: 26.3
+    slug: goco-io
+    source: prose
+  - &id003
     acquired: null
     agent_band: human-only
     agent_score: 2.1
@@ -64,7 +77,7 @@ member_bands:
     name: Credit Karma
     relationship: product
     score_band: emerging
-    score_composite: 14.6
+    score_composite: 14.9
     slug: credit-karma
     source: declared
   label: Emerging
@@ -73,7 +86,7 @@ member_bands:
   blurb: Almost no public developer surface
   count: 1
   items:
-  - &id003
+  - &id004
     acquired: null
     agent_band: human-only
     agent_score: 0.0
@@ -83,24 +96,25 @@ member_bands:
     name: Deserve
     relationship: acquisition
     score_band: minimal
-    score_composite: 2.6
+    score_composite: 3.1
     slug: deserve
     source: prose
   label: Minimal
   open: false
-member_on_network: 3
-member_total: 3
+member_on_network: 4
+member_total: 4
 members:
 - *id001
 - *id002
 - *id003
+- *id004
 members_unrated: []
 name: Intuit
-overview: 'Intuit publishes its API surface across 3 provider profiles indexed on the APIs.io network,
-  of which 3 carry a rating. The rated members span 57.2 points, from 59.8 down to 2.6.
+overview: 'Intuit publishes its API surface across 4 provider profiles indexed on the APIs.io network,
+  of which 4 carry a rating. The rated members span 57.5 points, from 60.6 down to 3.1.
 
 
-  Its highest-rated surfaces are QuickBooks, Credit Karma, Deserve.'
+  Its highest-rated surfaces are QuickBooks, GoCo.io, Credit Karma, Deserve.'
 parent_provider: intuit
 permalink: /estates/intuit/
 slug: intuit

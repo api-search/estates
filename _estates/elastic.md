@@ -7,24 +7,24 @@ description: Elastic is a software company that builds search-powered solutions 
   delivers managed Elasticsearch and Kibana deployments with REST APIs for both data operations and deployment
   management.
 estate_rating:
-  agent_avg: 19.9
+  agent_avg: 20.3
   agent_band: emerging
   agent_native: 0
-  agent_raw: 26.7
+  agent_raw: 26.6
   agent_ready: 2
   band: thin
-  best: 80.8
+  best: 80.3
   composite_avg: 35.5
   composite_band: thin
-  composite_raw: 48.9
+  composite_raw: 49.7
   developing: 1
-  exemplar: 1
-  rating: 29.3
+  exemplar: 2
+  rating: 29.4
   scored: 5
-  spread: 60.6
-  strength: 6
-  strong: 1
-  worst: 20.2
+  spread: 60.0
+  strength: 7
+  strong: 0
+  worst: 20.3
 estate_root: null
 estate_root_name: null
 image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/elastic.png
@@ -33,41 +33,35 @@ layout: estate
 member_bands:
 - band: exemplar
   blurb: Complete, well-documented, and agent-ready
-  count: 1
+  count: 2
   items:
   - &id001
     acquired: null
     agent_band: agent-ready
-    agent_score: 43.0
+    agent_score: 41.6
     api_count: 11
     api_count_basis: published
     immediate_parent: elastic
     name: Elastic Stack
     relationship: product
     score_band: exemplar
-    score_composite: 80.8
+    score_composite: 80.3
     slug: elk-stack
     source: declared
-  label: Exemplar
-  open: true
-- band: strong
-  blurb: Solid coverage with minor gaps
-  count: 1
-  items:
   - &id002
     acquired: null
     agent_band: agent-aware
-    agent_score: 28.4
+    agent_score: 28.2
     api_count: 1
     api_count_basis: published
     immediate_parent: elastic
     name: Elastic Observability
     relationship: product
-    score_band: strong
-    score_composite: 65.1
+    score_band: exemplar
+    score_composite: 66.8
     slug: elastic-observability
     source: declared
-  label: Strong
+  label: Exemplar
   open: true
 - band: developing
   blurb: Usable, with meaningful gaps to close
@@ -76,14 +70,14 @@ member_bands:
   - &id003
     acquired: null
     agent_band: agent-aware
-    agent_score: 25.3
+    agent_score: 26.6
     api_count: 1
     api_count_basis: published
     immediate_parent: elastic
     name: Elasticsearch
     relationship: product
     score_band: developing
-    score_composite: 43.6
+    score_composite: 44.7
     slug: elasticsearch
     source: declared
   label: Developing
@@ -102,7 +96,7 @@ member_bands:
     name: Kibana
     relationship: product
     score_band: thin
-    score_composite: 35.0
+    score_composite: 36.2
     slug: kibana
     source: declared
   label: Thin
@@ -121,7 +115,7 @@ member_bands:
     name: Swiftype
     relationship: product
     score_band: emerging
-    score_composite: 20.2
+    score_composite: 20.3
     slug: swiftype
     source: parent-company-property
   label: Emerging
@@ -157,7 +151,7 @@ members:
 members_unrated: []
 name: Elastic
 overview: 'Elastic publishes its API surface across 6 provider profiles indexed on the APIs.io network,
-  of which 6 carry a rating. The rated members span 60.6 points, from 80.8 down to 20.2.
+  of which 6 carry a rating. The rated members span 60.0 points, from 80.3 down to 20.3.
 
 
   Its highest-rated surfaces are Elastic Stack, Elastic Observability, Elasticsearch, Kibana, Swiftype.'

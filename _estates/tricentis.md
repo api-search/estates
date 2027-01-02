@@ -12,24 +12,24 @@ description: Tricentis is an enterprise continuous testing and quality engineeri
   Protocol (MCP) servers plus an open-source, Apache-2.0 catalog of agent skills for driving Tosca and
   qTest from AI coding assistants.
 estate_rating:
-  agent_avg: 12.1
+  agent_avg: 14.7
   agent_band: emerging
   agent_native: 0
-  agent_raw: 10.4
-  agent_ready: 0
+  agent_raw: 15.9
+  agent_ready: 1
   band: emerging
-  best: 46.9
+  best: 48.9
   composite_avg: 23.4
   composite_band: emerging
-  composite_raw: 25.7
+  composite_raw: 26.7
   developing: 1
   exemplar: 0
-  rating: 18.9
+  rating: 19.9
   scored: 3
-  spread: 33.7
+  spread: 35.1
   strength: 1
   strong: 0
-  worst: 13.2
+  worst: 13.8
 estate_root: null
 estate_root_name: null
 image: https://be.tricentis.com/media-assets/2022/08/Tricentis-Logo-1-1120x446-1.png
@@ -42,15 +42,15 @@ member_bands:
   items:
   - &id001
     acquired: 2022
-    agent_band: agent-aware
-    agent_score: 27.1
+    agent_band: agent-ready
+    agent_score: 42.5
     api_count: 1
     api_count_basis: published
     immediate_parent: tricentis
     name: Testim
     relationship: acquisition
     score_band: developing
-    score_composite: 46.9
+    score_composite: 48.9
     slug: testim-io
     source: declared
   label: Developing
@@ -62,14 +62,14 @@ member_bands:
   - &id002
     acquired: null
     agent_band: human-only
-    agent_score: 3.5
+    agent_score: 4.7
     api_count: 1
     api_count_basis: split
     immediate_parent: tricentis
     name: Waldo
     relationship: acquisition
     score_band: emerging
-    score_composite: 16.9
+    score_composite: 17.5
     slug: waldo
     source: prose
   - &id003
@@ -82,7 +82,7 @@ member_bands:
     name: SpecFlow
     relationship: product
     score_band: emerging
-    score_composite: 13.2
+    score_composite: 13.8
     slug: specflow
     source: parent-company-property
   label: Emerging
@@ -96,7 +96,7 @@ members:
 members_unrated: []
 name: Tricentis
 overview: 'Tricentis publishes its API surface across 3 provider profiles indexed on the APIs.io network,
-  of which 3 carry a rating. The rated members span 33.7 points, from 46.9 down to 13.2.
+  of which 3 carry a rating. The rated members span 35.1 points, from 48.9 down to 13.8.
 
 
   Its highest-rated surfaces are Testim, Waldo, SpecFlow.'

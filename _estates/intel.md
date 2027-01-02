@@ -4,21 +4,21 @@ category: Estates
 description: Discover Intel® Trust Authority, the independent attestation service for securing your confidential
   computing workloads.
 estate_rating:
-  agent_avg: 6.8
+  agent_avg: 8.9
   agent_band: minimal
   agent_native: 0
-  agent_raw: 2.8
-  agent_ready: 0
+  agent_raw: 5.7
+  agent_ready: 1
   band: emerging
-  best: 27.2
+  best: 30.3
   composite_avg: 13.3
   composite_band: emerging
-  composite_raw: 7.8
+  composite_raw: 8.2
   developing: 0
   exemplar: 0
-  rating: 10.7
+  rating: 11.5
   scored: 8
-  spread: 27.2
+  spread: 30.3
   strength: 0
   strong: 0
   worst: 0.0
@@ -34,15 +34,15 @@ member_bands:
   items:
   - &id001
     acquired: null
-    agent_band: agent-aware
-    agent_score: 21.4
+    agent_band: agent-ready
+    agent_score: 42.5
     api_count: 1
     api_count_basis: published
     immediate_parent: intel
     name: Moovit
     relationship: acquisition
     score_band: thin
-    score_composite: 27.2
+    score_composite: 30.3
     slug: moovit
     source: prose
   label: Thin
@@ -54,14 +54,14 @@ member_bands:
   - &id002
     acquired: null
     agent_band: human-only
-    agent_score: 0.0
+    agent_score: 2.7
     api_count: 0
     api_count_basis: split
     immediate_parent: intel
     name: Granulate
     relationship: acquisition
     score_band: emerging
-    score_composite: 19.3
+    score_composite: 18.3
     slug: granulate
     source: prose
   - &id003
@@ -74,7 +74,7 @@ member_bands:
     name: Mobileye
     relationship: acquisition
     score_band: emerging
-    score_composite: 11.0
+    score_composite: 11.5
     slug: mobileye
     source: prose
   label: Emerging
@@ -93,7 +93,7 @@ member_bands:
     name: Habana Labs
     relationship: acquisition
     score_band: minimal
-    score_composite: 5.1
+    score_composite: 5.2
     slug: habana-labs
     source: prose
   - &id005
@@ -164,7 +164,7 @@ members:
 members_unrated: []
 name: Intel
 overview: 'Intel publishes its API surface across 8 provider profiles indexed on the APIs.io network,
-  of which 8 carry a rating. The rated members span 27.2 points, from 27.2 down to 0.0.
+  of which 8 carry a rating. The rated members span 30.3 points, from 30.3 down to 0.0.
 
 
   Its highest-rated surfaces are Moovit, Granulate, Mobileye, Habana Labs, Aepona.'

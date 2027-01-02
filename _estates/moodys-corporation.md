@@ -10,21 +10,21 @@ description: 'Moody''s Corporation (NYSE: MCO) is a global integrated risk-asses
   subsidiary brands including Bureau van Dijk (Orbis), RMS (catastrophe risk), Kompany / Passfort (KYC),
   and Four Twenty Seven (climate).'
 estate_rating:
-  agent_avg: 12.5
+  agent_avg: 12.9
   agent_band: emerging
   agent_native: 0
-  agent_raw: 11.3
+  agent_raw: 11.2
   agent_ready: 1
   band: emerging
-  best: 41.3
-  composite_avg: 19.6
+  best: 45.1
+  composite_avg: 19.8
   composite_band: emerging
-  composite_raw: 15.5
+  composite_raw: 17.0
   developing: 1
   exemplar: 0
-  rating: 16.8
+  rating: 17.0
   scored: 3
-  spread: 38.7
+  spread: 42.5
   strength: 1
   strong: 0
   worst: 2.6
@@ -41,14 +41,14 @@ member_bands:
   - &id001
     acquired: null
     agent_band: agent-ready
-    agent_score: 34.0
+    agent_score: 33.5
     api_count: 3
     api_count_basis: published
     immediate_parent: moodys-corporation
     name: Moody's RMS
     relationship: product
     score_band: developing
-    score_composite: 41.3
+    score_composite: 45.1
     slug: moodys-rms
     source: declared
   label: Developing
@@ -67,7 +67,7 @@ member_bands:
     name: Cortera
     relationship: product
     score_band: minimal
-    score_composite: 2.6
+    score_composite: 3.2
     slug: cortera
     source: declared
   - &id003
@@ -94,7 +94,7 @@ members:
 members_unrated: []
 name: Moody's
 overview: 'Moody''s publishes its API surface across 3 provider profiles indexed on the APIs.io network,
-  of which 3 carry a rating. The rated members span 38.7 points, from 41.3 down to 2.6.
+  of which 3 carry a rating. The rated members span 42.5 points, from 45.1 down to 2.6.
 
 
   Its highest-rated surfaces are Moody''s RMS, Cortera, Regulatory DataCorp.'

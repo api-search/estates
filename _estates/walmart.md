@@ -8,22 +8,22 @@ description: Walmart is a multinational retail corporation that operates a chain
   The Walmart Marketplace APIs enable third-party sellers to list and sell products, manage orders, inventory,
   pricing, fulfillment, and reporting on Walmart.com.
 estate_rating:
-  agent_avg: 9.7
-  agent_band: minimal
+  agent_avg: 10.3
+  agent_band: emerging
   agent_native: 0
-  agent_raw: 6.7
+  agent_raw: 7.3
   agent_ready: 0
   band: emerging
-  best: 35.9
-  composite_avg: 17.1
+  best: 54.1
+  composite_avg: 19.3
   composite_band: emerging
-  composite_raw: 12.9
-  developing: 0
+  composite_raw: 17.6
+  developing: 1
   exemplar: 0
-  rating: 14.1
+  rating: 15.7
   scored: 6
-  spread: 35.9
-  strength: 0
+  spread: 54.1
+  strength: 1
   strong: 0
   worst: 0.0
 estate_root: null
@@ -32,11 +32,30 @@ image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/walmart.pn
 is_subfamily: false
 layout: estate
 member_bands:
-- band: thin
-  blurb: Limited public surface area
-  count: 2
+- band: developing
+  blurb: Usable, with meaningful gaps to close
+  count: 1
   items:
   - &id001
+    acquired: null
+    agent_band: agent-aware
+    agent_score: 24.2
+    api_count: 1
+    api_count_basis: published
+    immediate_parent: walmart
+    name: PhonePe
+    relationship: acquisition
+    score_band: developing
+    score_composite: 54.1
+    slug: phonepe
+    source: prose
+  label: Developing
+  open: false
+- band: thin
+  blurb: Limited public surface area
+  count: 1
+  items:
+  - &id002
     acquired: null
     agent_band: agent-aware
     agent_score: 19.4
@@ -46,21 +65,8 @@ member_bands:
     name: Flipkart
     relationship: acquisition
     score_band: thin
-    score_composite: 35.9
+    score_composite: 36.0
     slug: flipkart
-    source: prose
-  - &id002
-    acquired: null
-    agent_band: agent-aware
-    agent_score: 20.9
-    api_count: 1
-    api_count_basis: published
-    immediate_parent: walmart
-    name: PhonePe
-    relationship: acquisition
-    score_band: thin
-    score_composite: 27.2
-    slug: phonepe
     source: prose
   label: Thin
   open: false
@@ -78,7 +84,7 @@ member_bands:
     name: Eloquii
     relationship: product
     score_band: emerging
-    score_composite: 11.8
+    score_composite: 12.4
     slug: eloquii
     source: parent-company-property
   label: Emerging
@@ -97,7 +103,7 @@ member_bands:
     name: Myntra
     relationship: acquisition
     score_band: minimal
-    score_composite: 2.6
+    score_composite: 2.9
     slug: myntra
     source: prose
   - &id005
@@ -140,10 +146,10 @@ members:
 members_unrated: []
 name: Walmart
 overview: 'Walmart publishes its API surface across 6 provider profiles indexed on the APIs.io network,
-  of which 6 carry a rating. The rated members span 35.9 points, from 35.9 down to 0.0.
+  of which 6 carry a rating. The rated members span 54.1 points, from 54.1 down to 0.0.
 
 
-  Its highest-rated surfaces are Flipkart, PhonePe, Eloquii, Myntra, Jet (Walmart).'
+  Its highest-rated surfaces are PhonePe, Flipkart, Eloquii, Myntra, Jet (Walmart).'
 parent_provider: walmart
 permalink: /estates/walmart/
 slug: walmart
@@ -156,7 +162,7 @@ subfamilies:
   members:
   - name: Myntra
     score_band: minimal
-    score_composite: 2.6
+    score_composite: 2.9
     slug: myntra
   name: Flipkart
   on_network: true

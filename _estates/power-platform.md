@@ -4,24 +4,24 @@ category: Estates
 description: Collection of APIs for Microsoft Power Platform services including Power Apps, Power Automate,
   Power BI, Copilot Studio, Power Pages, and Dataverse.
 estate_rating:
-  agent_avg: 20.9
+  agent_avg: 22.6
   agent_band: emerging
   agent_native: 0
-  agent_raw: 28.6
-  agent_ready: 2
+  agent_raw: 31.3
+  agent_ready: 3
   band: thin
-  best: 76.0
-  composite_avg: 42.7
+  best: 77.1
+  composite_avg: 43.4
   composite_band: developing
-  composite_raw: 63.3
+  composite_raw: 65.3
   developing: 0
   exemplar: 1
-  rating: 34.0
+  rating: 35.1
   scored: 5
-  spread: 19.1
+  spread: 17.5
   strength: 11
   strong: 4
-  worst: 56.9
+  worst: 59.6
 estate_root: microsoft
 estate_root_name: Microsoft
 image: https://powerplatform.microsoft.com/images/power-platform-logo.png
@@ -34,15 +34,15 @@ member_bands:
   items:
   - &id001
     acquired: null
-    agent_band: agent-aware
-    agent_score: 28.3
+    agent_band: agent-ready
+    agent_score: 32.2
     api_count: 2
     api_count_basis: published
     immediate_parent: power-platform
     name: Power BI
     relationship: product
     score_band: exemplar
-    score_composite: 76.0
+    score_composite: 77.1
     slug: power-bi
     source: declared
   label: Exemplar
@@ -54,27 +54,27 @@ member_bands:
   - &id002
     acquired: null
     agent_band: agent-ready
-    agent_score: 38.4
+    agent_score: 41.6
     api_count: 1
     api_count_basis: published
     immediate_parent: power-platform
     name: Microsoft Power Apps
     relationship: product
     score_band: strong
-    score_composite: 63.2
+    score_composite: 64.7
     slug: microsoft-power-apps
     source: declared
   - &id003
     acquired: null
     agent_band: agent-ready
-    agent_score: 29.1
+    agent_score: 33.6
     api_count: 10
     api_count_basis: split
     immediate_parent: power-platform
     name: Microsoft Power Automate
     relationship: product
     score_band: strong
-    score_composite: 62.1
+    score_composite: 62.7
     slug: microsoft-power-automate
     source: declared
   - &id004
@@ -87,20 +87,20 @@ member_bands:
     name: Microsoft Power Pages
     relationship: product
     score_band: strong
-    score_composite: 58.2
+    score_composite: 62.4
     slug: microsoft-power-pages
     source: declared
   - &id005
     acquired: null
     agent_band: agent-aware
-    agent_score: 22.4
+    agent_score: 24.3
     api_count: 4
     api_count_basis: split
     immediate_parent: power-platform
     name: Microsoft Power Virtual Agents
     relationship: product
     score_band: strong
-    score_composite: 56.9
+    score_composite: 59.6
     slug: microsoft-power-virtual-agents
     source: declared
   label: Strong
@@ -116,8 +116,8 @@ members:
 members_unrated: []
 name: Microsoft Power Platform APIs
 overview: 'Microsoft Power Platform APIs publishes its API surface across 5 provider profiles indexed
-  on the APIs.io network, of which 5 carry a rating. The rated members span 19.1 points, from 76.0 down
-  to 56.9.
+  on the APIs.io network, of which 5 carry a rating. The rated members span 17.5 points, from 77.1 down
+  to 59.6.
 
 
   Its highest-rated surfaces are Power BI, Microsoft Power Apps, Microsoft Power Automate, Microsoft Power
